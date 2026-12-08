@@ -1,0 +1,104 @@
+name: Mobile Remote Update & Rollback
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: '选择操作（新增提醒 / 更新地点状态 / 清空手动提醒 / 一键回滚上一版）'
+        type: choice
+        required: true
+        default: 'add_alert'
+        options:
+          - add_alert
+          - set_place_status
+          - clear_alerts
+          - rollback_last_update
+      level:
+        description: '提醒级别（仅新增提醒时有效）'
+        type: choice
+        required: false
+        default: 'warning'
+        options:
+          - warning
+          - critical
+          - info
+      title:
+        description: '简短标题（例：极乐洞暴雨临时闭园，改去旧街场）'
+        type: string
+        required: false
+        default: ''
+      body:
+        description: '补充详情或备选提示'
+        type: string
+        required: false
+        default: ''
+      place_id:
+        description: '可选：地点 ID（如 kek-lok-tong / ming-yue-peanut-candy / bus-ipoh-klia2）'
+        type: string
+        required: false
+        default: ''
+      place_status:
+        description: '更新该地点状态（仅 set_place_status 时有效）'
+        type: choice
+        required: false
+        default: 'unchanged'
+        options:
+          - unchanged
+          - open
+          - closed
+          - varies
+          - needs_confirmation
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  apply-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Apply remote update to live-updates.json
+        env:
+          UPDATE_ACTION: ${{ inputs.action }}
+          UPDATE_LEVEL: ${{ inputs.level }}
+          UPDATE_TITLE: ${{ inputs.title }}
+          UPDATE_BODY: ${{ inputs.body }}
+          UPDATE_PLACE_ID: ${{ inputs.place_id }}
+          UPDATE_PLACE_STATUS: ${{ inputs.place_status }}
+        run: |
+          node scripts/apply-remote-update.mjs
+          node scripts/build-exports.mjs
+          node scripts/privacy-audit.mjs
+
+      - name: Commit & push update
+        run: |
+          git config user.name "ipoh-guide-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/live-updates.json public/data/live-updates.json data/exports/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(live): ${{ inputs.action }} via mobile workflow"
+            git push origin main
+          fi
+
+  # Explicit reusable deploy call bypasses GITHUB_TOKEN push-trigger limitation!
+  redeploy-pages:
+    needs: apply-update
+    uses: ./.github/workflows/deploy-pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

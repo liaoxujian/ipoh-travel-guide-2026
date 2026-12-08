@@ -1,0 +1,121 @@
+{
+  "testedAt": "2026-12-09",
+  "viewport": "390x844 @2x",
+  "checks": {
+    "home": {
+      "totalImgs": 13,
+      "brokenCount": 4,
+      "broken": [
+        "./images/ho-yan-hor-museum-01.jpg",
+        "./images/ming-yue-peanut-candy-01.jpg",
+        "./images/go-chin-pomelo-01.jpg",
+        "./images/kellies-castle-01.jpg"
+      ],
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false
+    },
+    "day1": {
+      "totalImgs": 12,
+      "brokenCount": 10,
+      "broken": [
+        "./images/kek-lok-tong-01.jpg",
+        "./images/lok-wee-kei-01.jpg",
+        "./images/nam-heong-old-town-01.jpg",
+        "./images/stadium-yoon-kee-01.jpg",
+        "./images/sam-poh-tong-01.jpg",
+        "./images/qing-xin-ling-01.jpg",
+        "./images/chang-jiang-kin-loong-01.jpg",
+        "./images/tong-sui-kai-01.jpg",
+        "./images/chang-jiang-people-park-01.jpg",
+        "./images/aun-kheng-lim-01.jpg"
+      ],
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false,
+      "mapsHrefSample": "https://www.google.com/maps/search/?api=1&query=Yee%20Lok%20Kopitiam%20Gunung%20Rapat%20Ipoh",
+      "planBSwitchWorks": true
+    },
+    "detail": {
+      "totalImgs": 16,
+      "brokenCount": 8,
+      "broken": [
+        "./images/nam-heong-old-town-01.jpg",
+        "./images/stadium-yoon-kee-01.jpg",
+        "./images/sam-poh-tong-01.jpg",
+        "./images/qing-xin-ling-01.jpg",
+        "./images/chang-jiang-kin-loong-01.jpg",
+        "./images/tong-sui-kai-01.jpg",
+        "./images/chang-jiang-people-park-01.jpg",
+        "./images/aun-kheng-lim-01.jpg"
+      ],
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false
+    },
+    "day2": {
+      "totalImgs": 7,
+      "brokenCount": 2,
+      "broken": [
+        "./images/go-chin-pomelo-01.jpg",
+        "./images/kellies-castle-01.jpg"
+      ],
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false,
+      "hanChinWarningVisible": true
+    },
+    "day3": {
+      "totalImgs": 6,
+      "brokenCount": 3,
+      "broken": [
+        "./images/airasia-t2-rules-01.jpg",
+        "./images/ets-ipoh-klsentral-01.jpg",
+        "./images/klia-ekspres-01.jpg"
+      ],
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false,
+      "redlineClass": "alert-box critical",
+      "isCriticalNotGreen": true
+    },
+    "directory": {
+      "totalImgs": 5,
+      "brokenCount": 0,
+      "broken": [],
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false,
+      "riskFilterCount": "共 8 / 48 处"
+    },
+    "trueOffline": {
+      "cachedBeforeReload": "95 个资源文件",
+      "cachedAfterReload": "95 个资源文件",
+      "offlineBannerVisible": true,
+      "totalImgs": 12,
+      "brokenCount": 7,
+      "broken": [
+        "./images/stadium-yoon-kee-01.jpg",
+        "./images/sam-poh-tong-01.jpg",
+        "./images/qing-xin-ling-01.jpg",
+        "./images/chang-jiang-kin-loong-01.jpg",
+        "./images/tong-sui-kai-01.jpg",
+        "./images/chang-jiang-people-park-01.jpg",
+        "./images/aun-kheng-lim-01.jpg"
+      ],
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false
+    },
+    "standaloneOfflineHtml": {
+      "totalImgs": 13,
+      "brokenCount": 0,
+      "broken": [],
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflow": false,
+      "pageErrors": []
+    }
+  },
+  "consoleErrors": []
+}

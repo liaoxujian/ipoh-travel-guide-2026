@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#B8432E"/>
+  <rect x="34" y="34" width="444" height="444" rx="84" fill="none" stroke="#FAF7F1" stroke-opacity="0.28" stroke-width="6"/>
+  <!-- Stylized limestone karst mountain silhouette -->
+  <path d="M92 346 L166 196 Q178 174 196 196 L244 260 L294 166 Q312 134 334 166 L420 346 Z" fill="#FAF7F1" fill-opacity="0.94"/>
+  <!-- Mirror Lake reflection wave -->
+  <rect x="116" y="366" width="280" height="10" rx="5" fill="#F3D8A8" fill-opacity="0.9"/>
+  <rect x="164" y="392" width="184" height="8" rx="4" fill="#F3D8A8" fill-opacity="0.6"/>
+  <!-- Kopi steam / Sun -->
+  <circle cx="354" cy="134" r="24" fill="#F3D8A8"/>
+</svg>

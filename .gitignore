@@ -1,0 +1,20 @@
+# Dependencies & build caches
+node_modules/
+dist/
+.vite/
+.cache/
+.taste-skill/
+*.log
+
+# Strictly private local files (NEVER commit to public repo!)
+private_local/
+*.private.*
+*PRIVATE*
+.env
+.env.*
+secrets/
+
+# Keep raw agent scratch & heavy offline single-file / ZIP backups local (packaged in backup ZIP)
+research/
+output/
+shots/*.tmp.*

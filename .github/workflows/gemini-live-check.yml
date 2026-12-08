@@ -1,0 +1,62 @@
+name: Gemini Cloud Live Check (Optional Grounding)
+
+on:
+  schedule:
+    # 08:00, 14:00, 20:00 Asia/Kuala_Lumpur (UTC+8); script auto-stops after 2026-12-17
+    - cron: '0 0,6,12 * * *'
+  workflow_dispatch:
+    inputs:
+      force_check:
+        description: '忽略日期自动停止保护强制跑一次（仅测试用）'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  cloud-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run bounded Gemini Search Grounding check (safe no-op if secret missing)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FORCE_CHECK: ${{ inputs.force_check || 'false' }}
+        run: |
+          node scripts/gemini-cloud-check.mjs
+          node scripts/build-exports.mjs
+          node scripts/privacy-audit.mjs
+
+      - name: Commit pending suggestions (never auto-edits mainline trip.json)
+        id: commit
+        run: |
+          git config user.name "ipoh-guide-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/live-updates.json public/data/live-updates.json data/exports/
+          if git diff --cached --quiet; then
+            echo "changed=false" >> $GITHUB_OUTPUT
+          else
+            git commit -m "chore(cloud-check): update pending travel suggestions"
+            git push origin main
+            echo "changed=true" >> $GITHUB_OUTPUT
+          fi
+
+  redeploy-pages:
+    needs: cloud-check
+    uses: ./.github/workflows/deploy-pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

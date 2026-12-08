@@ -1,0 +1,48 @@
+{
+  "version": "2.0.0-init",
+  "updatedAt": "2026-12-09 06:45 MYT",
+  "updatedBy": "Initial Multi-Agent Audit (2026-12-09)",
+  "alerts": [
+    {
+      "id": "alert-init-bus",
+      "level": "critical",
+      "title": "12/16 返程 YoYo 08:00 直达 KLIA2 仅余 8 座（尚未购票）",
+      "body": "2026-12-09 实时查得 BusOnlineTicket 08:00 班次 RM 55 仅剩 8 座；同页 08:30 Aerobus 终到 KL Sentral 而非 KLIA2，请立即购票并核对终点！",
+      "dayId": "day3",
+      "placeId": "bus-ipoh-klia2",
+      "createdAt": "2026-12-09 06:30 MYT",
+      "source": "manual",
+      "sourceUrl": "https://www.busonlineticket.com/booking/ipoh-to-klia2-bus-tickets"
+    },
+    {
+      "id": "alert-init-hanchin",
+      "level": "warning",
+      "title": "闲真别墅 12/15 官网实查：11:00 已满、14:00/15:30 关闭",
+      "body": "已将 Day 2 下午主线无缝调整为隔壁 10 米「何人可博物馆（免费+送凉茶）」+ 闲真外观打卡；仍建议行前顺手刷新官网看 11:00 是否有退票。",
+      "dayId": "day2",
+      "placeId": "han-chin-pet-soo",
+      "createdAt": "2026-12-09 06:30 MYT",
+      "source": "manual",
+      "sourceUrl": "https://www.ipohworld.org/booking/"
+    },
+    {
+      "id": "alert-init-reopen",
+      "level": "info",
+      "title": "好消息：极乐洞与清心岭均已于 2026 年 10 月安全升级重开",
+      "body": "周一（12/14）均可开放（暴雨天执行临时闭园机制）；清心岭旧翡翠园入口已封闭，须走 Jalan Usaha/Tenaga 新路。",
+      "dayId": "day1",
+      "placeId": "qing-xin-ling",
+      "createdAt": "2026-12-09 06:30 MYT",
+      "source": "manual",
+      "sourceUrl": "https://cj.my/160835/kek-look-tong-and-qing-xin-ling-reopen-at-gunung-rapat/"
+    }
+  ],
+  "placeOverrides": {},
+  "pendingSuggestions": [],
+  "lastCloudCheck": {
+    "ranAt": "尚未启用云端定时巡检（需在 GitHub 仓库配置 GEMINI_API_KEY Secret 后自动激活）",
+    "model": "gemini-2.5-flash (Google Search grounding)",
+    "status": "skipped_no_key",
+    "summary": "未配置 Gemini API Key 时，手机端仍可随时通过 GitHub Actions 手动更新并实时同步。"
+  }
+}

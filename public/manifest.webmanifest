@@ -1,0 +1,31 @@
+{
+  "name": "怡保手账 · Ipoh 2026 旅行助手",
+  "short_name": "怡保手账",
+  "description": "吉隆坡—怡保四日南洋图文旅行指南，支持离线阅读、一键地图导航、Plan B/C 切换与远程实时更新。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF7F1",
+  "theme_color": "#FAF7F1",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
