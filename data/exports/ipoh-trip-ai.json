@@ -1,12 +1,20 @@
 {
   "schema": "ipoh-travel-ai-handoff/v2",
-  "generatedAt": "2026-12-08T23:02:46.127Z",
-  "version": "2.0.0-init",
+  "generatedAt": "2026-12-08T23:08:00.390Z",
+  "version": "2.0.1",
   "timezone": "Asia/Kuala_Lumpur",
   "lastVerifiedAt": "2026-12-09 06:30 MYT",
-  "liveUpdatedAt": "2026-12-09 06:45 MYT",
+  "liveUpdatedAt": "2026-12-09 07:08 MYT",
   "dataScope": "PUBLIC_SANITIZED",
   "activeAlerts": [
+    {
+      "id": "alert-1796771280353",
+      "level": "info",
+      "title": "远程同步演练验证",
+      "body": "手机端工作流自动发布验证，随后将执行一键回滚。",
+      "createdAt": "2026-12-09 07:08 MYT",
+      "source": "github_action"
+    },
     {
       "id": "alert-init-bus",
       "level": "critical",
