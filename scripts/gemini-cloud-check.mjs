@@ -1,7 +1,7 @@
 /**
  * Bounded Gemini Cloud Live Grounding Checker (Optional — activates ONLY if GEMINI_API_KEY secret is set)
  * - Auto-stops after 2026-12-17 so no post-trip quota is ever consumed.
- * - Uses gemini-2.5-flash with Google Search grounding.
+ * - Uses gemini-3.5-flash-lite with Google Search grounding.
  * - NEVER modifies data/trip.json mainline; writes ONLY to pendingSuggestions in data/live-updates.json!
  * - Uncertain or network-failed checks are honestly logged as uncertain/error, never forged as open/closed.
  */
@@ -13,7 +13,7 @@ const LIVE_PATH = path.join(ROOT, 'data', 'live-updates.json');
 const PUB_LIVE_PATH = path.join(ROOT, 'public', 'data', 'live-updates.json');
 
 const API_KEY = process.env.GEMINI_API_KEY || '';
-const MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const FORCE_RUN = process.env.FORCE_CHECK === 'true';
 
 function mytParts() {
@@ -58,14 +58,14 @@ if (!API_KEY) {
 }
 
 const focusMap = {
-  '2026-12-13': 'KLIA2 to KL Sentral bus, KL Sentral Dr. Locker, Ho Kow Kopitiam, MRT Kajang Line Bandar Utama service alerts, 12 Hours of Sepang traffic, KL weather',
+  '2026-12-13': 'KLIA2 round-trip KL Sentral bus (especially 19:30–20:00 city departures), Gateway KLIA2 Baggage Solutions, Ho Kow Kopitiam, 12 Hours of Sepang Dec 13 official race-day airport-to-circuit shuttle availability/direction/boarding bay/last departure/ticket eligibility, circuit public pickup access, traffic and KL weather',
   '2026-12-14': 'Ipoh Tasik Cermin, Kek Lok Tong, Qing Xin Ling weather/closure alerts, Nam Heong Old Town, August Healing Ipoh, Ipoh weather',
   '2026-12-15': 'Ipoh Ming Yue Confectionery peanut candy, Han Chin Pet Soo reservation updates, Ho Yan Hor Museum, Go Chin Pomelo Tambun, Ipoh weather',
   '2026-12-16': 'Ipoh Terminal Meru Raya / Amanjaya to KLIA2 YoYo Express bus, North-South Expressway Perak-Selangor major accidents/flooding, KLIA2 AirAsia departure delays',
 };
 const focusTargets =
   focusMap[todayMyt] ||
-  'Ipoh Kek Lok Tong & Qing Xin Ling closure status, Tasik Cermin alerts, Han Chin Pet Soo Dec 15 slots, Terminal Meru Raya to KLIA2 bus disruptions, Ipoh weather';
+  '12 Hours of Sepang Dec 13 specific race-day airport-to-circuit shuttle and public pickup access (not other races or terminal shuttles), KL Sentral evening buses to KLIA2, Ipoh Kek Lok Tong & Qing Xin Ling closure status, Tasik Cermin alerts, Han Chin Pet Soo Dec 15 slots, Terminal Meru Raya to KLIA2 bus disruptions, Ipoh weather';
 
 const prompt = `Today is ${todayMyt} (Asia/Kuala_Lumpur). Use Google Search to check ONLY urgent travel disruptions, unexpected closures, severe weather warnings, or major transit advisories affecting: ${focusTargets}.
 Return STRICT JSON only (no markdown fences) matching:
@@ -81,7 +81,7 @@ Return STRICT JSON only (no markdown fences) matching:
     }
   ]
 }
-NEVER fabricate closures or claim confirmed open without fresh evidence. If nothing abnormal is found, return empty suggestions array.`;
+For Sepang shuttle checks, only treat a December 13, 2026 12 Hours event-specific source as confirmation; other event shuttles, terminal transfer buses, and unspecified timetables are NOT confirmation. NEVER fabricate closures or claim confirmed open without fresh evidence. If nothing abnormal is found, return empty suggestions array.`;
 
 async function callGeminiWithRetry(retries = 2) {
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent`;
@@ -90,7 +90,7 @@ async function callGeminiWithRetry(retries = 2) {
     tools: [{ google_search: {} }],
     generationConfig: {
       temperature: 0.1,
-      maxOutputTokens: 700,
+      maxOutputTokens: 1600,
     },
   };
 
@@ -109,8 +109,7 @@ async function callGeminiWithRetry(retries = 2) {
       });
       clearTimeout(timer);
       if (!res.ok) {
-        const errText = await res.text();
-        throw new Error(`Gemini HTTP ${res.status}: ${errText.slice(0, 200)}`);
+        throw new Error(`Gemini HTTP ${res.status}`);
       }
       return await res.json();
     } catch (err) {
@@ -148,7 +147,7 @@ try {
     checkedAt: nowStamp,
     summary: s.summary || '发现潜在变动线索，建议现场核实。',
     suggestedAction: s.suggestedAction || '点击查看地点详情或切换备选。',
-    confidence: ['high', 'medium', 'uncertain'].includes(s.confidence) ? s.confidence : 'uncertain',
+    confidence: sources.length && ['high', 'medium', 'uncertain'].includes(s.confidence) ? s.confidence : 'uncertain',
     sources,
     status: 'pending_user_review',
   }));

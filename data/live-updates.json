@@ -1,8 +1,19 @@
 {
-  "version": "2.0.1",
-  "updatedAt": "2026-12-09 22:16 MYT",
-  "updatedBy": "ChatGPT｜Gemini 对话增量整理与官网复核",
+  "version": "2.0.2",
+  "updatedAt": "2026-12-09 22:29 MYT",
+  "updatedBy": "ChatGPT｜12/9 最新行程纠错与核查",
   "alerts": [
+    {
+      "id": "alert-v202-pickup",
+      "level": "critical",
+      "title": "首晚改线：取消万达酒店，优先提前赴雪邦赛场",
+      "body": "约 19:00–19:30 离开游玩地，乘机场大巴回 T2 取包；优先与朋友确认赛场公共会合点。赛事免费接驳未核实，必要时 Grab；机场接车只在双方明确确认时采用。",
+      "dayId": "day0",
+      "placeId": "sepang-circuit",
+      "createdAt": "2026-12-09 22:29 MYT",
+      "source": "manual",
+      "sourceUrl": "https://myticket.asia/events/12-hours-of-sepang/"
+    },
     {
       "id": "alert-init-bus",
       "level": "critical",
@@ -35,25 +46,14 @@
       "createdAt": "2026-12-09 06:30 MYT",
       "source": "manual",
       "sourceUrl": "https://cj.my/160835/kek-look-tong-and-qing-xin-ling-reopen-at-gunung-rapat/"
-    },
-    {
-      "id": "alert-v201-pickup",
-      "level": "warning",
-      "title": "万达镇首选集合点已选好，实际接车仍需确认",
-      "body": "可提早去 1 Utama 晚餐逛街，22:00 前进 One World Hotel；与司机核对接车点及时间，不赴偏僻路口。",
-      "dayId": "day0",
-      "placeId": "one-world-hotel",
-      "createdAt": "2026-12-09 22:16 MYT",
-      "source": "manual",
-      "sourceUrl": "https://www.oneworldhotel.com.my/contact-location/"
     }
   ],
   "placeOverrides": {},
   "pendingSuggestions": [],
   "lastCloudCheck": {
     "ranAt": "2026-12-09 16:09 MYT",
-    "model": "gemini-2.5-flash (Google Search grounding)",
+    "model": "gemini-3.5-flash-lite (Google Search grounding)",
     "status": "skipped_no_key",
-    "summary": "未配置 GEMINI_API_KEY Secret，已自动跳过云端联网巡检（不影响手机端手动远程更新）。"
+    "summary": "尚未配置或验证 GEMINI_API_KEY；已升级巡检模型，需添加 Secret 后实际试跑。"
   }
 }
