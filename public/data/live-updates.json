@@ -40,9 +40,9 @@
   "placeOverrides": {},
   "pendingSuggestions": [],
   "lastCloudCheck": {
-    "ranAt": "尚未启用云端定时巡检（需在 GitHub 仓库配置 GEMINI_API_KEY Secret 后自动激活）",
+    "ranAt": "2026-12-09 16:09 MYT",
     "model": "gemini-2.5-flash (Google Search grounding)",
     "status": "skipped_no_key",
-    "summary": "未配置 Gemini API Key 时，手机端仍可随时通过 GitHub Actions 手动更新并实时同步。"
+    "summary": "未配置 GEMINI_API_KEY Secret，已自动跳过云端联网巡检（不影响手机端手动远程更新）。"
   }
 }
