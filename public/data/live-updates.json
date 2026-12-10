@@ -1,13 +1,24 @@
 {
-  "version": "2.0.0-init",
-  "updatedAt": "2026-12-09 07:13 MYT (回滚至 2.0.0-init)",
-  "updatedBy": "liaoxujian via Rollback",
+  "version": "2.0.2",
+  "updatedAt": "2026-12-09 22:29 MYT",
+  "updatedBy": "ChatGPT｜12/9 最新行程纠错与核查",
   "alerts": [
+    {
+      "id": "alert-v202-pickup",
+      "level": "critical",
+      "title": "首晚改线：取消万达酒店，优先提前赴雪邦赛场",
+      "body": "约 19:00–19:30 离开游玩地，乘机场大巴回 T2 取包；优先与朋友确认赛场公共会合点。赛事免费接驳未核实，必要时 Grab；机场接车只在双方明确确认时采用。",
+      "dayId": "day0",
+      "placeId": "sepang-circuit",
+      "createdAt": "2026-12-09 22:29 MYT",
+      "source": "manual",
+      "sourceUrl": "https://myticket.asia/events/12-hours-of-sepang/"
+    },
     {
       "id": "alert-init-bus",
       "level": "critical",
-      "title": "12/16 返程 YoYo 08:00 直达 KLIA2 仅余 8 座（尚未购票）",
-      "body": "2026-12-09 实时查得 BusOnlineTicket 08:00 班次 RM 55 仅剩 8 座；同页 08:30 Aerobus 终到 KL Sentral 而非 KLIA2，请立即购票并核对终点！",
+      "title": "12/16 返程 08:00 YoYo 直达 KLIA2：尚待购票确认",
+      "body": "12/9 上午曾查询到 RM55 / 8 座，不代表当前库存。请重新查询 08:00 或更早直达班次并确认终点 KLIA2；未出票不要视为已落实。",
       "dayId": "day3",
       "placeId": "bus-ipoh-klia2",
       "createdAt": "2026-12-09 06:30 MYT",
@@ -17,11 +28,11 @@
     {
       "id": "alert-init-hanchin",
       "level": "warning",
-      "title": "闲真别墅 12/15 官网实查：11:00 已满、14:00/15:30 关闭",
-      "body": "已将 Day 2 下午主线无缝调整为隔壁 10 米「何人可博物馆（免费+送凉茶）」+ 闲真外观打卡；仍建议行前顺手刷新官网看 11:00 是否有退票。",
+      "title": "12/15 闲真别墅晚间复核：11:00 已满、14:00/15:30 关闭",
+      "body": "12/9 晚间再次查看官方预约日历，状态不变。维持何人可博物馆主线 + 闲真外观；若刷到退票再调整。",
       "dayId": "day2",
       "placeId": "han-chin-pet-soo",
-      "createdAt": "2026-12-09 06:30 MYT",
+      "createdAt": "2026-12-09 22:16 MYT",
       "source": "manual",
       "sourceUrl": "https://www.ipohworld.org/booking/"
     },
@@ -40,8 +51,8 @@
   "placeOverrides": {},
   "pendingSuggestions": [],
   "lastCloudCheck": {
-    "ranAt": "2026-12-09 16:09 MYT",
-    "model": "gemini-2.5-flash (Google Search grounding)",
+    "ranAt": "2026-12-10 09:50 MYT",
+    "model": "gemini-3.5-flash-lite (Google Search grounding)",
     "status": "skipped_no_key",
     "summary": "未配置 GEMINI_API_KEY Secret，已自动跳过云端联网巡检（不影响手机端手动远程更新）。"
   }
