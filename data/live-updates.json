@@ -51,7 +51,7 @@
   "placeOverrides": {},
   "pendingSuggestions": [],
   "lastCloudCheck": {
-    "ranAt": "2026-12-10 09:50 MYT",
+    "ranAt": "2026-12-11 05:30 MYT",
     "model": "gemini-3.5-flash-lite (Google Search grounding)",
     "status": "skipped_no_key",
     "summary": "未配置 GEMINI_API_KEY Secret，已自动跳过云端联网巡检（不影响手机端手动远程更新）。"
