@@ -51,9 +51,9 @@
   "placeOverrides": {},
   "pendingSuggestions": [],
   "lastCloudCheck": {
-    "ranAt": "2026-12-12 18:04 MYT",
+    "ranAt": "2026-12-12 20:38 MYT",
     "model": "gemini-2.5-flash-lite (Google Search grounding)",
     "status": "error",
-    "summary": "2026-12-12 18:04 MYT 云端巡检网络/配额异常，已保持原行程不变，请以现场核实为准。"
+    "summary": "2026-12-12 20:38 MYT 云端巡检网络/配额异常，已保持原行程不变，请以现场核实为准。"
   }
 }
