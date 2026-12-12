@@ -1,20 +1,21 @@
 /**
  * Bounded Gemini Cloud Live Grounding Checker (Optional — activates ONLY if GEMINI_API_KEY secret is set)
  * - Auto-stops after 2026-12-17 so no post-trip quota is ever consumed.
- * - Uses gemini-3.5-flash-lite with Google Search grounding.
- * - NEVER modifies data/trip.json mainline; writes ONLY to pendingSuggestions & lastCloudCheck in data/live-updates.json!
+ * - Uses gemini-2.5-flash-lite with Google Search grounding.
+ * - NEVER modifies data/trip.json mainline; writes ONLY to pendingSuggestions, lastCloudCheck & flightUpdates in data/live-updates.json!
  * - Missing grounding sources, empty results, or JSON parse failures are NEVER marked "ok":
  *   they are marked "unverified" or "error", and ungrounded claims are NOT surfaced as conclusions.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { evaluateFlightUpdates, flightPrompt } from './flight-status.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const LIVE_PATH = path.join(ROOT, 'data', 'live-updates.json');
 const PUB_LIVE_PATH = path.join(ROOT, 'public', 'data', 'live-updates.json');
 
-export const DEFAULT_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+export const DEFAULT_MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash-lite';
 
 function mytParts() {
   const fmt = new Intl.DateTimeFormat('en-CA', {
@@ -24,7 +25,7 @@ function mytParts() {
     day: '2-digit',
     hour: '2-digit',
     minute: '2-digit',
-    hour12: false,
+    hourCycle: 'h23',
   });
   const parts = Object.fromEntries(fmt.formatToParts(new Date()).map((p) => [p.type, p.value]));
   return {
@@ -38,7 +39,13 @@ export function evaluateGeminiResponse(resp, nowStamp, model = DEFAULT_MODEL) {
   const rawText = (cand?.content?.parts || []).map((p) => p.text || '').join('\n').trim();
   const chunks = cand?.groundingMetadata?.groundingChunks || [];
   const sources = chunks
-    .filter((c) => c?.web?.uri)
+    .filter((c) => {
+      try {
+        return new URL(c?.web?.uri).protocol === 'https:';
+      } catch {
+        return false;
+      }
+    })
     .map((c) => ({ title: c.web.title || 'Google Search 出处', url: c.web.uri }))
     .slice(0, 6);
 
@@ -83,7 +90,9 @@ export function evaluateGeminiResponse(resp, nowStamp, model = DEFAULT_MODEL) {
   }
 
   const summaryZh = typeof parsed.summaryZh === 'string' ? parsed.summaryZh.trim() : '';
-  const rawSuggestions = Array.isArray(parsed.suggestions) ? parsed.suggestions : [];
+  const rawSuggestions = Array.isArray(parsed.suggestions)
+    ? parsed.suggestions.filter((s) => typeof s?.summary === 'string' && s.summary.trim()) : [];
+  const flightUpdates = evaluateFlightUpdates(resp, parsed.flightUpdates, nowStamp.replace(' ', 'T').replace(' MYT', ':00+08:00'));
 
   if (sources.length === 0) {
     return {
@@ -100,6 +109,7 @@ export function evaluateGeminiResponse(resp, nowStamp, model = DEFAULT_MODEL) {
       summary: `${nowStamp} 云端巡检结果为空，当前未核实，原行程保持不变。`,
       suggestions: [],
       sources,
+      flightUpdates,
     };
   }
 
@@ -114,13 +124,14 @@ export function evaluateGeminiResponse(resp, nowStamp, model = DEFAULT_MODEL) {
     status: 'pending_user_review',
   }));
 
-  const status = parsed.overallStatus === 'uncertain' ? 'unverified' : 'ok';
+  const status = ['clear', 'advisory'].includes(parsed.overallStatus) ? 'ok' : 'unverified';
   const statusLabel = status === 'ok' ? '已核查' : '未核实';
 
   return {
     status,
     summary: `${nowStamp} ${statusLabel}：${summaryZh || '请查看待核实建议'}（附 ${sources.length} 条出处）`,
     suggestions: newSuggestions,
+    flightUpdates,
     sources,
     model: `${model} (Google Search grounding)`,
   };
@@ -137,7 +148,7 @@ const focusMap = {
     'Ipoh Terminal Meru Raya / Amanjaya to KLIA2 YoYo Express bus, North-South Expressway Perak-Selangor major accidents/flooding, KLIA2 AirAsia departure delays',
 };
 
-function buildPrompt(todayMyt) {
+function buildPrompt(todayMyt, nowStamp) {
   const focusTargets =
     focusMap[todayMyt] ||
     'Yik See Ho Bak Kut Teh Pudu KL, Duriyen Garden Bukit Bintang KL, KL Sentral LG bus (SkyBus/Aerobus) to KLIA Terminal 2, Ipoh Kek Lok Tong & Qing Xin Ling closure status, Tasik Cermin alerts, Han Chin Pet Soo Dec 15 slots, Terminal Meru Raya to KLIA2 bus disruptions, Ipoh weather';
@@ -147,6 +158,7 @@ Return STRICT JSON only (no markdown fences) matching:
 {
   "overallStatus": "clear" | "advisory" | "uncertain",
   "summaryZh": "一句简洁中文总结（<=80字）",
+  "flightUpdates": [],
   "suggestions": [
     {
       "placeId": "optional canonical id or empty string",
@@ -156,7 +168,8 @@ Return STRICT JSON only (no markdown fences) matching:
     }
   ]
 }
-NEVER fabricate closures, bus timetables, free Sepang shuttles, or claim confirmed open without fresh grounded search results. All findings are advisory only and never auto-overwrite confirmed plans.`;
+NEVER fabricate closures, bus timetables, free Sepang shuttles, or claim confirmed open without fresh grounded search results. All findings are advisory only and never auto-overwrite confirmed plans.
+${flightPrompt(nowStamp.replace(' ', 'T').replace(' MYT', ':00+08:00'))}`;
 }
 
 async function callGeminiWithRetry(apiKey, model, prompt, retries = 2) {
@@ -224,7 +237,7 @@ async function main() {
   }
 
   try {
-    const prompt = buildPrompt(todayMyt);
+    const prompt = buildPrompt(todayMyt, nowStamp);
     const resp = await callGeminiWithRetry(API_KEY, DEFAULT_MODEL, prompt, 2);
     const evaluated = evaluateGeminiResponse(resp, nowStamp, DEFAULT_MODEL);
 
@@ -237,6 +250,13 @@ async function main() {
       status: evaluated.status,
       summary: evaluated.summary,
     };
+    if (evaluated.flightUpdates?.length) {
+      const updatedCodes = new Set(evaluated.flightUpdates.map((record) => record.code));
+      live.flightUpdates = [
+        ...evaluated.flightUpdates,
+        ...(live.flightUpdates ?? []).filter((record) => !updatedCodes.has(record.code)),
+      ];
+    }
     live.updatedAt = nowStamp;
     live.updatedBy = 'Gemini Cloud Grounding Checker';
     console.log(`Gemini cloud check finished [${evaluated.status}]:`, live.lastCloudCheck.summary);

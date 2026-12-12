@@ -1,4 +1,5 @@
 import React from 'react';
+import { FlightStatusPanel } from './FlightStatusPanel';
 import {
   AlertTriangle,
   ArrowRight,
@@ -134,6 +135,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </div>
       </section>
 
+      <FlightStatusPanel live={live} isOnline={isOnline} onRefresh={onRefreshLive} />
+
       {/* Instant Today / Pre-trip Focus Panel */}
       <section className="section">
         <div className="section-head">
@@ -258,7 +261,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           >
             <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
               <Lock size={15} color="var(--accent-cobalt)" style={{ flexShrink: 0 }} />
-              <span>当前为公开脱敏版（不含住址/航班号）。可在手机本机导入私人信息包解锁一键回家导航。</span>
+              <span>当前为公开脱敏版（不含私人住址及订座编号）。可在手机本机导入私人信息包解锁一键回家导航。</span>
             </div>
             <button className="action-btn outline sm" style={{ flexShrink: 0 }} onClick={onOpenTools}>
               去导入

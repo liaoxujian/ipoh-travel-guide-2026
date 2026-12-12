@@ -127,11 +127,10 @@ export const App: React.FC = () => {
       }
       try {
         const res = await fetch(`./data/live-updates.json?t=${Date.now()}`, { cache: 'no-store' });
-        if (res.ok) {
-          const data = (await res.json()) as LiveUpdatesData;
-          setLive(data);
-          if (!silent) showToast(`已同步最新远端状态（v${data.version} · ${data.updatedAt}）`);
-        }
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = (await res.json()) as LiveUpdatesData;
+        setLive(data);
+        if (!silent) showToast(`已同步最新巡检记录（v${data.version} · ${data.updatedAt}）`);
       } catch {
         if (!silent) showToast('当前离线或远端不可达，继续使用已缓存数据');
       }
@@ -310,6 +309,7 @@ export const App: React.FC = () => {
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
             onSelectPlace={(pid) => setActivePlaceId(pid)}
+            onRefreshLive={() => fetchLiveUpdates(false)}
             onSetBlockState={handleSetBlockState}
             onToast={showToast}
           />

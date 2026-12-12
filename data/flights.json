@@ -1,0 +1,26 @@
+[
+  {
+    "dayId": "day0",
+    "label": "去程",
+    "code": "AK129",
+    "date": "2026-12-13",
+    "departure": { "iata": "SZX", "name": "深圳宝安国际机场", "terminal": "T3", "time": "03:15" },
+    "arrival": { "iata": "KUL", "name": "吉隆坡国际机场", "terminal": "T2", "time": "07:25" },
+    "counterHint": "深圳机场中文航司目录列 E 区，英文目录列 J 区，请以 T3 当天大屏为准。",
+    "arrivalAirportUrl": "https://www.malaysiaairports.com.my/interactive/klia2/flight-information/arrivals",
+    "airportUrl": "https://www.szairport.com/szairport/hkgs/Airlines.shtml",
+    "airportLinkLabel": "深圳机场航司柜台",
+    "trackerUrl": "https://www.flightstats.com/v2/flight-tracker/AK/129?year=2026&month=12&date=13"
+  },
+  {
+    "dayId": "day3",
+    "label": "返程",
+    "code": "AK122",
+    "date": "2026-12-16",
+    "departure": { "iata": "KUL", "name": "吉隆坡国际机场", "terminal": "T2", "time": "16:20" },
+    "arrival": { "iata": "SZX", "name": "深圳宝安国际机场", "terminal": "T3", "time": "20:45" },
+    "airportUrl": "https://www.malaysiaairports.com.my/interactive/klia2/flight-information/departures",
+    "airportLinkLabel": "吉隆坡 T2 官方出发航班板",
+    "trackerUrl": "https://www.flightstats.com/v2/flight-tracker/AK/122?year=2026&month=12&date=16"
+  }
+]

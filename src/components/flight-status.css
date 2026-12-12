@@ -1,0 +1,66 @@
+.flight-section .section-title, .flight-section .section-link, .flight-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.flight-cards {
+  display: grid;
+  gap: 12px;
+}
+
+.flight-card {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #d9e0d8;
+  border-radius: 16px;
+  background: #fbfaf6;
+  color: #254237;
+}
+
+.flight-card-head, .flight-route {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.flight-card-head strong { font-size: 1.15rem; }
+.flight-card-head span, .flight-note { font-size: .78rem; }
+.flight-badge {
+  flex: none;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #e5ece4;
+}
+
+.flight-route {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 12px 0 4px;
+}
+
+.flight-route > div:last-child {
+  position: relative;
+  text-align: right;
+}
+
+.flight-route-arrow { position: absolute; left: 0; top: 12px; color: #69776b; }
+.flight-airport-time, .flight-airport-code, .flight-airport-name { display: block; }
+.flight-airport-time { font-size: 1.65rem; line-height: 1.15; font-weight: 750; }
+.flight-airport-code { font-size: .86rem; font-weight: 650; }
+.flight-airport-name { font-size: .76rem; }
+.flight-note { margin: 6px 0; color: #4a5b50; }
+.flight-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 12px;
+  margin: 9px 0;
+  padding: 8px 0;
+  border-block: 1px solid #e2e5dd;
+  font-size: .8rem;
+}
+.flight-details dt, .flight-details dd { display: inline; }
+.flight-details dd { margin: 0 0 0 6px; font-weight: 700; }
+.flight-links { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.flight-links a { padding: 5px 0; font-size: .79rem; font-weight: 650; text-decoration: underline; }

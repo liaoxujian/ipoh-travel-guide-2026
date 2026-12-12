@@ -29,6 +29,7 @@ import {
   buildGoogleMapsSearchUrl,
   copyToClipboard,
 } from '../utils/maps';
+import { FlightStatusPanel } from './FlightStatusPanel';
 import { statusLabel } from './PlaceDetailSheet';
 
 interface DayItineraryViewProps {
@@ -40,6 +41,7 @@ interface DayItineraryViewProps {
   onSelectDay: (dayId: string) => void;
   onSelectPlace: (placeId: string) => void;
   onSetBlockState: (blockId: string, state: 'default' | 'done' | 'skipped' | 'plan_b', planBPlaceId?: string) => void;
+  onRefreshLive: () => void;
   onToast: (msg: string) => void;
 }
 
@@ -52,6 +54,7 @@ export const DayItineraryView: React.FC<DayItineraryViewProps> = ({
   onSelectDay,
   onSelectPlace,
   onSetBlockState,
+  onRefreshLive,
   onToast,
 }) => {
   const [routeOpen, setRouteOpen] = useState(true);
@@ -84,6 +87,8 @@ export const DayItineraryView: React.FC<DayItineraryViewProps> = ({
           );
         })}
       </div>
+
+      <FlightStatusPanel dayId={day.id} live={live} isOnline={isOnline} onRefresh={onRefreshLive} />
 
       {/* Day Hero Cover */}
       <div className="editorial-hero" style={{ minHeight: 235 }}>

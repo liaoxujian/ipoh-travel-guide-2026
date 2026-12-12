@@ -2,13 +2,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
+const PUBLIC_FLIGHT_CODES = new Set(['AK129', 'AK122']);
 
 // Generic public-safe patterns + dynamically loaded local private values (so private literals never live in public source!)
 const FORBIDDEN_PATTERNS = [
   { name: 'Private road match', regex: /Jalan Lapangan(?!\s+Siber)/i },
   { name: 'Personal gmail address', regex: /[a-zA-Z0-9._%+-]+@gmail\.com/i },
   { name: 'Windows user home path', regex: /C:\\Users\\[A-Za-z0-9._-]+/i },
-  { name: 'Personal AirAsia flight code', regex: /\bAK\d{3}\b/ },
+  { name: 'Personal AirAsia flight code', regex: /\bAK(?!129\b|122\b)\d{3}\b/i },
   { name: 'Gemini API key pattern', regex: /AIzaSy[A-Za-z0-9_-]{20,}/ },
   { name: 'GitHub token pattern', regex: /\b(ghp|gho|github_pat)_[A-Za-z0-9_]{15,}/ },
   { name: 'OpenAI key pattern', regex: /\bsk-[A-Za-z0-9]{20,}/ },
@@ -27,6 +28,8 @@ if (fs.existsSync(privPath)) {
       { name: 'Return flight', val: priv.flights?.return?.flightNo },
     ];
     for (const item of extra) {
+      if (['Outbound flight', 'Return flight'].includes(item.name)
+        && PUBLIC_FLIGHT_CODES.has(item.val?.replace(/\s/g, '').toUpperCase())) continue;
       if (item.val && item.val.length >= 4) {
         const escaped = item.val.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
         FORBIDDEN_PATTERNS.push({ name: item.name, regex: new RegExp(escaped, 'i') });

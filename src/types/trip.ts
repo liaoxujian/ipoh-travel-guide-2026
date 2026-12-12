@@ -212,7 +212,28 @@ export interface PendingSuggestion {
   status: 'pending_user_review' | 'dismissed' | 'acknowledged';
 }
 
+export interface FlightUpdate {
+  code: string;
+  date: string;
+  from: string;
+  to: string;
+  checkedAt: string;
+  source: { title: string; url: string };
+  status?: 'scheduled' | 'on_time' | 'delayed' | 'boarding' | 'departed' | 'landed' | 'cancelled' | 'diverted';
+  departureTerminal?: string;
+  arrivalTerminal?: string;
+  checkInCounter?: string;
+  departureGate?: string;
+  arrivalGate?: string;
+  baggageBelt?: string;
+  estimatedDeparture?: string;
+  estimatedArrival?: string;
+  actualDeparture?: string;
+  actualArrival?: string;
+}
+
 export interface LiveUpdatesData {
+  flightUpdates?: FlightUpdate[];
   version: string;
   updatedAt: string;
   updatedBy: string;
