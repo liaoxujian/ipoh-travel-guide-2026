@@ -1,0 +1,83 @@
+.photo-prompts {
+  display: grid;
+  gap: 12px;
+}
+
+.photo-prompts h1 {
+  margin: 0;
+  font: 700 26px/1.25 var(--font-serif);
+}
+
+.photo-prompts-intro {
+  margin: 0 0 3px;
+  color: var(--ink-secondary);
+  font-size: 13px;
+}
+
+.photo-prompt-card {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--border-stone);
+  border-radius: var(--r-md);
+  background: var(--bg-card);
+}
+
+.photo-prompt-heading {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.photo-prompt-heading h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.photo-prompt-heading p {
+  margin: 2px 0 0;
+  color: var(--ink-secondary);
+  font-size: 13px;
+}
+
+.photo-prompt-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 39px;
+  height: 39px;
+  color: var(--status-open);
+  background: var(--bg-tint-sage);
+  border-radius: var(--r-sm);
+}
+
+.photo-prompt-card--portrait .photo-prompt-icon {
+  color: var(--accent-cobalt);
+  background: var(--bg-tint-cobalt);
+}
+
+.photo-prompt-copy {
+  width: 100%;
+}
+
+.photo-prompt-details {
+  color: var(--ink-secondary);
+  font-size: 13px;
+}
+
+.photo-prompt-details summary {
+  padding-block: 2px;
+  cursor: pointer;
+}
+
+.photo-prompt-details pre {
+  margin: 8px 0 0;
+  padding: 10px;
+  border-radius: var(--r-sm);
+  background: var(--bg-paper);
+  font: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: text;
+}

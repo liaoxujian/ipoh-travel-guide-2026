@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import {
   CalendarDays,
+  Camera,
   Compass,
   Map as MapIcon,
   ShieldCheck,
@@ -22,6 +23,7 @@ import { HomeView } from './components/HomeView';
 import { DayItineraryView } from './components/DayItineraryView';
 import { PlacesDirectoryView } from './components/PlacesDirectoryView';
 import { ToolsAndOfflineView } from './components/ToolsAndOfflineView';
+import { PhotoPromptsView } from './components/PhotoPromptsView';
 import { PlaceDetailSheet } from './components/PlaceDetailSheet';
 
 declare global {
@@ -53,7 +55,7 @@ function loadJsonStorage<T>(key: string, fallback: T): T {
 }
 
 export const App: React.FC = () => {
-  const [tab, setTab] = useState<'home' | 'itinerary' | 'places' | 'tools'>('home');
+  const [tab, setTab] = useState<'home' | 'itinerary' | 'places' | 'photos' | 'tools'>('home');
   const [selectedDayId, setSelectedDayId] = useState<string>('day1');
   const [activePlaceId, setActivePlaceId] = useState<string | null>(null);
 
@@ -323,6 +325,8 @@ export const App: React.FC = () => {
           />
         )}
 
+        {tab === 'photos' && <PhotoPromptsView onToast={showToast} />}
+
         {tab === 'tools' && (
           <ToolsAndOfflineView
             trip={trip}
@@ -374,6 +378,18 @@ export const App: React.FC = () => {
         >
           <MapIcon size={21} />
           <span>地点图鉴</span>
+        </button>
+        <button
+          type="button"
+          className={`nav-tab ${tab === 'photos' ? 'active' : ''}`}
+          aria-current={tab === 'photos' ? 'page' : undefined}
+          onClick={() => {
+            setTab('photos');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }}
+        >
+          <Camera size={21} aria-hidden="true" />
+          <span>旅拍修图</span>
         </button>
         <button
           className={`nav-tab ${tab === 'tools' ? 'active' : ''}`}
