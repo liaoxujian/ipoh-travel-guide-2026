@@ -14,6 +14,18 @@ const outDir = path.join(ROOT, 'data', 'exports');
 fs.mkdirSync(outDir, { recursive: true });
 fs.mkdirSync(path.join(ROOT, 'output'), { recursive: true });
 
+// Helper to build standard Google Maps api=1 URLs with optional Place ID
+const buildSearchUrl = (query, placeId) => {
+  let u = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+  if (placeId) u += `&query_place_id=${encodeURIComponent(placeId)}`;
+  return u;
+};
+const buildDirUrl = (query, placeId) => {
+  let u = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(query)}`;
+  if (placeId) u += `&destination_place_id=${encodeURIComponent(placeId)}`;
+  return u;
+};
+
 // 1. AI-ready structured JSON (for ChatGPT / Gemini / Muse)
 const aiJson = {
   schema: 'ipoh-travel-ai-handoff/v2',
@@ -54,7 +66,16 @@ const aiJson = {
               status: ov?.status || p.targetDayStatus,
               statusNote: ov?.note || p.statusNote,
               priceRange: p.priceRange,
-              googleMapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.googleMapsQuery)}`,
+              googleMapsPlaceId: p.googleMapsPlaceId || undefined,
+              googleMapsUrl: buildSearchUrl(p.googleMapsQuery, p.googleMapsPlaceId),
+              googleMapsDirectionsUrl: buildDirUrl(p.googleMapsQuery, p.googleMapsPlaceId),
+              mapLinks: (p.mapLinks || []).map((ml) => ({
+                label: ml.label,
+                googleMapsUrl: buildSearchUrl(ml.query, ml.placeId),
+                googleMapsDirectionsUrl: buildDirUrl(ml.query, ml.placeId),
+                note: ml.note || undefined,
+              })),
+              extraLinks: p.extraLinks || undefined,
             }
           : null,
         planBIds: b.planBIds || [],
@@ -108,6 +129,15 @@ for (const d of trip.days) {
       md.push(`- **地址**：${p.address}`);
       md.push(`- **营业与状态**：${p.hours}｜当日状态：\`${ov?.status || p.targetDayStatus}\`（${ov?.note || p.statusNote}）`);
       md.push(`- **参考价**：${p.priceRange}`);
+      md.push(`- **Google Maps**：[查看定位](${buildSearchUrl(p.googleMapsQuery, p.googleMapsPlaceId)})｜[从当前位置导航](${buildDirUrl(p.googleMapsQuery, p.googleMapsPlaceId)})`);
+      if (p.mapLinks?.length) {
+        for (const ml of p.mapLinks) {
+          md.push(`  - 分点定位「${ml.label}」：[查看定位](${buildSearchUrl(ml.query, ml.placeId)})｜[从当前位置导航](${buildDirUrl(ml.query, ml.placeId)})${ml.note ? `（${ml.note}）` : ''}`);
+        }
+      }
+      if (p.extraLinks?.length) {
+        md.push(`  - 查班/参考入口：${p.extraLinks.map((ex) => `[${ex.label}](${ex.url})`).join('｜')}`);
+      }
       md.push(`- **导游一句话**：${p.verdict}`);
     }
     if (b.planBNote) md.push(`- **Plan B / 弹性方案**：${b.planBNote}`);
@@ -189,7 +219,22 @@ const emergencyHtml = `<!doctype html>
           <h3>${esc(b.timeWindow)} · ${esc(b.title)}</h3>
           ${
             p
-              ? `<div class="small"><strong>${esc(p.nameZh)}</strong> (${esc(p.nameLocal)})<br>地址：${esc(p.address)}<br>营业：${esc(p.hours)}<br>参考价：${esc(p.priceRange)}<br>导航：<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.googleMapsQuery)}">Google Maps 打开</a></div>`
+              ? `<div class="small"><strong>${esc(p.nameZh)}</strong> (${esc(p.nameLocal)})<br>地址：${esc(p.address)}<br>营业：${esc(p.hours)}<br>参考价：${esc(p.priceRange)}<br>导航：<a href="${esc(buildSearchUrl(p.googleMapsQuery, p.googleMapsPlaceId))}">查看定位</a> ｜ <a href="${esc(buildDirUrl(p.googleMapsQuery, p.googleMapsPlaceId))}">从当前位置导航</a>${
+                  p.mapLinks?.length
+                    ? `<br>分点：${p.mapLinks
+                        .map(
+                          (ml) =>
+                            `${esc(ml.label)}（<a href="${esc(buildSearchUrl(ml.query, ml.placeId))}">定位</a> / <a href="${esc(buildDirUrl(ml.query, ml.placeId))}">导航</a>）`
+                        )
+                        .join(' · ')}`
+                    : ''
+                }${
+                  p.extraLinks?.length
+                    ? `<br>入口：${p.extraLinks
+                        .map((ex) => `<a href="${esc(ex.url)}">${esc(ex.label)}</a>`)
+                        .join(' ｜ ')}`
+                    : ''
+                }</div>`
               : ''
           }
           ${b.planBNote ? `<div class="small" style="margin-top:5px"><strong>备选：</strong>${esc(b.planBNote)}</div>` : ''}

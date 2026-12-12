@@ -1,24 +1,48 @@
 import type { PlaceItem } from '../types/trip';
 
+export type MapsTarget = Pick<PlaceItem, 'googleMapsQuery' | 'googleMapsPlaceId' | 'coords'>;
+
 /**
- * Standard Google Maps Universal URL (zero API key / zero cost, opens native app on Android & iOS)
+ * Standard Google Maps Universal URL (api=1, zero paid API key / zero Gemini dependency).
+ * Opens the exact pinned venue on mobile/desktop Google Maps using Place ID when available.
  * Ref: https://developers.google.com/maps/documentation/urls/get-started
  */
-export function buildGoogleMapsSearchUrl(place: Pick<PlaceItem, 'googleMapsQuery' | 'coords'>): string {
-  if (place.googleMapsQuery) {
-    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.googleMapsQuery)}`;
+export function buildGoogleMapsSearchUrl(place: MapsTarget): string {
+  const q = place.googleMapsQuery
+    ? place.googleMapsQuery
+    : place.coords
+    ? `${place.coords.lat},${place.coords.lng}`
+    : '';
+  if (!q) return 'https://www.google.com/maps';
+  let url = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+  if (place.googleMapsPlaceId) {
+    url += `&query_place_id=${encodeURIComponent(place.googleMapsPlaceId)}`;
   }
-  if (place.coords) {
-    return `https://www.google.com/maps/search/?api=1&query=${place.coords.lat},${place.coords.lng}`;
-  }
-  return 'https://www.google.com/maps';
+  return url;
 }
 
+/**
+ * Standard Google Maps Directions URL starting from user's live GPS location (origin omitted).
+ * Uses destination_place_id when an exact Place ID is known.
+ */
 export function buildGoogleMapsDirectionsUrl(
-  destinationQuery: string,
-  travelMode: 'driving' | 'transit' | 'walking' = 'driving'
+  place: MapsTarget,
+  travelMode?: 'driving' | 'transit' | 'walking'
 ): string {
-  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(destinationQuery)}&travelmode=${travelMode}`;
+  const dest = place.googleMapsQuery
+    ? place.googleMapsQuery
+    : place.coords
+    ? `${place.coords.lat},${place.coords.lng}`
+    : '';
+  if (!dest) return 'https://www.google.com/maps';
+  let url = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(dest)}`;
+  if (place.googleMapsPlaceId) {
+    url += `&destination_place_id=${encodeURIComponent(place.googleMapsPlaceId)}`;
+  }
+  if (travelMode) {
+    url += `&travelmode=${travelMode}`;
+  }
+  return url;
 }
 
 export async function copyToClipboard(text: string): Promise<boolean> {

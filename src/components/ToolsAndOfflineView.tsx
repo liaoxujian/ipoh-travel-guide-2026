@@ -267,7 +267,30 @@ export const ToolsAndOfflineView: React.FC<ToolsAndOfflineViewProps> = ({
           {live?.lastCloudCheck && (
             <div className="kv-row">
               <div className="kv-label">云端巡检</div>
-              <div className="kv-val">{live.lastCloudCheck.summary}</div>
+              <div className="kv-val">
+                <div style={{ marginBottom: 4 }}>
+                  <span
+                    className={`status-tag ${
+                      live.lastCloudCheck.status === 'ok'
+                        ? 'open'
+                        : live.lastCloudCheck.status === 'error'
+                        ? 'closed'
+                        : live.lastCloudCheck.status === 'unverified'
+                        ? 'warn'
+                        : 'cobalt'
+                    }`}
+                  >
+                    {live.lastCloudCheck.status === 'ok'
+                      ? '已核实（有出处）'
+                      : live.lastCloudCheck.status === 'unverified'
+                      ? '未核实（缺出处）'
+                      : live.lastCloudCheck.status === 'error'
+                      ? '巡检失败'
+                      : '未配置 Key（未启用）'}
+                  </span>
+                </div>
+                <div>{live.lastCloudCheck.summary}</div>
+              </div>
             </div>
           )}
         </div>
@@ -325,7 +348,7 @@ export const ToolsAndOfflineView: React.FC<ToolsAndOfflineViewProps> = ({
               type="text"
               value={quickDriver}
               onChange={(e) => setQuickDriver(e.target.value)}
-              placeholder="例：陈师傅 +60 12-xxx / 约 23:00 One World 正门"
+              placeholder="例：陈师傅 +60 12-xxx / KLIA T2 到达接客区或雪邦确认接车点"
               style={{
                 width: '100%',
                 marginTop: 4,

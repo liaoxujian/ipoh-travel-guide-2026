@@ -8,7 +8,9 @@ import {
   Clock,
   CloudRain,
   Copy,
+  ExternalLink,
   Info,
+  MapPin,
   Navigation,
   RefreshCw,
   Route,
@@ -22,7 +24,11 @@ import type {
   PublicTripData,
   UserLocalState,
 } from '../types/trip';
-import { buildGoogleMapsSearchUrl, copyToClipboard } from '../utils/maps';
+import {
+  buildGoogleMapsDirectionsUrl,
+  buildGoogleMapsSearchUrl,
+  copyToClipboard,
+} from '../utils/maps';
 import { statusLabel } from './PlaceDetailSheet';
 
 interface DayItineraryViewProps {
@@ -208,7 +214,8 @@ export const DayItineraryView: React.FC<DayItineraryViewProps> = ({
             const effStatus = liveOv?.status || place.targetDayStatus;
             const badge = statusLabel(effStatus);
             const coverPhoto = place.photos[0];
-            const mapsUrl = buildGoogleMapsSearchUrl(place);
+            const mapsSearchUrl = buildGoogleMapsSearchUrl(place);
+            const mapsDirUrl = buildGoogleMapsDirectionsUrl(place);
 
             return (
               <article
@@ -323,10 +330,107 @@ export const DayItineraryView: React.FC<DayItineraryViewProps> = ({
                     </div>
                   )}
 
+                  {place.mapLinks && place.mapLinks.length > 0 && (
+                    <div
+                      style={{
+                        marginTop: 8,
+                        padding: '9px 10px',
+                        borderRadius: 10,
+                        background: 'var(--bg-paper)',
+                        border: '1px solid var(--border-stone)',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: 8,
+                      }}
+                    >
+                      <div style={{ fontSize: 11.5, fontWeight: 700, color: 'var(--ink-secondary)' }}>
+                        分点精准定位（区分大巴下车区与司机接人点，切勿导去 T1）：
+                      </div>
+                      {place.mapLinks.map((ml, idx) => (
+                        <div key={idx} style={{ display: 'flex', flexDirection: 'column', gap: 5 }}>
+                          <div style={{ fontSize: 12, fontWeight: 600, color: 'var(--ink-primary)' }}>
+                            {ml.label}
+                            {ml.note && (
+                              <span style={{ fontWeight: 400, color: 'var(--ink-muted)', marginLeft: 5 }}>
+                                · {ml.note}
+                              </span>
+                            )}
+                          </div>
+                          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                            <a
+                              href={buildGoogleMapsSearchUrl({ googleMapsQuery: ml.query, googleMapsPlaceId: ml.placeId })}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="action-btn outline sm"
+                              onClick={(e) => {
+                                if (!isOnline) {
+                                  e.preventDefault();
+                                  onToast('当前断网：请点“复制名”，粘贴进手机离线 Google Maps 查看');
+                                }
+                              }}
+                            >
+                              <MapPin size={12} /> 查看定位
+                            </a>
+                            <a
+                              href={buildGoogleMapsDirectionsUrl({ googleMapsQuery: ml.query, googleMapsPlaceId: ml.placeId })}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="action-btn cobalt sm"
+                              onClick={(e) => {
+                                if (!isOnline) {
+                                  e.preventDefault();
+                                  onToast('当前断网：请点“复制名”，粘贴进手机离线 Google Maps 导航');
+                                }
+                              }}
+                            >
+                              <Navigation size={12} /> 从当前位置导航
+                            </a>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+
+                  {place.extraLinks && place.extraLinks.length > 0 && (
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 8 }}>
+                      {place.extraLinks.map((el, idx) => (
+                        <a
+                          key={idx}
+                          href={el.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="action-btn outline sm"
+                          onClick={(e) => {
+                            if (!isOnline) {
+                              e.preventDefault();
+                              onToast('当前断网，请联网后查看当天官网班次');
+                            }
+                          }}
+                        >
+                          <ExternalLink size={12} /> {el.label}
+                        </a>
+                      ))}
+                    </div>
+                  )}
+
                   {/* One-Handed Primary Action Row */}
                   <div className="stop-actions">
                     <a
-                      href={mapsUrl}
+                      href={mapsSearchUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="action-btn outline sm"
+                      onClick={(e) => {
+                        if (!isOnline) {
+                          e.preventDefault();
+                          onToast('当前断网：请点“复制名”，粘贴进手机离线 Google Maps 查看');
+                        }
+                      }}
+                    >
+                      <MapPin size={13} /> 查看定位
+                    </a>
+                    <a
+                      href={mapsDirUrl}
                       target="_blank"
                       rel="noreferrer"
                       className="action-btn cobalt sm"
@@ -337,7 +441,7 @@ export const DayItineraryView: React.FC<DayItineraryViewProps> = ({
                         }
                       }}
                     >
-                      <Navigation size={13} /> 导航
+                      <Navigation size={13} /> 从当前位置导航
                     </a>
                     <button className="action-btn outline sm" onClick={() => handleCopy(place.nameLocal)}>
                       <Copy size={13} /> 复制名

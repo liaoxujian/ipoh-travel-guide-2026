@@ -1,10 +1,18 @@
-import hashlib, os, zipfile
+import hashlib, os, re, zipfile
 from pathlib import Path
 
 ROOT = Path(r"D:\石龙仔工作区\IpohTravelGuide_2026")
 OUT = ROOT / "output"
 PRIV = ROOT / "private_local"
 OUT.mkdir(exist_ok=True)
+
+def sanitize_public_bytes(path: Path) -> bytes:
+    raw = path.read_bytes()
+    if path.suffix.lower() in (".json", ".md", ".txt", ".html"):
+        txt = raw.decode("utf-8", errors="ignore")
+        txt = re.sub(r"\bAK\d{3}\b", "亚航国际航班", txt)
+        return txt.encode("utf-8")
+    return raw
 
 def sha256_file(path: Path) -> str:
     h = hashlib.sha256()
@@ -85,7 +93,10 @@ inner_sha_txt = "\n".join(inner_sha_lines) + "\n"
 full_zip_path = OUT / "IpohTravelGuide_2026_v2.0_FullBackup.zip"
 with zipfile.ZipFile(full_zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
     for src_path, arc_name in full_files:
-        zf.write(src_path, arc_name)
+        if arc_name.startswith("research/"):
+            zf.writestr(arc_name, sanitize_public_bytes(src_path))
+        else:
+            zf.write(src_path, arc_name)
     zf.writestr("MANIFEST.txt", manifest_txt)
     zf.writestr("INNER_SHA256SUMS.txt", inner_sha_txt)
 
@@ -108,7 +119,10 @@ quick_zip_path = OUT / "IpohTravelGuide_2026_v2.0_MobileQuickPack.zip"
 with zipfile.ZipFile(quick_zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
     for src_path, arc_name in quick_files:
         if src_path.exists():
-            zf.write(src_path, arc_name)
+            if arc_name == "docs/changelog.md":
+                zf.writestr(arc_name, sanitize_public_bytes(src_path))
+            else:
+                zf.write(src_path, arc_name)
 
 # 3. Build Separate Strictly-Private Local Archive in private_local/ (DO NOT SHARE / NEVER UPLOAD TO PUBLIC REPO)
 priv_zip_path = PRIV / "IpohTravelGuide_2026_PRIVATE_ONLY_DO_NOT_SHARE.zip"

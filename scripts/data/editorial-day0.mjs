@@ -26,6 +26,7 @@ export const DAY0_EDITORIAL = {
     ],
     practicalTips: [
       '进 L1 巴士候车闸机前务必先上洗手间、买好水：现在扫码进站后没有洗手间且不能二次出入',
+      '请区分两个机场点位：坐进城/回程大巴去 Gateway@klia2 Level 1 交通枢纽（Transportation Hub）；若晚间司机确认到机场接人，请约定 KLIA T2 到达公共接客区（勿去 KLIA T1）',
       '抵达大厅 ATM 银联/Visa 取现通常比柜台现金换汇汇率更友好，建议取少量马币零钱（RM 100–200 应急，怡保老字号与明裕花生糖只收现金）',
       '如真困到睁不开眼，Gateway@klia2 Level 1 就有陆侧 CapsuleTransit 钟点舱与独立淋浴间'
     ],
@@ -91,10 +92,10 @@ export const DAY0_EDITORIAL = {
     targetDayStatus: 'open',
     statusNote: '旧人工寄存柜台已撤，Dr. Locker 为站内唯一官方寄存点；按单次存取设计，切勿中途反复开柜',
     priceRange: '小柜 RM 10｜中柜 RM 20–30｜大柜 RM 50–55 / 24 小时（无现金扫码/刷卡为主，亦备少量现金）',
-    durationHint: '存/取行李约 10 分钟；夜间取包后步行 5–8 分钟即达 Muzium Negara MRT',
-    verdict: '已把行李带进市区时，可在 KL Sentral 临时寄存。',
-    summary: 'KL Sentral 站内两处 Dr. Locker 自助柜分别位于 Level 1（往 Muzium Negara MRT 通道 / NU Sentral 扶梯旁）与 Level 2（ETS 进站口 / Richiamo Coffee 楼上），24 小时随时可取。',
-    story: '以前老攻略常提到的 KTM 人工寄存柜台早已退出历史舞台，如今 KL Sentral 站内唯一的正规寄存就是 **Dr. Locker**。最实用的是它的 **Level 1 点位**——正好就在你晚上要走去 Muzium Negara MRT 地铁站的空调连廊口，取完箱子拖着走 5 分钟就直接上 Kajang Line 绿线，一条直线不绕路。\n\n不过老实说，Dr. Locker 在 Google 上的评分只有 2.8–3.0 分，槽点非常集中：第一，多数柜门严格实行「一存一取」，中途开柜拿东西可能直接结束订单重新计费；第二，付款前柜门不会预先打开给你比划大小；第三，周末上午大柜偶有紧俏。所以存包前务必把今天要用的充电宝、雨伞、薄外套、纸巾一次性掏进随身小包！',
+    durationHint: '存/取行李约 10 分钟；下楼即接 KL Sentral LG 机场大巴站（Jalan Tun Sambanthan 一侧）',
+    verdict: '若把行李带进了市区，可在 KL Sentral 临时寄存；不过首晚统一优先轻装，在 T2 寄好再进城通常更顺。',
+    summary: 'KL Sentral 站内两处 Dr. Locker 自助柜分别位于 Level 1（NU Sentral 扶梯与地铁通道旁）与 Level 2（ETS 进站口 / Richiamo Coffee 楼上），24 小时随时可取。',
+    story: '以前老攻略常提到的 KTM 人工寄存柜台早已退出历史舞台，如今 KL Sentral 站内唯一的正规寄存就是 **Dr. Locker**。如果在市区日用房退房后不便寄放，Level 1 点位靠近通道与扶梯，取完行李后可直接顺着指示牌下到底层（LG Floor）机场巴士站，上车去 KLIA T2。\n\n不过老实说，Dr. Locker 在 Google 上的评分只有 2.8–3.0 分，槽点非常集中：第一，多数柜门严格实行「一存一取」，中途开柜拿东西可能直接结束订单重新计费；第二，付款前柜门不会预先打开给你比划大小；第三，周末上午大柜偶有紧俏。所以存包前务必把今天要用的充电宝、雨伞、薄外套、纸巾一次性掏进随身小包！',
     highlights: [
       '24 小时自助存取，周日晚 19:30–21:00 取箱毫无关门焦虑',
       'Level 1 柜组就在往 Muzium Negara MRT 通道旁，动线最顺',
@@ -273,15 +274,15 @@ export const DAY0_EDITORIAL = {
     durationHint: '弹性 1.5–2.5 小时',
     verdict: '都在同一条 MRT 绿线上：下午精力够就挑一处吹冷气、喝杯咖啡消磨时光，绝不两头跑。',
     summary: '从 Pasar Seni 搭 MRT Kajang 绿线 2 站即到 Bukit Bintang（十号胡同/柏威年），3 站即到 Tun Razak Exchange（吉隆坡最新地标商场 + 10 英亩免费屋顶公园）。',
-    story: '为什么下午这两个地方最适合「二选一」？因为它们跟上午的 Pasar Seni、傍晚乘机场大巴的 KL Sentral的动线方便，可搭 MRT 回 Muzium Negara 再步行到 KL Sentral！\n\n怎么选最顺心？想吃点老吉隆坡风味（金莲记福建面、颂记牛肉面）或买买逛逛，选 **Bukit Bintang（十号胡同 + 柏威年 Pavilion）**；想看吉隆坡 2024–2026 最新的摩天大楼天际线、在 10 英亩的免费屋顶空中花园（TRX City Park）散步吹晚风、找家宽敞咖啡馆瘫着充电，**The Exchange TRX** 是质感最高、最不拥挤的选择。',
+    story: '为什么下午这一带最适合作为弹性片区？因为它们与上午的 Pasar Seni、附近的榴心花园，以及傍晚乘机场大巴回 KLIA T2 的 KL Sentral 都顺路，随时能搭轨道交通撤回 KL Sentral 底层巴士站！\n\n怎么选最顺心？想吃点老吉隆坡风味、顺便加吃一顿榴莲（步行可达榴心花园）或买买逛逛，选 **Bukit Bintang（十号胡同 + 柏威年 Pavilion）**；想在宽敞冷气空间散步吹晚风、在 10 英亩的免费屋顶空中花园（TRX City Park）或咖啡馆瘫着充电，**The Exchange TRX** 是质感最高、最不拥挤的选择。',
     highlights: [
       'Pasar Seni → Bukit Bintang（2 站）→ TRX（3 站），MRT 绿线一线贯通',
       'TRX 屋顶 10 英亩免费空中花园视野极佳，傍晚看夕阳与 106 交易塔很出片',
       '十号胡同（Lot 10 LG 层）汇聚多家大马老字号，冷气食阁干净卫生'
     ],
     practicalTips: [
-      '只选一处！如果上午红眼已经累了，果断跳过直接回日用房休息或找一家安静咖啡馆坐着',
-      '最迟 19:15 左右坐 MRT 绿线回 Muzium Negara 站，步行进 KL Sentral 取行李'
+      '完全按当天体力决定！若上午红眼已经累了，果断跳过直接回日用房休息或找一家安静咖啡馆坐着',
+      '最迟 19:00–19:30 左右从市区出发回 KL Sentral LG 机场大巴站（建议搭乘 19:30–20:00 建议窗口班次回 KLIA T2）'
     ],
     pros: ['全室内强冷气、地铁直达无堵车', 'TRX 空间开阔新净，有大片休息座椅与免费屋顶公园'],
     cons: ['周日下午武吉免登地面人车拥堵，尽量走地下/空桥地铁连廊'],
@@ -341,5 +342,95 @@ export const DAY0_EDITORIAL = {
     pros: ['下飞机步行即达、24 小时随到随洗、极度省心'],
     cons: ['单人 3 小时 RM 135 偏贵，两人合计 RM 270 远不如市区正规酒店日用房'],
     risks: ['切勿误订 Airside（Gate Q）禁区分店，入境后无法折返禁区']
+  },
+
+  'klia-t2-transport-hub': {
+    nameZh: 'KLIA T2 巴士枢纽｜Level 1 下车与购票区',
+    nameLocal: 'Transportation Hub, Level 1, Gateway@klia2',
+    category: 'transport',
+    area: '雪邦 · KLIA T2 L1',
+    hours: '全天多时段大巴运营（具体首末班以 SkyBus / Aerobus 当日售票页为准）；Baggage Solutions L1-08 标注 24 小时',
+    targetDayStatus: 'open',
+    statusNote: '用于区分「机场大巴上下车/买票区（Level 1）」与「KLIA T2 主楼/司机接人点」；切勿导航至 T1。',
+    priceRange: 'KLIA T2 ↔ KL Sentral 大巴单程约 RM 16（以当日窗口/官网实价为准）',
+    durationHint: '由到达厅乘扶梯下至 Level 1 约 5–10 分钟',
+    verdict: '机场大巴下车、买票与寄存行李都在 Gateway@klia2 最底层 Level 1；与司机约接人则另看 KLIA T2 主楼定位。',
+    summary: 'KLIA Terminal 2 所有进出吉隆坡市区的机场大巴（SkyBus / Aerobus / Airport Coach）与 Baggage Solutions 行李寄存点（L1-08）均集中在此层。',
+    story: '把机场主楼与 Level 1 巴士枢纽拆成两个独立定位非常实用：坐 Aerobus 或 SkyBus 从 KL Sentral 回到机场时，车会停在 Gateway@klia2 的 Level 1；你需要先在这里下车并取回行李（若早上有寄放在 L1-08），然后再确认当晚是要在 T2 主楼/公共到达接人区等司机，还是在朋友与工作人员明确确认后前往雪邦赛车场。\n\n注意不要把 T1 与 T2 之间的航站楼免费接驳误当作雪邦赛车场的赛事接驳。',
+    highlights: [
+      'SkyBus / Aerobus 大巴上下车与柜台集中层',
+      '与 L1-08 Baggage Solutions 行李寄存点同层',
+      '严格对应 KLIA Terminal 2，不混入 T1 路线'
+    ],
+    practicalTips: [
+      '大巴进站刷码闸机后无洗手间，上车前请先在商业区解决',
+      '若司机确认在 T2 接人，取完行李后按到达接客层指示前往双方约好的公共标志位，勿在孤立车流区等车'
+    ],
+    pros: ['机场大巴与寄存同层，搬行李距离最短'],
+    cons: ['高峰期大巴闸口附近人流密集，与朋友/司机约接车应先移步宽敞明亮的公共标识位'],
+    risks: ['切勿误选 KLIA Terminal 1（T1）；机场接驳巴士不等同于任何赛事接驳']
+  },
+
+  'yik-see-ho-bkt': {
+    nameZh: '驰名瓦煲肉骨茶｜Pudu 可选美食',
+    nameLocal: 'Restaurant Bak Kut Teh Yik See Ho (Pudu)',
+    category: 'food',
+    area: '吉隆坡 · Pudu 半山芭',
+    hours: '参考 10:00–22:00（逢周一休息；部分旧帖提及较晚时段，近期公开列表多标至 22:00，以当日店面/地图为准）',
+    targetDayStatus: 'open',
+    statusNote: 'Day 0 白天可选美食第一站（建议先来吃肉骨茶再去 Bukit Bintang 榴心花园）；累了随时跳过，绝不硬打卡。',
+    priceRange: '参考约 RM 20–40/人（视实际点菜与当日菜单而定，不作定价保证）',
+    durationHint: '弹性约 45–60 分钟',
+    verdict: '红眼落地想补一口浓郁热食时，半山芭的干肉骨茶与瓦煲汤很合胃口；完全随当天精神选去。',
+    summary: '位于半山芭 20 Jalan Landak，以焦香浓稠的干肉骨茶与传统药材瓦煲汤闻名。建议安排在榴心花园之前先垫肚吃咸口热食。',
+    story: '驰名瓦煲肉骨茶（Yik See Ho Bak Kut Teh）就在半山芭 Jalan Landak，距离吉隆坡老城和武吉免登都不远。红眼航班落地进城后，如果中午或下午想来一锅热乎的肉骨茶，这里比吃冰凉甜品更让人踏实。\n\n网上粉丝打卡海报中常提到的「特定同款座位夜间才开放」「RM 20–40 消费」「支持支付宝/现金」等，属于过往攻略整理口径；具体营业细节、当天座位分配及支付方式可能变化，请到店后按现场菜单与店员安排为准，不建议直接视为承诺。',
+    highlights: [
+      '干肉骨茶（酱香微辣）与瓦煲汤肉骨茶双主打',
+      '配菜可选豆卜、油条、冬菇鸡脚、猪脚醋等',
+      '与武吉免登榴心花园距离仅约十来分钟车程，顺路不折返'
+    ],
+    orderingTips: [
+      '干肉骨茶（炒干收汁版，风味较重）与传统瓦煲汤肉骨茶二选一或各一小份分食',
+      '豆卜、油条吸汤很搭；晚上还要坐大巴或北上，注意别吃得过饱过腻'
+    ],
+    practicalTips: [
+      '通常不接受预约、先到先得；建议避开整点饭市高峰',
+      '建议先来吃肉骨茶，再打 Grab 去 11 Tengkat Tong Shin 的榴心花园',
+      '若电召车/导航需精确位置，直接使用本卡片内置的 Place ID 导航按钮，不用手动搜拼音'
+    ],
+    pros: ['正宗 Pudu 瓦煲肉骨茶老字号风味，热汤干锅选择多'],
+    cons: ['周末/饭点可能需要等位；座位较紧凑'],
+    risks: ['营业时间在不同平台略有差异（多显示 10:00–22:00），周日傍晚前往前建议先看即时营业状态并备少量马币现金']
+  },
+
+  'duriyen-garden': {
+    nameZh: '榴心花园｜Bukit Bintang 可选榴莲',
+    nameLocal: 'Duriyen Garden (Bukit Bintang)',
+    category: 'food',
+    area: '吉隆坡 · 武吉免登 Bukit Bintang',
+    hours: '参考每日 12:00–22:30（榴莲旺季部分资料曾见延至 24:00，当日视现货库存为准）',
+    targetDayStatus: 'open',
+    statusNote: 'Day 0 白天可选美食第二站（建议吃完 Pudu 肉骨茶后过来）；纯属可选甜口加餐，体力不够可省略。',
+    priceRange: '参考约 RM 50–100/人（新鲜榴莲按品种与当日时价现场计价）',
+    durationHint: '弹性约 40–60 分钟',
+    verdict: '若在武吉免登一带还有胃口与精力，可在吃过肉骨茶后顺道坐下来尝新鲜榴莲或猫山王炖燕窝。',
+    summary: '位于武吉免登 11 Tengkat Tong Shin，靠近阿罗街与十号胡同商圈。建议先在 Pudu 吃完肉骨茶再过来品尝，并且务必在店内吃完再继续行程。',
+    story: '榴心花园（Duriyen Garden）藏在武吉免登的 Tengkat Tong Shin，离 Bukit Bintang MRT 与十号胡同都不算远，适合作为下午自由活动时的一站可选榴莲甜品歇脚。\n\n强烈提示一条东南亚出行铁律：**无论多好吃，千万不要把新鲜未密封榴莲带上酒店房间、Grab 车厢、MRT 地铁或晚间回机场的大巴**——马来西亚几乎所有封闭交通与住宿都对榴莲气味严禁并可能罚款。店内吃完、用湿巾洗手漱口后再出发，最稳妥体面。',
+    highlights: [
+      '提供多款鲜开榴莲拼盘及猫山王炖燕窝等甜品',
+      '紧邻 Bukit Bintang 核心商圈，吃完方便直接去坐 MRT 转回 KL Sentral'
+    ],
+    orderingTips: [
+      '点单前当场问清所选品种当天的单价、总重估算与开果政策',
+      '若不想吃太饱，小份拼盘或一碗猫山王甜品分食即可，别买整颗外带'
+    ],
+    practicalTips: [
+      '建议放在 Pudu 肉骨茶之后作为顺路甜口站；若当天只想早点休息，直接跳过无妨',
+      '网传海报里的 RM 50–100 消费区间与支付宝/刷卡/驱蚊液等细节不保证恒定不变，结账前现场确认',
+      '严禁携带新鲜榴莲进日用房、电召车、轨道交通与机场大巴！'
+    ],
+    pros: ['位置靠近武吉免登商圈，能一次性尝到多种榴莲与甜品'],
+    cons: ['时价浮动较大；巷弄傍晚车流偏慢'],
+    risks: ['未按当日时价问清前别急着开整颗果；留意时间，最迟 19:00–19:30 启程回 KL Sentral 底层巴士站']
   },
 };

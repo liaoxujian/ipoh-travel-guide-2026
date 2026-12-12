@@ -19,7 +19,11 @@ import {
   X,
 } from 'lucide-react';
 import type { DayStatus, PlaceItem } from '../types/trip';
-import { buildGoogleMapsSearchUrl, copyToClipboard } from '../utils/maps';
+import {
+  buildGoogleMapsDirectionsUrl,
+  buildGoogleMapsSearchUrl,
+  copyToClipboard,
+} from '../utils/maps';
 import { PhotoLightbox } from './PhotoLightbox';
 
 interface PlaceDetailSheetProps {
@@ -60,7 +64,8 @@ export const PlaceDetailSheet: React.FC<PlaceDetailSheetProps> = ({
   const effStatus = liveOverride?.status || place.targetDayStatus;
   const effNote = liveOverride?.note || place.statusNote;
   const badge = statusLabel(effStatus);
-  const mapsUrl = buildGoogleMapsSearchUrl(place);
+  const mapsSearchUrl = buildGoogleMapsSearchUrl(place);
+  const mapsDirUrl = buildGoogleMapsDirectionsUrl(place);
 
   const handleCopyLocal = async () => {
     const ok = await copyToClipboard(place.nameLocal);
@@ -102,7 +107,7 @@ export const PlaceDetailSheet: React.FC<PlaceDetailSheetProps> = ({
             </div>
           </div>
           <a
-            href={mapsUrl}
+            href={mapsDirUrl}
             target="_blank"
             rel="noreferrer"
             className="action-btn cobalt sm"
@@ -131,25 +136,99 @@ export const PlaceDetailSheet: React.FC<PlaceDetailSheetProps> = ({
           <div className="detail-local">{place.nameLocal}</div>
 
           {/* Primary One-Handed Utility Bar */}
-          <div className="quick-actions" style={{ marginBottom: 14 }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 14 }}>
             <a
-              href={mapsUrl}
+              href={mapsSearchUrl}
               target="_blank"
               rel="noreferrer"
-              className="action-btn primary sm"
+              className="action-btn outline sm"
+              style={{ flex: '1 1 120px' }}
               onClick={(e) => {
                 if (!isOnline) {
                   e.preventDefault();
-                  onToast('离线状态下无法联网打开外部地图，请点右侧“复制当地名”并在已下载的离线地图中粘贴');
+                  onToast('离线状态下无法联网打开外部地图，请点“复制当地名”并在离线地图中粘贴');
                 }
               }}
             >
-              <Navigation size={14} /> Google 导航
+              <MapPin size={14} /> 查看定位
             </a>
-            <button className="action-btn outline sm" onClick={handleCopyLocal}>
-              <Copy size={14} /> 复制当地名 (Grab)
+            <a
+              href={mapsDirUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="action-btn primary sm"
+              style={{ flex: '1 1 135px' }}
+              onClick={(e) => {
+                if (!isOnline) {
+                  e.preventDefault();
+                  onToast('离线状态下无法联网打开外部地图，请点“复制当地名”并在已下载的离线地图中粘贴');
+                }
+              }}
+            >
+              <Navigation size={14} /> 从当前位置导航
+            </a>
+            <button
+              className="action-btn outline sm"
+              style={{ flex: '1 1 100%' }}
+              onClick={handleCopyLocal}
+            >
+              <Copy size={14} /> 复制当地名 (Grab 用)
             </button>
           </div>
+
+          {/* Sub-Location Dual Map Links (e.g. T2 Terminal vs T2 Level 1 Transportation Hub) */}
+          {place.mapLinks && place.mapLinks.length > 0 && (
+            <div className="alert-box info" style={{ marginBottom: 14 }}>
+              <div style={{ fontWeight: 700, fontSize: 13, marginBottom: 8 }}>
+                分点精准定位（区分大巴下车区与司机接人点）
+              </div>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+                {place.mapLinks.map((ml, idx) => (
+                  <div key={idx}>
+                    <div style={{ fontSize: 12.5, fontWeight: 600, marginBottom: 5 }}>
+                      {ml.label}
+                      {ml.note && <span style={{ fontWeight: 400, opacity: 0.85 }}> · {ml.note}</span>}
+                    </div>
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 7 }}>
+                      <a
+                        href={buildGoogleMapsSearchUrl({ googleMapsQuery: ml.query, googleMapsPlaceId: ml.placeId })}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="action-btn outline sm"
+                      >
+                        <MapPin size={13} /> 查看定位
+                      </a>
+                      <a
+                        href={buildGoogleMapsDirectionsUrl({ googleMapsQuery: ml.query, googleMapsPlaceId: ml.placeId })}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="action-btn cobalt sm"
+                      >
+                        <Navigation size={13} /> 从当前位置导航
+                      </a>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {/* Extra Official Schedule Links (e.g., SkyBus / Aerobus live timetable) */}
+          {place.extraLinks && place.extraLinks.length > 0 && (
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 14 }}>
+              {place.extraLinks.map((el, idx) => (
+                <a
+                  key={idx}
+                  href={el.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="action-btn outline sm"
+                >
+                  <ExternalLink size={13} /> {el.label}
+                </a>
+              ))}
+            </div>
+          )}
 
           {/* Photo Gallery or Honest No-Open-Photo Notice */}
           {place.photos.length > 0 ? (
@@ -199,7 +278,7 @@ export const PlaceDetailSheet: React.FC<PlaceDetailSheetProps> = ({
                 <strong>诚实图源说明：</strong>该本地小店/灵活节点暂无公开可再发布的免费许可实拍图（绝不用 AI 图或别处照片冒充）。
               </div>
               {isOnline && (
-                <a href={mapsUrl} target="_blank" rel="noreferrer" className="action-btn outline sm" style={{ flexShrink: 0 }}>
+                <a href={mapsSearchUrl} target="_blank" rel="noreferrer" className="action-btn outline sm" style={{ flexShrink: 0 }}>
                   看地图实景 <ExternalLink size={12} />
                 </a>
               )}

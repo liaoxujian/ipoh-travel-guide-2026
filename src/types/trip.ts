@@ -32,6 +32,13 @@ export interface PhotoAsset {
   isHistoric?: boolean;
 }
 
+export interface MapSubLink {
+  label: string;
+  query: string;
+  placeId?: string;
+  note?: string;
+}
+
 export interface PlaceItem {
   id: string;
   nameZh: string;
@@ -42,6 +49,9 @@ export interface PlaceItem {
   area: string;
   address: string;
   googleMapsQuery: string;
+  googleMapsPlaceId?: string;
+  mapLinks?: MapSubLink[];
+  extraLinks?: { label: string; url: string }[];
   coords?: { lat: number; lng: number }; // ONLY for public landmarks, NEVER private home!
   phone?: string;
   officialUrl?: string;
@@ -218,7 +228,7 @@ export interface LiveUpdatesData {
   lastCloudCheck?: {
     ranAt: string;
     model: string;
-    status: 'ok' | 'skipped_no_key' | 'error';
+    status: 'ok' | 'unverified' | 'skipped_no_key' | 'error';
     summary: string;
   };
 }

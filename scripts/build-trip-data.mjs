@@ -223,10 +223,60 @@ function extractEvidence(id) {
 const STATIC_META = {
   'klia-t2': {
     address: 'KLIA Terminal 2 (klia2), 64000 Sepang, Selangor, Malaysia',
-    googleMapsQuery: 'KLIA Terminal 2 klia2 Gateway Sepang',
+    googleMapsQuery: 'KLIA Terminal 2 (klia2), 64000 Sepang, Selangor, Malaysia',
     officialUrl: 'https://www.klia2.info/',
+    mapLinks: [
+      {
+        label: 'KLIA T2 主楼 / 司机接人点',
+        query: 'KLIA Terminal 2 (klia2), 64000 Sepang, Selangor, Malaysia',
+        note: '若司机确认在机场接人，在此到达公共接客区等候（勿去 T1）',
+      },
+      {
+        label: 'T2 Level 1 巴士枢纽（机场大巴下车/购票）',
+        query: 'Transportation Hub, Level 1, Gateway@klia2, KLIA Terminal 2, Sepang',
+        note: '机场大巴下车、购票及 L1-08 行李寄存同层',
+      },
+    ],
     dayIds: ['day0', 'day3'],
     isMainline: true,
+  },
+  'klia-t2-transport-hub': {
+    address: 'Transportation Hub, Level 1, Gateway@klia2, KLIA Terminal 2, 64000 Sepang, Selangor',
+    googleMapsQuery: 'Transportation Hub, Level 1, Gateway@klia2, KLIA Terminal 2, Sepang',
+    officialUrl: 'https://www.gatewayklia2.com.my/',
+    mapLinks: [
+      {
+        label: 'T2 Level 1 Transportation Hub（机场大巴下车区）',
+        query: 'Transportation Hub, Level 1, Gateway@klia2, KLIA Terminal 2, Sepang',
+        note: 'SkyBus / Aerobus 上下车与购票层',
+      },
+      {
+        label: 'KLIA Terminal 2 主航站楼（司机接人点）',
+        query: 'KLIA Terminal 2 (klia2), 64000 Sepang, Selangor, Malaysia',
+        note: '区分司机接人主楼与大巴下车层（勿导航去 KLIA T1）',
+      },
+    ],
+    extraLinks: [
+      { label: 'SkyBus 当天班次查询', url: 'https://www.skybus.com.my/' },
+      { label: 'Aerobus 当天班次查询', url: 'https://www.aerobus.com.my/bus-schedules' },
+    ],
+    dayIds: ['day0', 'day3'],
+    isMainline: true,
+  },
+  'yik-see-ho-bkt': {
+    address: '20 Jalan Landak, Pudu, 55100 Kuala Lumpur, Malaysia',
+    googleMapsQuery: 'Yik See Ho Bak Kut Teh, 20 Jalan Landak, Pudu, Kuala Lumpur',
+    googleMapsPlaceId: 'ChIJF-mU8iM2zDER8iSr3TF1l-8',
+    phone: '+60 12-789 2293',
+    dayIds: ['day0'],
+    isMainline: false,
+  },
+  'duriyen-garden': {
+    address: '11 Tengkat Tong Shin, Bukit Bintang, 50200 Kuala Lumpur, Malaysia',
+    googleMapsQuery: 'Duriyen Garden, 11 Tengkat Tong Shin, Bukit Bintang, Kuala Lumpur',
+    googleMapsPlaceId: 'ChIJKXonZS43zDER4_OFCrZ2wmg',
+    dayIds: ['day0'],
+    isMainline: false,
   },
   'klia-bus-klsentral': {
     address: 'Level 1 Transportation Hub, Gateway@klia2 → KL Sentral Lower Ground',
@@ -543,6 +593,43 @@ for (const [id, ed] of Object.entries(ALL_EDITORIAL)) {
   const meta = STATIC_META[id];
   const raw = rawById[id];
   const evidence = extractEvidence(id);
+  const metaEvidenceMap = {
+    'yik-see-ho-bkt': [
+      {
+        fact: '20 Jalan Landak, Pudu, Kuala Lumpur；参考周二至周日 10:00–22:00（周一公休，实际以当晚营业与菜单为准）。',
+        url: 'https://www.google.com/maps/search/?api=1&query=Yik%20See%20Ho%20Bak%20Kut%20Teh%2C%2020%20Jalan%20Landak%2C%20Pudu%2C%20Kuala%20Lumpur&query_place_id=ChIJF-mU8iM2zDER8iSr3TF1l-8',
+        sourceType: 'maps_review',
+        publishedDate: '',
+        queriedDate: '2026-12-12',
+        confidence: 'verified_90d',
+      },
+    ],
+    'duriyen-garden': [
+      {
+        fact: '11 Tengkat Tong Shin, Bukit Bintang, Kuala Lumpur；参考营业约 12:00–22:30（旺季或延长至 24:00，当日视现货为准）。',
+        url: 'https://www.google.com/maps/search/?api=1&query=Duriyen%20Garden%2C%2011%20Tengkat%20Tong%20Shin%2C%20Bukit%20Bintang%2C%20Kuala%20Lumpur&query_place_id=ChIJKXonZS43zDER4_OFCrZ2wmg',
+        sourceType: 'maps_review',
+        publishedDate: '',
+        queriedDate: '2026-12-12',
+        confidence: 'verified_90d',
+      },
+    ],
+    'klia-t2-transport-hub': [
+      {
+        fact: 'Gateway@klia2 Level 1 Transportation Hub 为机场大巴（SkyBus / Aerobus）上下车与购票层，不混同 KLIA T1。',
+        url: 'https://www.gatewayklia2.com.my/',
+        sourceType: 'official',
+        publishedDate: '',
+        queriedDate: '2026-12-12',
+        confidence: 'official_active',
+      },
+    ],
+  };
+  if (metaEvidenceMap[id]) {
+    for (const item of metaEvidenceMap[id]) {
+      if (!evidence.some((e) => e.url === item.url)) evidence.push(item);
+    }
+  }
   const conflictList = [];
   // Keep only clean Chinese conflict notes (avoid leaking raw English audit dumps into Chinese travel UI!)
   const zhConflictMap = {
@@ -580,6 +667,9 @@ for (const [id, ed] of Object.entries(ALL_EDITORIAL)) {
     area: ed.area,
     address: meta.address,
     googleMapsQuery: meta.googleMapsQuery,
+    googleMapsPlaceId: meta.googleMapsPlaceId || undefined,
+    mapLinks: meta.mapLinks || undefined,
+    extraLinks: meta.extraLinks || undefined,
     phone: meta.phone || undefined,
     officialUrl: meta.officialUrl || undefined,
     hours: ed.hours,
@@ -617,44 +707,64 @@ Object.assign(places, {
     "targetDayLabel": "12/13（周日）",
     "targetDayStatus": "conditional",
     "verificationStatus": "needs_confirmation",
-    "lastVerified": "2026-12-09",
+    "lastVerified": "2026-12-12",
     "isMainline": true,
     "trivia": [],
-    "highlights": [],
+    "highlights": [
+      "上车层在 KL Sentral LG 层（面向露天停车场与 Jalan Tun Sambanthan 一侧）",
+      "建议上车窗口为 19:30–20:00（非确认班次表，当天请实查 SkyBus / Aerobus）",
+      "买票前核对终点为 KLIA Terminal 2 (klia2)，切勿误去 T1"
+    ],
     "orderingTips": [],
     "practicalTips": [
-      "去程与回程不同方向；看 KL Sentral → KLIA 班次，确认停 T2。",
-      "若大巴延误明显，先联系朋友；快线仅为应急选择。"
+      "前往 KL Sentral LG 底层巴士站时，认准面向露天停车场和 Jalan Tun Sambanthan 一侧出口。",
+      "去程与回程方向相反，务必查 KL Sentral → KLIA Terminal 2 (klia2) 当日班次。",
+      "19:30–20:00 仅作建议上车窗口，不保证每家公司统一 23:30 末班；请在出发当天打开 SkyBus 或 Aerobus 官网查看实发时间。"
     ],
     "pros": [],
     "cons": [],
-    "risks": [],
+    "risks": [
+      "请勿把不同运营商或过往攻略写的「23:30 末班」当作已确认统一时刻；晚间路况与班次间隔以当日官网/柜台为准。"
+    ],
     "conflicts": [],
     "photos": [],
     "evidence": [
       {
-        "fact": "Aerobus 运营商时刻表提供 KL Sentral 与 KLIA 双向查询；具体 12/13 返程班次、余位需另核。",
+        "fact": "SkyBus 官方时刻与购票入口（KL Sentral ↔ klia2），具体当日发车班次以实时查询为准。",
+        "url": "https://www.skybus.com.my/",
+        "sourceType": "official",
+        "publishedDate": "",
+        "queriedDate": "2026-12-12",
+        "confidence": "official_active"
+      },
+      {
+        "fact": "Aerobus 运营商时刻表提供 KL Sentral ↔ KLIA 双向查询；具体 12/13 返程班次、余位与末班时间需当日现查。",
         "url": "https://www.aerobus.com.my/bus-schedules",
         "sourceType": "official",
         "publishedDate": "",
-        "queriedDate": "2026-12-09",
+        "queriedDate": "2026-12-12",
         "confidence": "official_active"
       }
     ],
     "id": "kl-sentral-airport-bus",
-    "nameZh": "KL Sentral → KLIA T2 回机场大巴",
-    "nameLocal": "KL Sentral Airport Bus (Aerobus / SkyBus)",
-    "area": "KL Sentral 底层巴士区",
-    "address": "KL Sentral Lower Ground Bus Terminal, Kuala Lumpur, Malaysia",
-    "googleMapsQuery": "KL Sentral Airport Bus Terminal",
-    "officialUrl": "https://www.aerobus.com.my/bus-schedules",
-    "hours": "按当日运营商售票时刻；目标 19:30–20:00 左右发车，不依赖末班",
-    "statusNote": "回程具体班次及余位待当日查询，目标直达 KLIA T2。",
-    "priceRange": "约 RM16 单程，实际以当日售票界面为准",
-    "durationHint": "车程约 60–90 分钟，另留候车和塞车缓冲",
-    "verdict": "先离开市区，争取 19:30–20:00 左右乘车，不要为了省时间赌末班。",
-    "summary": "先核对运营商日期、方向与终点 T2，尽早购买当晚目标车票。",
-    "story": "若要提前抵达赛车场，建议 19:00–19:30 结束晚餐/离开逛街区，尽量赶上 19:30 左右的班次，20:00 仅是计划目标而非已核实班次。到机场还要取包、候车/打车，周日晚高峰和赛事交通可能拖慢。"
+    "nameZh": "晚间回 T2｜从这里上车",
+    "nameLocal": "KL Sentral Bus Station – LG Floor (203 Jalan Tun Sambanthan)",
+    "area": "KL Sentral LG 层（朝露天停车场 & Jalan Tun Sambanthan）",
+    "address": "KL Sentral Bus Station – LG Floor, 203 Jalan Tun Sambanthan, Brickfields, 50470 Kuala Lumpur",
+    "googleMapsQuery": "KL Sentral Bus Station LG Floor, 203 Jalan Tun Sambanthan, Brickfields, Kuala Lumpur",
+    "googleMapsPlaceId": "ChIJAUTyLMBJzDER8Wz00nQcTdI",
+    "officialUrl": "https://www.skybus.com.my/",
+    "extraLinks": [
+      { "label": "SkyBus 当天查班入口", "url": "https://www.skybus.com.my/" },
+      { "label": "Aerobus 当天查班入口", "url": "https://www.aerobus.com.my/bus-schedules" }
+    ],
+    "hours": "19:30–20:00 为建议上车窗口（非已确认班次）；各运营商发车及末班时刻以当日官网/柜台实时为准",
+    "statusNote": "位于 LG 层、朝露天停车场和 Jalan Tun Sambanthan 一侧；务必当天实查 SkyBus 或 Aerobus 往 KLIA T2 班次，勿当作统一 23:30 末班。",
+    "priceRange": "参考约 RM 16 单程（以当日购票界面为准）",
+    "durationHint": "车程约 60–90 分钟，另留候车和晚间路况缓冲",
+    "verdict": "先乘市区地铁/Grab 回到 KL Sentral LG 层巴士站，当天现查 SkyBus/Aerobus 争取在 19:30–20:00 窗口乘车回 KLIA T2。",
+    "summary": "KL Sentral 底层巴士站位于 LG Floor、面向露天停车场和 Jalan Tun Sambanthan 一侧。出发前先点下方 SkyBus / Aerobus 当天查班入口核对方向与终点 klia2。",
+    "story": "统一首晚动线：约 19:00–19:30 从市区结束行程，来到 KL Sentral Bus Station – LG Floor（朝露天停车场与 Jalan Tun Sambanthan 一侧）。这里要注意两条核查口径：第一，19:30–20:00 是给你的建议上车窗口，不代表任何公司的固定发车表；第二，不要照搬各公司统一 23:30 末班的旧说法，12 月 13 日具体班次请用上方 SkyBus 或 Aerobus 入口当场查实，确认终点为 KLIA T2（勿坐去 T1）。"
   },
   "klia-t2-luggage": {
     "category": "transport",
@@ -698,9 +808,9 @@ Object.assign(places, {
     "statusNote": "官网列出短期寄存和 24 小时工作人员；未预约，现场确认尺寸与价格。",
     "priceRange": "按件/24小时计价，以柜台现价为准",
     "durationHint": "预留 15–30 分钟寄存或取回",
-    "verdict": "既然晚上折返机场，早上把箱子存 T2，白天轻装进城最省拖箱麻烦。",
+    "verdict": "既然晚上回到 KLIA T2 枢纽，早上把大件行李存 T2 L1-08，白天轻装进城最省心。",
     "summary": "优先 Level 1 L1-08，与机场大巴交通枢纽同层。另有 Level 2 L2-136A。",
-    "story": "早上寄存时确认取件凭证、晚上取包时段与价格。护照、手机、现金、充电宝等随身，不存柜。晚上先领回箱子再去赛车场，避免散场后还得折返。"
+    "story": "早上寄存时确认取件凭证、晚上取包时段与价格。护照、手机、现金、充电宝等随身，不存柜。晚上坐大巴回到 T2 L1 后先取齐全部行李，再按司机/朋友确认结果决定在 T2 等待接人，或带齐行李去雪邦赛场公开接车点。"
   },
   "sepang-circuit": {
     "category": "transport",
@@ -710,26 +820,25 @@ Object.assign(places, {
     "targetDayLabel": "12/13（周日）",
     "targetDayStatus": "conditional",
     "verificationStatus": "needs_confirmation",
-    "lastVerified": "2026-12-09",
-    "isMainline": true,
+    "lastVerified": "2026-12-12",
+    "isMainline": false,
     "trivia": [],
     "highlights": [
-      "提前半小时至一小时到约定公共点（视实际散场调整）",
-      "免费赛事接驳仅在当日确认后采用，否则 Grab",
-      "行李先取回，保留机场公共候车备选"
+      "当前定位指向赛场整体坐标，具体入口与公共接车区等待朋友或司机发实时定位",
+      "如司机确认在 T2 接人则直接留在 T2；如朋友确认在赛场会合则先回 T2 带齐行李再去确认接车点",
+      "两套晚间会合分支均标为「待确认」，一切以现场微信/电话实讯为准"
     ],
     "orderingTips": [],
     "practicalTips": [
-      "Ask: Is there a shuttle from KLIA Terminal 2 to Sepang International Circuit tonight? Which bay, last departure, and do I need a race ticket?",
-      "到场前确认朋友停车区、出口和可进出公共接车点，手机保持电量。",
-      "赛事接驳≠机场 T1/T2 免费接驳；T1与T2不能当作步行相连的航站楼。"
+      "场馆定位可用，但具体入口/接车区必须等朋友或司机发实时定位，不要自行摸黑去偏僻路口。",
+      "KLIA T1 与 T2 之间的航站楼接驳巴士只是机场内部转运，绝不能误当作雪邦赛车场赛事接驳。",
+      "去赛场或等车前先保持手机电量并备好 Grab，确保带齐在 T2 取回的全部行李。"
     ],
     "pros": [],
     "cons": [],
     "risks": [
-      "赛事时刻为暂定；不保证几点散场",
-      "未经确认不得把 Welcome Centre 当作固定会合点",
-      "注意夜间交通、临时管制及无票进入限制"
+      "Welcome Centre 夜间开放情况、是否存在免费赛事接驳、上车门/上车点及末班时间均未确认，不得视为既有服务",
+      "赛事时刻为暂定，不保证几点散场，亦可能出现交通管制或无票禁入限制"
     ],
     "conflicts": [],
     "photos": [],
@@ -743,7 +852,7 @@ Object.assign(places, {
         "confidence": "official_active"
       },
       {
-        "fact": "10 月 28 日版暂定赛事时刻表：12/13 22:05 冲线、22:15 颁奖，主办方可调整。",
+        "fact": "10 月 28 日版暂定赛事时刻表：12/13 22:05 冲线、22:15 颁奖，具体出口与接车规则待现场确认。",
         "url": "https://file.51gt3.com/rac/article/202611/0a032318a0fe4a65be9c421bfc01d7ed.pdf#page=2",
         "sourceType": "guide",
         "publishedDate": "2026-10-28",
@@ -752,19 +861,19 @@ Object.assign(places, {
       }
     ],
     "id": "sepang-circuit",
-    "nameZh": "雪邦国际赛车场｜赛后与朋友会合",
-    "nameLocal": "Sepang International Circuit (SIC)",
-    "area": "雪邦 · 赛车场",
-    "address": "Sepang International Circuit, Sepang, Selangor, Malaysia",
-    "googleMapsQuery": "Sepang International Circuit Welcome Centre",
+    "nameZh": "雪邦国际赛车场｜朋友会合备用点（待确认）",
+    "nameLocal": "PETRONAS Sepang International Circuit, Jalan Pekeliling, Sepang",
+    "area": "雪邦 · 赛车场（具体接车门待定位）",
+    "address": "PETRONAS Sepang International Circuit, Jalan Pekeliling, 64000 Sepang, Selangor, Malaysia",
+    "googleMapsQuery": "PETRONAS Sepang International Circuit, Jalan Pekeliling, Sepang",
     "officialUrl": "https://myticket.asia/events/12-hours-of-sepang/",
-    "hours": "12/13 暂定比赛 10:03–22:05，22:15 颁奖；夜间接客区与无票进入规则待确认",
-    "statusNote": "比赛有暂定赛程，但实际散场时间、公共集合区、免费接驳车未确认。",
-    "priceRange": "Grab 价格随需求变化；赛事接驳是否免费、是否需票均待确认",
-    "durationHint": "机场出发车程及等待受管制影响；计划 21:30–21:50 抵达，允许弹性",
-    "verdict": "优先提前到朋友确认的公开、有人有照明的集合点；不要让司机临时决定你在哪等。",
-    "summary": "先从 T2 取回行李。只有工作人员确认当晚免费接驳车由机场前往赛场且可乘坐才使用，否则从机场正规电召车区预约 Grab。Welcome Centre 仅作导航候选，不是已确认接客点。",
-    "story": "暂定赛程显示 22:05 冲线、22:15 颁奖；实际可能推迟。先让朋友确认停车区与出口及公众可到达的位置。T2 L1 Transportation Hub 是可询问赛事接驳的交通枢纽，但不能把此前其他赛事接驳车的站点当成 12/13 的已确认站点。若无票不能进入、现场交通限制或接驳停运，不在偏僻路口等车；改为双方明确定好的 T2 到达厅公共集合处。"
+    "hours": "12/13 暂定赛程 10:03–22:05（22:15 颁奖）；夜间入口/Welcome Centre/接驳均未确认",
+    "statusNote": "仅作朋友会合备用场馆定位；具体入口、公开接车区及是否启用均待朋友或司机当日确认。",
+    "priceRange": "机场前往约数公里，Grab 价格随夜间供需实时浮动",
+    "durationHint": "须先确认朋友/司机指令再出发",
+    "verdict": "如果司机确认在 KLIA T2 接你就直接在 T2 等；如果朋友确认要在赛场会合，回到 T2 取齐行李后再打 Grab 去他发给你的确认公开接车点。",
+    "summary": "保留场馆整体定位作为朋友会合备用点。Welcome Centre 夜间开放、免费赛事接驳、上车门及末班车目前一概未确认；T1/T2 航站楼接驳也不可误当作赛事接驳。",
+    "story": "晚间会合有两条待确认分支，取决于你出发前或回 T2 路上收到的确认信息：分支 A（待确认）若司机确认在 KLIA T2 接你，直接待在 T2 公共到达接客区等候；分支 B（待确认）若朋友确认需在雪邦赛车场会合，务必先在 T2 取齐全部行李，再让朋友发来确切允许公众车辆进出的公开接车点或实时定位前往。\n\n切记：不要把 Welcome Centre 当作夜间必然开放的接待点，也不要预先假设存在免费赛事接驳或把机场 T1/T2 航站楼接驳当成赛场班车。"
   }
 });
 
@@ -777,94 +886,84 @@ const days = [
     "weekdayZh": "周日",
     "city": "吉隆坡 → 怡保",
     "title": "红眼落地、老城茶香与夜奔怡保",
-    "tagline": "廉价大巴进城，白天轻装逛老城；傍晚回 KLIA T2 取包，优先提前去雪邦赛车场与朋友会合，再北上怡保。",
+    "tagline": "早上轻装进城自由活动（可选 Pudu 肉骨茶 → Bukit Bintang 榴心花园）；傍晚统一回 KL Sentral LG 层坐大巴往 KLIA T2，取齐行李后按确认结果在 T2 或雪邦赛场会合北上怡保。",
     "heroImage": "./images/kwai-chai-hong-01.jpg",
     "heroCaption": "吉隆坡茨厂街与鬼仔巷南洋老城街景",
     "moodColor": "#B8432E",
     "weatherSummary": "吉隆坡 12 月典型阵雨季：上午晴热 25–32°C，午后 14:00–17:00 易有短时雷阵雨，带轻便折叠伞。",
-    "paceNote": "红眼航班落地日！随时允许启动 Plan B（市区正规日用房补觉 3–4 小时），绝对不要为了打卡硬扛困倦。",
+    "paceNote": "红眼航班落地日！白天完全保留休息与自由活动弹性（肉骨茶与榴莲均属可选，累了直接启用 Plan B 日用房补觉）。",
     "keyReminders": [
-      "机场大巴预算约 RM16/程，确认方向和终点 T2；早上在 T2 寄存行李，晚上先取回。",
-      "19:00–19:30 从游玩地撤离，目标 19:30–20:00 左右从 KL Sentral 上车；不要赌末班。",
-      "暂定比赛 22:05 冲线、22:15 颁奖；优先提前赴经确认的赛场公共集合点。免费赛事接驳未确认，必要时 Grab；机场等车仅在双方确认时启用。"
+      "白天两站可选美食推荐「先 Pudu 驰名瓦煲肉骨茶，再去 Bukit Bintang 榴心花园」，都不列为必到，绝不赶场。",
+      "回程统一动线：市区 → KL Sentral LG 层机场大巴（19:30–20:00 为建议窗口，当天实查 SkyBus/Aerobus，勿当成统一 23:30 末班）→ KLIA T2。",
+      "抵 T2 先区分 L1 巴士枢纽下车点与 T2 主楼接人点；若司机确认在 T2 接则在 T2 等，若朋友确认在雪邦赛场会合则带齐行李再过去（两分支均待确认）。"
     ],
     "redlineBanner": {
       "level": "warning",
-      "title": "夜间会合｜先回 KLIA T2，再按确认地点接车",
-      "detail": "先回 T2 取行李；争取 21:30–21:50 抵朋友确认的公开集合点，具体时间看路况。免费赛事接驳车、夜间入口与接客区均需核实；若无法进入或司机确认机场接人，留在 T2 明确公共集合处。",
+      "title": "首晚动线｜市区 → KL Sentral LG → KLIA T2 → 会合后北上",
+      "detail": "回机场认准 KL Sentral Bus Station LG 层（朝露天停车场 & Jalan Tun Sambanthan 一侧）；回 KLIA T2 后按当日确认：司机若定在 T2 接则在 T2 公共处等候，朋友若定在雪邦赛场会合则取齐行李再赴其指定的公开接车点（两分支均待确认）。",
       "checklistKey": "confirm-day0-pickup"
     },
-    "routeSourceNote": "Aerobus 官方双向班次查询、Gateway@klia2 官方寄存目录及雪邦耐力赛暂定时刻表；具体班次、接驳、Grab 时间/费用与交通管制须当日确认。",
+    "routeSourceNote": "Aerobus / SkyBus 查班入口、Gateway@klia2 官方寄存目录与雪邦场馆备用定位；白天营业与晚间会合点均以当日实况为准。",
     "routeSchematic": [
       {
-        "label": "KLIA Terminal 2",
-        "area": "07:25 参考落地 · T2 寄存行李",
+        "label": "KLIA Terminal 2 (klia2)",
+        "area": "L1-08 寄存行李 · T2 L1 巴士枢纽出发",
         "modeToNext": "机场大巴 约 RM16",
-        "estMinutesToNext": "60–90 分钟（另候车）"
+        "estMinutesToNext": "60–90 分钟"
       },
       {
-        "label": "KL Sentral",
-        "area": "进城交通枢纽",
-        "modeToNext": "LRT 1 站",
-        "estMinutesToNext": "约 5 分钟"
+        "label": "Pasar Seni 老城 / 可选美食",
+        "area": "老城环线 · 可选：Pudu 肉骨茶 → 武吉免登榴心花园",
+        "modeToNext": "保留休息与补觉弹性",
+        "estMinutesToNext": "约 19:00–19:30 撤离"
       },
       {
-        "label": "Pasar Seni 老城闭环",
-        "area": "中央艺术坊 · 鬼仔巷 · 何九/丽丰",
-        "modeToNext": "MRT 绿线 2–3 站（可选）",
-        "estMinutesToNext": "约 8 分钟"
+        "label": "KL Sentral LG 机场大巴站",
+        "area": "LG 层（朝停车场 / Tun Sambanthan）· 建议 19:30–20:00 窗口",
+        "modeToNext": "当天实查 SkyBus / Aerobus",
+        "estMinutesToNext": "约 60–90 分钟（注意晚间路况）"
       },
       {
-        "label": "Bukit Bintang / TRX（可选）",
-        "area": "轻松自由活动 · 19:00–19:30 撤离",
-        "modeToNext": "MRT → KL Sentral → 机场大巴",
-        "estMinutesToNext": "预留候车和塞车缓冲"
-      },
-      {
-        "label": "KLIA T2",
-        "area": "晚上取回行李；询问赛事接驳",
-        "modeToNext": "经确认赛事接驳或 Grab",
-        "estMinutesToNext": "以现场交通为准"
-      },
-      {
-        "label": "Sepang International Circuit",
-        "area": "目标 21:30–21:50 到已确认公开集合点",
-        "note": "若赛场不可达或已明确机场接车，则 T2 公共处等待。北上时间视散场、车流和天气。"
+        "label": "KLIA T2（L1 取包 / 确认分支）",
+        "area": "L1 下车取包｜待确认分支：T2 主楼等司机 或 赴雪邦赛场",
+        "note": "切勿误去 T1；如去雪邦须带齐全部行李，按朋友/司机实时定位前往确认的公开接车点。"
       }
     ],
     "blocks": [
       {
         "id": "d0-b1",
         "timeWindow": "07:25 – 08:45（弹性）",
-        "title": "红眼落地入境 → T2 寄存行李",
-        "subtitle": "先寄存行李再进城；携带护照、现金、充电宝、雨伞和取件凭证。",
-        "placeId": "klia-t2-luggage",
+        "title": "红眼落地入境 KLIA T2 → L1-08 寄存行李",
+        "subtitle": "抵达 KLIA Terminal 2（勿去 T1）；下到 L1 交通枢纽先寄存大件行李再轻装进城。",
+        "placeId": "klia-t2",
         "priority": "core",
-        "transferNote": "Gateway L1-08，官网列 24 小时服务；先确认价格和晚间取回规则。",
+        "transferNote": "T2 主楼/到达接客点与 T2 Level 1 交通枢纽分列两个独立导航链接；L1-08 在 Gateway L1 巴士区同层。",
         "planBIds": [
+          "klia-t2-luggage",
           "capsule-transit-t2",
           "kl-sentral-luggage"
         ],
-        "planBNote": "若实在困，可先在机场休息；无法寄存时随身携带或核实替代寄存。"
+        "planBNote": "若实在困，可在 Gateway L1 CapsuleTransit 陆侧小憩或纯淋浴；护照、现金与充电宝切勿存柜。"
       },
       {
         "id": "d0-b2",
         "timeWindow": "08:45 – 10:15（弹性）",
-        "title": "机场大巴 → KL Sentral 轻装进城",
-        "subtitle": "约 RM16，现场买合适班次；不用把箱子拖进城。",
-        "placeId": "klia-bus-klsentral",
+        "title": "T2 L1 Transportation Hub 乘机场大巴 → KL Sentral",
+        "subtitle": "认准 T2 Level 1 巴士枢纽上车（约 RM 16）；到 KL Sentral 后转 LRT 1 站至 Pasar Seni。",
+        "placeId": "klia-t2-transport-hub",
         "priority": "core",
-        "transferNote": "L1 Transportation Hub 购票出发；到 KL Sentral 转 LRT 至 Pasar Seni。",
+        "transferNote": "机场大巴下车/购票均在 L1 Hub；购买前确认终点是 KL Sentral。",
         "planBIds": [
+          "klia-bus-klsentral",
           "klia-ekspres"
         ],
-        "planBNote": "便宜大巴优先，快线仅延误或其他紧急情况备用。"
+        "planBNote": "便宜大巴优先，机场快线仅严重延误或暴雨堵车应急。"
       },
       {
         "id": "d0-b3",
         "timeWindow": "10:15 – 11:45",
         "title": "Pasar Seni 老城环线：中央艺术坊 + 鬼仔巷 + 茨厂街",
-        "subtitle": "先去何九门口取等位号，转身逛 20 分钟鬼仔巷壁画，太热钻中央艺术坊吹冷气",
+        "subtitle": "先逛室内空调中央艺术坊与鬼仔巷壁画，太热或犯困随时切去日用房休息",
         "placeId": "kwai-chai-hong",
         "priority": "core",
         "planBIds": [
@@ -872,76 +971,92 @@ const days = [
           "petaling-street",
           "kl-dayuse-rest"
         ],
-        "planBNote": "若犯困，先用 Flow 查 D’Loft / Teedo 等低价日用房或 Travelodge；看当前含税价、评价和空房再决定，未订房不要假定可入住。",
-        "weatherNote": "若上午突降阵雨，先逛全室内的中央艺术坊（10:00 开门）。"
+        "planBNote": "红眼落地体力不足时随时停止逛街，直接用 Flow 查 Travelodge 等日用房躺平补觉。",
+        "weatherNote": "若上午突降阵雨，优先逛全室内的中央艺术坊（10:00 开门）。"
       },
       {
         "id": "d0-b4",
-        "timeWindow": "11:30 – 14:30",
-        "title": "老城早午餐与午后歇脚：何九海南茶店 / 丽丰啦啦米",
+        "timeWindow": "11:30 – 13:30（弹性）",
+        "title": "老城早午餐：何九海南茶店 / 丽丰啦啦米",
         "subtitle": "何九周日排超 35 分钟就果断切苏丹街 99 号「丽丰啦啦米冷气旗舰店」喝滚烫姜酒花蛤汤！",
         "placeId": "ho-kow-hainam",
-        "priority": "core",
-        "originalPlanNote": "原案备注丽丰位于 Jalan Tun H S Lee；核实米其林必比登冷气旗舰店在 99 Jalan Sultan（开至 22:00），老档口在 138 号（开至 17:00）。",
+        "priority": "flexible",
+        "originalPlanNote": "原案备注丽丰位于 Jalan Tun H S Lee；核实米其林必比登冷气旗舰店在 99 Jalan Sultan（开至 22:00）。",
         "planBIds": [
           "lai-foong-lala",
           "kl-dayuse-rest"
         ],
-        "planBNote": "优先推荐：红眼落地喝一碗丽丰热腾腾的姜酒啦啦米比排一小时何九舒服得多！"
+        "planBNote": "如果更想正经吃顿热的，也可以直接跳过茶室，下午按精力去 Pudu 吃肉骨茶。"
       },
       {
         "id": "d0-b5",
-        "timeWindow": "15:00 – 19:00（弹性）",
-        "title": "弹性午后（体力好二选一）：The Exchange TRX 或 武吉免登",
-        "subtitle": "MRT Kajang 绿线直达 2–3 站，挑一处吹冷气喝咖啡、傍晚看 TRX 空中花园，不赶场",
-        "placeId": "bukit-bintang-trx",
+        "timeWindow": "13:30 – 16:30（可选第①站）",
+        "title": "可选美食①｜Pudu 驰名瓦煲肉骨茶（非必到，重弹性）",
+        "subtitle": "建议先吃肉骨茶再去榴心花园；累了或太饱可随时跳过，不占必到名额。",
+        "placeId": "yik-see-ho-bkt",
         "priority": "flexible",
-        "weatherNote": "14:00–17:00 吉隆坡雷阵雨高发，商场内活动最从容。",
+        "transferNote": "20 Jalan Landak, Pudu；建议从 Pasar Seni 直接打 Grab，店方通常不接受预约。",
         "planBIds": [
           "kl-dayuse-rest",
-          "pasar-seni-area"
+          "bukit-bintang-trx"
         ],
-        "planBNote": "困了就休息；19:00–19:30 从游玩地点撤离，目标乘 19:30–20:00 左右机场大巴。"
+        "planBNote": "海报上「特定同款座位、RM 20–40 价位、支付宝」均不作事先保证，以当日到店实况为准。"
       },
       {
         "id": "d0-b6",
-        "timeWindow": "19:00 – 21:20（弹性）",
-        "title": "结束市区活动 → KL Sentral 大巴回 T2 → 取行李",
-        "subtitle": "目标 19:30–20:00 左右发车，提前到站并查实班次，取包后询问赛事接驳。",
-        "placeId": "kl-sentral-airport-bus",
-        "priority": "redline",
-        "transferNote": "机场巴士终点核对 T2；晚间有交通和候车不确定，尽可能赶更早一班。",
+        "timeWindow": "16:30 – 19:00（可选第②站）",
+        "title": "可选美食②｜Bukit Bintang 榴心花园 / 周边休息",
+        "subtitle": "吃完肉骨茶若尚有胃口，顺道打 Grab 去 11 Tengkat Tong Shin 吃榴莲（亦可改为吹冷气休息）。",
+        "placeId": "duriyen-garden",
+        "priority": "flexible",
+        "weatherNote": "14:00–17:00 吉隆坡雷阵雨高发；若只想找地方吹冷气咖啡发呆，切去 The Exchange TRX / 武吉免登商场即可。",
         "planBIds": [
-          "klia-t2-luggage",
-          "klia-ekspres"
+          "bukit-bintang-trx",
+          "kl-dayuse-rest"
         ],
-        "planBNote": "免费赛事接驳需工作人员明确确认；如果不运行或方向不对，准备 Grab。"
+        "planBNote": "严禁带未封新鲜榴莲上 Grab、MRT 或晚间机场巴士！最迟 19:00–19:30 动身回 KL Sentral。"
       },
       {
         "id": "d0-b7",
-        "timeWindow": "21:20 – 23:30+（弹性）",
-        "title": "优先雪邦赛车场提前会合 → 包车北上怡保",
-        "subtitle": "目标 21:30–21:50 到双方确认的公共接车区；暂定 22:05 冲线，散场可能延迟。",
+        "timeWindow": "19:00 – 21:20（建议窗口）",
+        "title": "晚间回 T2｜KL Sentral LG 机场大巴上车",
+        "subtitle": "LG 层（朝露天停车场 & Jalan Tun Sambanthan 一侧）；19:30–20:00 为建议窗口，当天现查 SkyBus/Aerobus。",
+        "placeId": "kl-sentral-airport-bus",
+        "priority": "redline",
+        "transferNote": "上车前核对终点 KLIA T2（勿去 T1）；切勿把任何「23:30 末班」当作确认时间。抵 T2 Level 1 Hub 后先去 L1-08 取齐行李。",
+        "planBIds": [
+          "klia-t2-transport-hub",
+          "klia-ekspres",
+          "klia-t2-luggage"
+        ],
+        "planBNote": "若晚间大巴候车时间过长或突发大塞车，备用 KLIA Ekspres 机场快线直奔 T2。"
+      },
+      {
+        "id": "d0-b8",
+        "timeWindow": "21:20 – 23:30+（待确认分支）",
+        "title": "抵 T2 取行李后会合北上怡保（T2 等司机 / 雪邦赛场备用，均待确认）",
+        "subtitle": "分支A（待确认）：司机定在 KLIA T2 接则在 T2 公共处等；分支B（待确认）：朋友定在雪邦会合则带齐行李按实时定位前往。",
         "placeId": "sepang-circuit",
         "priority": "redline",
         "requiresConfirmation": true,
-        "confirmationPrompt": "请朋友确认出口、停车区、无票可到的公共集合点；免费赛事接驳的方向、站位、尾班和资格须核实。",
+        "confirmationPrompt": "两分支均待确认：① 司机若确认在 T2 接人则直接留 T2 到达接客区；② 朋友若确认在雪邦赛场会合，带齐行李再赴朋友发来的公开接车点。Welcome Centre 夜间开放与免费赛事接驳均未确认。",
         "planBIds": [
-          "klia-t2"
+          "klia-t2",
+          "klia-t2-luggage"
         ],
-        "planBNote": "若赛场无法安全抵达，或司机明确确认机场接人，则约定 T2 公共到达厅等候，不前往偏僻道路。"
+        "planBNote": "不要把 T1/T2 航站楼接驳误认为赛事接驳；未拿到朋友/司机明确的公开安全接车定位前，先稳稳留在 T2 主楼公共大厅。"
       }
     ],
     "alternativesSection": [
       {
-        "label": "红眼航班困倦急救（Plan B / C）",
-        "triggerCondition": "落地后睡眠严重不足、头痛或外面倾盆大雨",
+        "label": "红眼航班困倦急救与弹性控制（Plan B / C）",
+        "triggerCondition": "落地后睡眠严重不足、头痛或午后暴雨，不想跑可选美食站",
         "placeIds": [
           "kl-dayuse-rest",
           "capsule-transit-t2",
           "klia-ekspres"
         ],
-        "explanation": "当天白天单人自由活动，按实际精神与预算选择。Flow 曾列出 D’Loft / Teedo 等低价日用房（基础价约 RM 42–46，税费及当日空房另核），Travelodge 可作更舒适备选；很困就取消逛街，不必为打卡硬撑。"
+        "explanation": "白天全部美食与逛街点均保有高度弹性：肉骨茶与榴莲绝不列为必到，卡丁车也不入行程。Flow 日用房补觉或 TRX 咖啡馆放空随时优先。"
       }
     ]
   },
@@ -1299,9 +1414,9 @@ const pretripChecklist = [
   {
     "id": "confirm-day0-pickup",
     "category": "pickup",
-    "title": "12/13 确认赛场公共会合点、免费赛事接驳与机场备用接车点",
-    "detail": "与朋友和司机确认 T2 接客点，或确认雪邦赛场的公共出口、停车区与会合时间。免费赛事接驳需核实方向、班次及乘坐资格。",
-    "deadline": "2026-12-11 前敲定",
+    "title": "12/13 首晚确认回 T2 上车班次与 T2/雪邦会合分支",
+    "detail": "当天实查 SkyBus/Aerobus 从 KL Sentral LG 层往 KLIA T2 班次（建议 19:30–20:00 窗口）；另与司机/朋友确认是在 T2 等候还是带齐行李去雪邦赛场公开接车点（两分支均待确认，勿默认存在免费赛事接驳或 Welcome Centre 夜间开放）。",
+    "deadline": "12/13 出发前敲定",
     "critical": true
   },
   {
@@ -1352,6 +1467,13 @@ const pretripChecklist = [
 
 // Build concise Chinese changelog from mandatory adjustments & major conflict resolutions
 const changelog = [
+  {
+    date: '2026-12-12',
+    placeId: 'kl-sentral-airport-bus',
+    originalPlan: '首晚 KL Sentral / 市区多分支切换（含旧版万达集合已废弃），回机场上车细节待细化。',
+    updatedPlan: '统一首晚动线为「市区 → KL Sentral LG 机场大巴 → KLIA T2 → 会合后北上怡保」；新增白天可选美食（先 Pudu 驰名瓦煲肉骨茶、后 Bukit Bintang 榴心花园，不列必到、不收 RUD 卡丁车）；补齐 Place ID 双按钮、KL Sentral LG 上车指引与 SkyBus/Aerobus 查班入口，明确拆开 KLIA T2 主楼与 T2 L1 交通枢纽并清除所有万达/One World Hotel 首选路径。',
+    reason: '统一并简化 Day 0 手机现场操作路径，杜绝旧脚本重建复活旧路线，并将所有未确认场外服务诚实标为待确认。',
+  },
   {
     date: '2026-12-09',
     placeId: 'han-chin-pet-soo',
@@ -1412,9 +1534,16 @@ const unverifiedItems = [
   {
     "id": "unv-day0-pickup",
     "placeId": "sepang-circuit",
-    "title": "12/13 雪邦赛场会合点与实际散场时间",
-    "reason": "暂定赛程 22:05 冲线；尚未确认公共接车区、入口限制及朋友车辆停车位置。",
-    "howToConfirm": "朋友确认具体公共集合点及停车区；如不能安全抵达，和司机确认 T2 的具体公共接人点。"
+    "title": "12/13 晚会合分支（KLIA T2 接人 vs 雪邦赛场公开点）与接车具体定位",
+    "reason": "司机是否直接在 T2 接人、还是朋友在雪邦赛场会合均待当日确认；赛场 Welcome Centre 夜间开放、免费赛事接驳、上车门、末班及散场时间亦均未确认。",
+    "howToConfirm": "回 T2 前先向朋友/司机二选一确认：若在 T2 接则留 T2；若赴雪邦则取齐行李，等朋友/司机发具体公开接车点实时定位再前往。"
+  },
+  {
+    "id": "unv-day0-bus-times",
+    "placeId": "kl-sentral-airport-bus",
+    "title": "12/13 晚 KL Sentral LG → KLIA T2 当日真实发车时刻与末班时间",
+    "reason": "19:30–20:00 仅为建议上车窗口，不同运营商发车密度与末班时刻不同，不可按固定 23:30 末班假设。",
+    "howToConfirm": "12/13 白天打开本卡片 SkyBus / Aerobus 官方查班入口核实当日从 KL Sentral LG 出发往 KLIA T2 的具体班次。"
   },
   {
     id: 'unv-sin-kar-seng',
@@ -1460,6 +1589,30 @@ const unverifiedItems = [
   },
 ];
 
+const day13SnapPath = path.join(ROOT, 'scripts', 'data', 'day13-verified-snapshot.json');
+if (fs.existsSync(day13SnapPath)) {
+  const snap = JSON.parse(fs.readFileSync(day13SnapPath, 'utf8'));
+  if (Array.isArray(snap.days) && snap.days.length === 3) {
+    days.splice(1, 3, ...snap.days);
+  }
+  if (snap.places && typeof snap.places === 'object') {
+    Object.assign(places, snap.places);
+  }
+  if (snap.bookDay3BusChecklist) {
+    const idx = pretripChecklist.findIndex((c) => c.id === 'book-day3-bus');
+    if (idx !== -1) pretripChecklist[idx] = snap.bookDay3BusChecklist;
+  }
+  if (snap.unvDay3Bus) {
+    const idx = unverifiedItems.findIndex((u) => u.id === 'unv-day3-bus');
+    if (idx !== -1) unverifiedItems[idx] = snap.unvDay3Bus;
+  }
+  if (snap.unvDay0Shuttle && !unverifiedItems.some((u) => u.id === snap.unvDay0Shuttle.id)) {
+    const pickIdx = unverifiedItems.findIndex((u) => u.id === 'unv-day0-pickup');
+    if (pickIdx !== -1) unverifiedItems.splice(pickIdx + 1, 0, snap.unvDay0Shuttle);
+    else unverifiedItems.push(snap.unvDay0Shuttle);
+  }
+}
+
 const tripData = {
   meta: {
     version: '2.0.0',
@@ -1468,7 +1621,7 @@ const tripData = {
     timezone: 'Asia/Kuala_Lumpur',
     dateRange: '2026-12-13（周日）— 2026-12-16（周三）',
     lastVerifiedAt: '2026-12-09 06:30 MYT',
-    publishedAt: '2026-12-09 06:45 MYT',
+    publishedAt: '2026-12-12 18:00 MYT',
     dataScope: 'PUBLIC_SANITIZED',
     privacyNotice: '本公开版已严格脱敏：不含私人住址/精确坐标、航班订单号、私人接车联系方式、门禁/预约密码及原始聊天记录。完整私人信息仅限在您手机本机导入私人包或使用私用离线 HTML 查看。',
     weatherOutlook: '12 月中旬为东北季风期，西海岸（吉隆坡/怡保）受蒂迪旺沙山脉屏障，上午多晴热（24–32°C），14:00–18:00 易发局部雷阵雨。',
@@ -1489,15 +1642,26 @@ const tripData = {
 
 // Initial live-updates.json (separate remote-update layer for GitHub Actions & Gemini cloud grounding!)
 const liveUpdates = {
-  version: '2.0.0-init',
-  updatedAt: '2026-12-09 06:45 MYT',
-  updatedBy: 'Initial Multi-Agent Audit (2026-12-09)',
+  version: '2.0.4',
+  updatedAt: '2026-12-12 18:00 MYT',
+  updatedBy: 'Day 0 & Maps Navigation Sync (2026-12-12)',
   alerts: [
+    {
+      id: 'alert-v202-pickup',
+      level: 'critical',
+      title: '首晚统一动线：市区 → KL Sentral LG → KLIA T2 → 会合后北上',
+      body: '19:30–20:00 建议窗口至 KL Sentral LG 层（朝露天停车场 & Tun Sambanthan 一侧）乘大巴回 KLIA T2 取齐行李。之后待确认两分支：司机定在 T2 接则留 T2 等；朋友定在雪邦赛场会合则带齐行李按其所发公开接车定位前往（勿信未确认的免费赛事接驳或 Welcome Centre 夜间开放）。',
+      dayId: 'day0',
+      placeId: 'kl-sentral-airport-bus',
+      createdAt: '2026-12-12 18:00 MYT',
+      source: 'manual',
+      sourceUrl: 'https://www.skybus.com.my/',
+    },
     {
       id: 'alert-init-bus',
       level: 'critical',
-      title: '12/16 返程 YoYo 08:00 直达 KLIA2 仅余 8 座（尚未购票）',
-      body: '2026-12-09 实时查得 BusOnlineTicket 08:00 班次 RM 55 仅剩 8 座；同页 08:30 Aerobus 终到 KL Sentral 而非 KLIA2，请立即购票并核对终点！',
+      title: '12/16 返程 08:00 YoYo 直达 KLIA2：尚待购票确认',
+      body: '12/9 上午曾查询到 RM55 / 8 座，不代表当前库存。请重新查询 08:00 或更早直达班次并确认终点 KLIA2；未出票不要视为已落实。',
       dayId: 'day3',
       placeId: 'bus-ipoh-klia2',
       createdAt: '2026-12-09 06:30 MYT',
@@ -1507,11 +1671,11 @@ const liveUpdates = {
     {
       id: 'alert-init-hanchin',
       level: 'warning',
-      title: '闲真别墅 12/15 官网实查：11:00 已满、14:00/15:30 关闭',
-      body: '已将 Day 2 下午主线无缝调整为隔壁 10 米「何人可博物馆（免费+送凉茶）」+ 闲真外观打卡；仍建议行前顺手刷新官网看 11:00 是否有退票。',
+      title: '12/15 闲真别墅晚间复核：11:00 已满、14:00/15:30 关闭',
+      body: '12/9 晚间再次查看官方预约日历，状态不变。维持何人可博物馆主线 + 闲真外观；若刷到退票再调整。',
       dayId: 'day2',
       placeId: 'han-chin-pet-soo',
-      createdAt: '2026-12-09 06:30 MYT',
+      createdAt: '2026-12-09 22:16 MYT',
       source: 'manual',
       sourceUrl: 'https://www.ipohworld.org/booking/',
     },
@@ -1531,9 +1695,9 @@ const liveUpdates = {
   pendingSuggestions: [],
   lastCloudCheck: {
     ranAt: '尚未启用云端定时巡检（需在 GitHub 仓库配置 GEMINI_API_KEY Secret 后自动激活）',
-    model: 'gemini-2.5-flash (Google Search grounding)',
+    model: 'gemini-3.5-flash-lite (Google Search grounding)',
     status: 'skipped_no_key',
-    summary: '未配置 Gemini API Key 时，手机端仍可随时通过 GitHub Actions 手动更新并实时同步。',
+    summary: '未配置 GEMINI_API_KEY Secret，导航、主行程及手机端手动远程更新均正常工作。',
   },
 };
 

@@ -1,0 +1,997 @@
+{
+  "days": [
+    {
+      "id": "day1",
+      "dayNumber": 1,
+      "date": "2026-12-14",
+      "weekdayZh": "周一",
+      "city": "怡保（南郊 → 新街场 → 旧街场）",
+      "title": "自然醒、喀斯特镜湖洞天与周一限定老味",
+      "tagline": "睡饱再出发！上午拿下 2026 刚重开的极乐洞 + 镜湖，下午一网打尽「周二公休」的新荣香、奇峰与 August Healing！",
+      "heroImage": "./images/tasik-cermin-01.jpg",
+      "heroCaption": "怡保南郊石灰岩绝壁深处的镜湖（Tasik Cermin）",
+      "moodColor": "#1B6B46",
+      "weatherSummary": "怡保 12 月典型上午晴朗（24–32°C），14:00–17:30 易降雷阵雨——上午看山水、下午钻老街与咖啡馆完美契合天时！",
+      "paceNote": "前夜若凌晨 1–2 点才抵怡保，自然醒优先！上午山洞最多看 2 处（12:05 收尾），确保赶上 12:30 乐会居鸡丝河粉与 15:00 前南香茶餐室。",
+      "keyReminders": [
+        "【周一黄金铁三角】奇峰豆腐花、新荣香加央角、August Healing 蛋糕店「周二全部公休」，今天必须顺路一次拿下！",
+        "【早闭店红线】乐会居周一 14:00 收档（13:30 易售罄）；南香茶餐室 16:30 打烊（15:00 前进店）",
+        "【2026 重开利好】极乐洞（10/03）与清心岭（10/28）均已安全升级重开；镜湖外籍门票官网最新为 RM 15（现场买票）"
+      ],
+      "routeSourceNote": "车程参考：怡保南郊松俊花园片区至镜湖/极乐洞约 10–15 分钟，至新街场/旧街场约 15–20 分钟（Grab 常见车费 RM 8–16，2026-12-09 估算）。",
+      "routeSchematic": [
+        {
+          "label": "南郊住所 · 睡到自然醒",
+          "area": "就近怡乐茶铺垫胃，或直接早午餐",
+          "modeToNext": "Grab 10 分钟",
+          "estMinutesToNext": "10 分钟"
+        },
+        {
+          "label": "镜湖 + 健龙山谷长江咖啡",
+          "area": "矿工隧道 · 翡翠静水 · 崖壁茶座",
+          "modeToNext": "Grab 6 分钟",
+          "estMinutesToNext": "6 分钟"
+        },
+        {
+          "label": "极乐洞（2026-10 重开）",
+          "area": "天然溶洞穹顶 + 后山禅意湖园",
+          "modeToNext": "Grab 15 分钟进新街场",
+          "estMinutesToNext": "15 分钟"
+        },
+        {
+          "label": "新街场周一黄金三角",
+          "area": "乐会居 → 奇峰豆花 → 新荣香（步行 2 分钟圈！）",
+          "modeToNext": "Grab 6 分钟赴旧街场",
+          "estMinutesToNext": "6 分钟"
+        },
+        {
+          "label": "旧街场二奶巷 + 南香茶餐室",
+          "area": "15:00 前喝白咖啡吃蛋挞 · 金库书店",
+          "modeToNext": "Grab 6 分钟返戏院街",
+          "estMinutesToNext": "6 分钟"
+        },
+        {
+          "label": "August Healing → 回家休整 → 球场润记晚餐",
+          "area": "周二休的蛋糕房必打卡；晚饭后顺逛糖水街+PALO 101+CU Mart"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "d1-b1",
+          "timeWindow": "自然醒 · 09:30 前后",
+          "title": "睡到自然醒 → 南郊近处简早（或直奔山水）",
+          "subtitle": "前夜若凌晨抵家，切勿硬设 08:30 闹钟；想吃热食可选镜湖对面「怡乐茶铺」",
+          "placeId": "breakfast-near-home",
+          "priority": "flexible",
+          "originalPlanNote": "保留自然醒优先权；若起床较晚，整体顺延，直接把中午乐会居当早午餐！"
+        },
+        {
+          "id": "d1-b2",
+          "timeWindow": "10:00 – 11:15",
+          "title": "镜湖 Tasik Cermin（+ 弹性顺访长江白咖啡健龙山谷店）",
+          "subtitle": "穿 90 米矿工隧道看喀斯特翡翠镜面；官网实查外籍入园 RM 15、现场购票",
+          "placeId": "tasik-cermin",
+          "priority": "must",
+          "originalPlanNote": "官网实时核实门票已调至外籍 RM 15（单进）/ RM 42（含 TC1 船）/ RM 30（TC2 船），现场买票更稳。",
+          "planBIds": [
+            "chang-jiang-kin-loong",
+            "sam-poh-tong"
+          ],
+          "planBNote": "进长江白咖啡健龙山谷分店免买镜湖门票，可歇脚拍绝壁咖啡馆，但把咖啡主力留给下午南香！",
+          "weatherNote": "上午顺光无风最易出倒影；若大雨即跳过游船。"
+        },
+        {
+          "id": "d1-b3",
+          "timeWindow": "11:20 – 12:05",
+          "title": "极乐洞溶洞与后山禅园（2026-10 安全升级重开！）",
+          "subtitle": "免费穿山溶洞奇观 + 桃源湖园；12:05 收尾刚好赶中午乐会居",
+          "placeId": "kek-lok-tong",
+          "priority": "core",
+          "weatherNote": "极乐洞已实行暴雨闭园 SOP：若起太晚或突降大雨，直接跳过第二处山水进城吃饭！",
+          "planBIds": [
+            "sam-poh-tong",
+            "qing-xin-ling"
+          ],
+          "planBNote": "极乐洞若遇维护，500 米外三宝洞（14:00 关）或刚重开的清心岭（走新路，须先电询天气）可作二选一替补，四处绝不强刷！"
+        },
+        {
+          "id": "d1-b4",
+          "timeWindow": "12:25 – 13:45",
+          "title": "新街场「周一铁三角」：乐会居鸡丝河粉 → 奇峰豆腐花 → 新荣香加央角",
+          "subtitle": "三家全在同街步行 2 分钟内！乐会居 14:00 闭店、奇峰与新荣香明天周二全休！",
+          "placeId": "lok-wee-kei",
+          "priority": "must",
+          "originalPlanNote": "原计划将辉记鱼头米列为周一午餐备选；因交叉审计发现体育馆辉记 43 号档存在「周一休 vs 周四休」来源冲突，已将辉记安全调至周二午餐（两方均确认营业）。",
+          "adjustmentReason": "乐会居（26号）、奇峰（50号）、新荣香（64号）同街零绕路且避开周二公休！",
+          "planBIds": [
+            "funny-mountain-taufufah",
+            "sin-eng-heong",
+            "fai-kee-fish-head"
+          ],
+          "planBNote": "若起晚超 13:15 怕乐会居售罄，直接去旧街场天津茶室（开至 16:30）或市区冷气辉记鱼头米（28 Jalan Seenivasagam）。"
+        },
+        {
+          "id": "d1-b5",
+          "timeWindow": "14:00 – 15:30",
+          "title": "旧街场二奶巷漫步 + 南香茶餐室白咖啡与热蛋挞",
+          "subtitle": "先在 15:00 前冲进南香（16:30 闭店！）喝白咖啡吃蛋挞 + 传统海南加央吐司，再慢逛二奶巷、壁画与金库书店",
+          "placeId": "nam-heong-old-town",
+          "priority": "must",
+          "originalPlanNote": "实核南香 16:30 关门（非 17:30）且供应传统海南加央而非保证斑斓加央；周一部分二奶巷小摊公休反而好拍照。",
+          "planBIds": [
+            "concubine-lane",
+            "chang-jiang-people-park"
+          ],
+          "planBNote": "若 16:00 后南香售罄，步行 5 分钟至长江白咖啡人民公园店（开至 22:00）补一杯冰白咖啡。",
+          "weatherNote": "遇午后雷阵雨，拐进光兴广场 1907 年老银行金库改建的 BookXcess 书店免费躲雨拍照！"
+        },
+        {
+          "id": "d1-b6",
+          "timeWindow": "15:40 – 16:50",
+          "title": "August Healing 低糖手作蛋糕（周一唯一窗口！）",
+          "subtitle": "戏院街 18 号二楼；实核周二、周三连休两天，今天下午必须进店吃块摩摩喳喳蛋糕歇脚！",
+          "placeId": "august-healing",
+          "priority": "must",
+          "planBIds": [
+            "aun-kheng-lim"
+          ],
+          "planBNote": "同排几步外就是宴琼林盐焗鸡（RM 35 整只，周一营业）——仅限当地买回分食，绝不可带回中国！",
+          "transferNote": "约 17:00 左右回南郊住所换衣休息，不硬卡点。"
+        },
+        {
+          "id": "d1-b7",
+          "timeWindow": "18:15 – 20:00",
+          "title": "周一晚餐首选：球场润记芽菜鸡（纯晚市王者）",
+          "subtitle": "体育馆食阁 23 号档，17:00 开档；18:00–19:30 到场最稳（晚去芽菜易卖光！）",
+          "placeId": "stadium-yoon-kee",
+          "priority": "core",
+          "originalPlanNote": "因朋友指定「新嘉盛」定位在巴占（紧邻明天的打扪柚子园），今晚主吃球场润记，明天周二逛完果园顺路去新嘉盛，两顿不重复不绕路！",
+          "adjustmentReason": "优化两晚芽菜鸡动线并避开无意义往返。",
+          "planBIds": [
+            "sin-kar-seng",
+            "onn-kee-chicken"
+          ],
+          "planBNote": "遇倾盆大雨露天食阁不便时，可切室内冷气餐室或直接去安记/高文街室内位。"
+        },
+        {
+          "id": "d1-b8",
+          "timeWindow": "20:15 – 21:45（纯可选）",
+          "title": "新街场零折返夜逛：糖水街 → PALO 101 圣诞夜景 → CU Mart",
+          "subtitle": "三处彼此步行仅 3 分钟！实核 PALO 101 是市区唯一在营 CU Mart（22:00 闭店）",
+          "placeId": "paloh-101",
+          "priority": "flexible",
+          "planBIds": [
+            "tong-sui-kai",
+            "cu-mart-ipoh",
+            "yuen-wah-snow-beer"
+          ],
+          "planBNote": "想体验雪花啤酒可另选旧街场元华饮食阁（只喝啤酒不点贵价热炒）；困了吃完晚饭直接回住处休息，绝不凑打卡！"
+        }
+      ],
+      "alternativesSection": [
+        {
+          "label": "南郊山水备选池（四处最多挑两处，不强刷）",
+          "triggerCondition": "极乐洞遇雨临时闭园，或精力特别充沛想替换",
+          "placeIds": [
+            "sam-poh-tong",
+            "qing-xin-ling",
+            "chang-jiang-kin-loong"
+          ],
+          "explanation": "三宝洞距镜湖 500 米（14:00 闭）；清心岭 2026-10-28 刚重开，周一开放但必须走 Jalan Usaha/Tenaga 新路并避开大雨。"
+        },
+        {
+          "label": "新街场 & 旧街场弹性夜宵/咖啡备选",
+          "triggerCondition": "体力充沛想续摊，或老店售罄",
+          "placeIds": [
+            "tong-sui-kai",
+            "cu-mart-ipoh",
+            "yuen-wah-snow-beer",
+            "chang-jiang-people-park",
+            "aun-kheng-lim"
+          ],
+          "explanation": "糖水街、PALO 101 与 CU Mart 仅隔 3 分钟步程最顺路；Greentown/Bercham 的 CU Mart 均已永久停业！"
+        },
+        {
+          "label": "晚起 / 疲劳 / 下雨简化路线",
+          "triggerCondition": "凌晨抵达后晚起，或上午下雨、洞区临时关闭",
+          "placeIds": [
+            "lok-wee-kei",
+            "funny-mountain-taufufah",
+            "sin-eng-heong",
+            "nam-heong-old-town",
+            "august-healing"
+          ],
+          "explanation": "优先补觉，若 11:00 后才出门就只挑一处附近山水或直接进城吃早午餐；保留周一才有机会的豆花、加央角和蛋糕，勿追赶全部景点。暴雨时不把另一个户外洞区当自动平替。"
+        }
+      ]
+    },
+    {
+      "id": "day2",
+      "dayNumber": 2,
+      "date": "2026-12-15",
+      "weekdayZh": "周二",
+      "city": "怡保（兵如港 → 旧街场 → 打扪）",
+      "title": "手工花生糖、何人可老药房与打扪山谷柚香",
+      "tagline": "早茶避峰、11:15 抢明裕现出炉花生糖、午后免费逛钴蓝何人可博物馆（闲真别墅 12/15 实查闭场/满员已稳妥调线），傍晚赏柚早歇打包！",
+      "heroImage": "./images/ho-yan-hor-museum-01.jpg",
+      "heroCaption": "旧街场锡米街 1 号钴蓝百年洋楼——何人可博物馆（紧邻闲真别墅）",
+      "moodColor": "#224C6B",
+      "weatherSummary": "上午适宜排队与老城游览；15:00–17:30 若遇雷阵雨，果园行程随时缩短为门市买剥好冰柚或转市内晚餐。",
+      "paceNote": "因为官网实查 12/15 闲真别墅 14:00 场关闭、11:00 满员，今天下午反而卸下卡点压力！从容排队买花生糖 → 吃鱼头米 → 逛何人可博物馆 → 早一点抵打扪柚子园，晚上早归打包备战明早 06:40 出发！",
+      "keyReminders": [
+        "【重大调线】2026-12-09 官网直查：闲真别墅 12/15 全天无位（11:00 FULL，14:00/15:30 CLOSED）；已无缝切换至隔壁 10 米「何人可博物馆（免费+送凉茶）」+ 闲真外观打卡，行前仍可刷退票！",
+        "【花生糖优先】准备马币现金，11:00–11:15 到场；11:30 是常见出炉时间，限购及临时停炉需到店核实。",
+        "【周二陷阱】富山茶楼周二休息 -> 如早茶选明阁香港点心请 08:00 前到，避开溢出人潮！",
+        "【明早准备】今晚务必早归、打包好 ≤7kg 随身行李并定好明早 06:15 闹钟（06:40 出门赶 08:00 机场大巴）！"
+      ],
+      "redlineBanner": {
+        "level": "warning",
+        "title": "闲真别墅 12/15 官网实查已满/关闭 → 主线已切何人可博物馆",
+        "detail": "2026-12-09 实时核查 ipohworld.org/booking/ 显示 12/15（周二）11:00 FULL、14:00 & 15:30 CLOSED。已为你优先安排隔壁免费且精彩的「何人可博物馆（请在 picktime.com/hyhm 免费占位）」+ 闲真外观合影；出发前顺手刷一眼官网看是否有人退票捡漏！",
+        "checklistKey": "book-museum-day2"
+      },
+      "routeSourceNote": "车程参考：南郊→兵如港约 12 分钟，兵如港→旧街场约 10 分钟，旧街场→打扪柚子园约 22 分钟，柚子园→巴占新嘉盛约 10 分钟（Google Maps 常规估算，非实时路况）。",
+      "routeSchematic": [
+        {
+          "label": "早餐二选一：喜洋茶铺（近）或 明阁点心（早）",
+          "area": "08:00–09:30 从容吃饱",
+          "modeToNext": "Grab 10 分钟",
+          "estMinutesToNext": "10 分钟"
+        },
+        {
+          "label": "兵如港 · 明裕食品花生糖",
+          "area": "11:00 排队 · 11:30 前后常见出炉 · 备现金",
+          "modeToNext": "Grab 10 分钟",
+          "estMinutesToNext": "10 分钟"
+        },
+        {
+          "label": "辉记鱼头米（周二较稳妥）",
+          "area": "12:15–13:15 避开周一休市争议",
+          "modeToNext": "Grab 10 分钟",
+          "estMinutesToNext": "10 分钟"
+        },
+        {
+          "label": "旧街场：何人可博物馆 + 闲真别墅外观",
+          "area": "13:30–15:00 免费品凉茶 · 锡矿百年老街",
+          "modeToNext": "Grab 22 分钟",
+          "estMinutesToNext": "22 分钟"
+        },
+        {
+          "label": "打扪高晶柚子园（17:30 闭园）",
+          "area": "15:30 出发充裕赏柚 · 勿带水果回国",
+          "modeToNext": "Grab 10 分钟",
+          "estMinutesToNext": "10 分钟"
+        },
+        {
+          "label": "巴占新嘉盛 / 安记晚餐 → 早归打包",
+          "area": "睡前称重行李 ≤7kg · 确认明早 Grab"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "d2-b1",
+          "timeWindow": "08:00 – 09:45",
+          "title": "周二早餐二选一：喜洋茶铺（近处）或 明阁香港点心（经典）",
+          "subtitle": "喜洋茶铺离住处 8 分钟（出发前先电询确认）；选明阁须留意对面富山周二公休，08:00 前到最稳",
+          "placeId": "ming-court-dim-sum",
+          "priority": "core",
+          "originalPlanNote": "保留近处喜洋茶铺候选与明阁经典方案；纠偏：《走佬去马拉》实为 ViuTV 探访明裕而非明阁。",
+          "planBIds": [
+            "xi-yang-cha-pu"
+          ],
+          "planBNote": "想多睡一会儿不想排队，先确认喜洋茶铺（+60 12-520 1668）营业后就近吃；若要吃点心又怕明阁排队，选周二照常开的「翠月楼」。"
+        },
+        {
+          "id": "d2-b2",
+          "timeWindow": "11:00 – 12:10",
+          "title": "兵如港 · 明裕食品手工花生糖（头号手信）",
+          "subtitle": "周二按常规营业安排；11:30 前后通常出炉，建议 11:00–11:15 到，现金与限购以当天为准。",
+          "placeId": "ming-yue-peanut-candy",
+          "priority": "must",
+          "originalPlanNote": "Gemini 与 Muse 对周一休市有分歧；原版本地图与目录支持周二营业，但不保证当天现货，维持周二方案。",
+          "planBIds": [],
+          "planBNote": "万一当天突发停炉或队排超 90 分钟，立刻转战市区「新荣辉花生糖（69 Jalan Yau Tet Shin）」不耽误下午。"
+        },
+        {
+          "id": "d2-b3",
+          "timeWindow": "12:15 – 13:15",
+          "title": "辉记鱼头米（周二午餐最佳落点）",
+          "subtitle": "避开周一休市争议；已有来源均支持周二营业（07:30–16:00），当日如有变化请电询。",
+          "placeId": "fai-kee-fish-head",
+          "priority": "core",
+          "originalPlanNote": "原本周一或周二弹性吃辉记；因休市资料有冲突，安排在周二更稳妥。",
+          "adjustmentReason": "周二是两类营业记录重叠的日期，但临时休息或售罄仍有可能。",
+          "planBIds": [
+            "onn-kee-chicken"
+          ],
+          "planBNote": "如果兵如港排队超 12:30，直接在兵如港附近忠记大树头炸料粉解决简餐，绝不耽误博物馆与果园。"
+        },
+        {
+          "id": "d2-b4",
+          "timeWindow": "13:30 – 15:10",
+          "title": "旧街场锡矿历史时光：何人可博物馆（主场）+ 闲真别墅外观",
+          "subtitle": "免费入场送凉茶（建议先在 picktime.com/hyhm 占位）；出门 10 米拍闲真别墅百年巴洛克立面",
+          "placeId": "ho-yan-hor-museum",
+          "priority": "must",
+          "originalPlanNote": "原计划 14:00 闲真别墅导览并顺搭何人可；因 2026-12-09 实时核查闲真官网 12/15 11:00 满员、14:00/15:30 关闭，升级何人可为主场，保留闲真外观与官网退票追踪。 2026-12-09 晚间再次打开官网，三场状态未变。",
+          "adjustmentReason": "基于 2026-12-09 官网实时日历证据进行必要路线修正，避免白跑吃闭门羹。",
+          "requiresConfirmation": true,
+          "confirmationPrompt": "请在出发前顺手免费预约何人可博物馆 13:30 时段（picktime.com/hyhm），并顺手刷一次闲真别墅官网看 12/15 11:00 有无退票。",
+          "planBIds": [
+            "han-chin-pet-soo",
+            "concubine-lane"
+          ]
+        },
+        {
+          "id": "d2-b5",
+          "timeWindow": "15:30 – 17:00",
+          "title": "打扪高晶柚子园（提前出发避开 17:30 闭园！）",
+          "subtitle": "免费入园赏山谷果树、现吃冰镇甜柚/酸甜红柚；切记鲜柚不可带回中国海关！",
+          "placeId": "go-chin-pomelo",
+          "priority": "core",
+          "originalPlanNote": "原计划 15:45 出发；省出闲真别墅室内时间后提前至 15:30 出发，从容赶在 17:30 关园（非 18:00）前逛完！",
+          "weatherNote": "12 月午后雷阵雨高发：出发前看天，若下大雨直接取消进果园，改在市区喝咖啡或早吃晚餐。",
+          "planBIds": [
+            "kellies-castle"
+          ],
+          "planBNote": "如上午就决定放弃东北果园且全天晴朗，可改去正南方向的独立备选「凯利古堡（RM 19）」，绝不两边硬拼！"
+        },
+        {
+          "id": "d2-b6",
+          "timeWindow": "17:45 – 19:45",
+          "title": "周二告别晚餐：巴占新嘉盛（顺路！）或 安记/高文街芽菜鸡",
+          "subtitle": "新嘉盛若经朋友确认且顺路可选；朋友原来推荐的安记仍是回市区较合适的备选。只选一顿，饭后早归打包。",
+          "placeId": "sin-kar-seng",
+          "priority": "core",
+          "requiresConfirmation": true,
+          "confirmationPrompt": "向怡保朋友确认「新嘉盛」是否为巴占 223 Jalan Bercham 店；若取消果园留在市区，直接吃安记（21:00 关）或高文街芽菜鸡！",
+          "planBIds": [
+            "onn-kee-chicken"
+          ],
+          "transferNote": "20:30 前回住处打包行李、称重 ≤7kg、给充电宝满电、确认明早 06:40 Grab/送站安排！"
+        }
+      ],
+      "alternativesSection": [
+        {
+          "label": "独立南向备选：凯利古堡（绝不塞进打扪东线）",
+          "triggerCondition": "天气大晴、想看百年欧式古堡废墟，且愿意替代打扪柚子园",
+          "placeIds": [
+            "kellies-castle"
+          ],
+          "explanation": "外籍成人票 2026 已调至 RM 19；仅建议白天单独走南向线，不要轻信周二有常规夜游鬼屋团，且郊外天黑极难打车回城。"
+        },
+        {
+          "label": "花生糖排队太久 / 下午疲劳的轻量路线",
+          "triggerCondition": "花生糖排队过久、午后雷雨或想提早回住处",
+          "placeIds": [
+            "fai-kee-fish-head",
+            "ho-yan-hor-museum",
+            "onn-kee-chicken"
+          ],
+          "explanation": "优先保留花生糖与一顿本地美食；博物馆若未预约或迟到，改逛旧街场室内店。果园可取消，回城吃朋友原推荐的安记，不硬刷两家芽菜鸡；早点打包休息。"
+        }
+      ]
+    },
+    {
+      "id": "day3",
+      "dayNumber": 3,
+      "date": "2026-12-16",
+      "weekdayZh": "周三",
+      "city": "怡保 → KLIA T2 → 返程",
+      "title": "红线守护 · 稳妥抵港返程",
+      "tagline": "返程不安排观光；06:35–06:50 出门赶首选 08:00 YoYo 直达 KLIA T2（尚待购票确认），目标 13:20 前抵达。",
+      "heroImage": "./images/ets-ipoh-klsentral-01.jpg",
+      "heroCaption": "怡保百年老火车站（Plan B ETS 始发站）与返程交通总览",
+      "moodColor": "#B91C1C",
+      "weatherSummary": "周三清晨出发最易避开午后雷雨与南北大道延误；随身留一件长袖防大巴与航站楼强冷气。",
+      "paceNote": "今天全天只有一件事：平平安安、不慌不忙坐上 16:20 的返程飞机。所有时间线均以 13:20 抵达 KLIA T2（起飞前 3 小时）为硬锚点倒推！",
+      "keyReminders": [
+        "🔴 尚未收到返程购票确认！12/9 上午快照 08:00 YoYo 曾余 8 座（RM55），当前库存请重查；若售罄立即核对更早直达或 ETS 方案。",
+        "⚠️ 致命买票陷阱：BusOnlineTicket 同页的 08:30 Aerobus 与 08:00 Plusliner 终到 KL Sentral，不到 KLIA2！",
+        "⏰ YoYo 要求提前 ≥45 分钟到美露总站（Persiaran Meru Raya 5，严禁去 Medan Kidd！）换登车牌 -> 必须 06:35–06:50 出门！",
+        "✈️ 亚航硬红线：2026-04-13 起柜台禁买超重随身行李（最迟 14:20 前 App 买）；15:20 硬关柜；16:00 关登机口；严禁带肉类/鲜柚回国！"
+      ],
+      "redlineBanner": {
+        "level": "critical",
+        "title": "🔴 返程交通尚未购票！禁止视为绿色安全状态",
+        "detail": "12/9 上午查询 08:00 YoYo 直达 KLIA2 曾显示 RM55/8 座；实时价格和库存会变动。未确认出票前保留红色提醒；若售罄尽早改查 07:00 或 ETS 早班。",
+        "checklistKey": "book-day3-bus"
+      },
+      "routeSourceNote": "班次与时间依据：2026-12-09 BusOnlineTicket 12/16 实时余票、KTMB 2026-06-01 有效官方时刻表、亚航官方值机规定（2025-08-27 更新）与 2026-04-13 行李新规。",
+      "routeSchematic": [
+        {
+          "label": "南郊住所 · 06:35–06:50 准时出门",
+          "area": "简易早餐 · 核对护照与 7kg 行李",
+          "modeToNext": "Grab 25–35 分钟（早高峰）",
+          "estMinutesToNext": "30 分钟"
+        },
+        {
+          "label": "美露巴士总站 Terminal Meru Raya",
+          "area": "07:15 抵站 · CTS 柜台换登车牌（非 Medan Kidd！）",
+          "modeToNext": "08:00 YoYo 直达大巴",
+          "estMinutesToNext": "3.5–4.5 小时"
+        },
+        {
+          "label": "经停 KLIA T1（切勿下车！）",
+          "area": "约 +15 分钟开往终点 KLIA T2",
+          "modeToNext": "继续乘车至终点",
+          "estMinutesToNext": "15 分钟"
+        },
+        {
+          "label": "KLIA Terminal 2 (klia2) Level 1",
+          "area": "预计 11:30–12:30 抵达（远早于 13:20 红线！）",
+          "modeToNext": "上 L3 国际出发厅 · 吃午饭",
+          "estMinutesToNext": "预留 3+ 小时"
+        },
+        {
+          "label": "15:20 关柜 · 15:50 抵登机口 · 16:20 起飞",
+          "area": "P/Q 指廊须走 300m 天桥 + 二次安检（留足 35 分钟）"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "d3-b1",
+          "timeWindow": "06:15 – 07:15",
+          "title": "早起简餐 → 06:35–06:50 出门赴美露巴士总站",
+          "subtitle": "Grab 搜 Terminal Meru Raya（Persiaran Meru Raya 5，绝勿去 Medan Kidd！）；07:15 抵站换 CTS 登车牌",
+          "placeId": "terminal-meru-raya",
+          "priority": "redline",
+          "originalPlanNote": "原计划 07:00–07:15 出门；因实查 YoYo/CTS 规定发车前 ≥45 分钟须柜台换登车牌且周三早高峰跨城需 25–35 分钟，必须提前至 06:35–06:50 出门！",
+          "adjustmentReason": "确保 07:15 抵站完成 CTS 换票，彻底消除误车隐患。"
+        },
+        {
+          "id": "d3-b2",
+          "timeWindow": "08:00 – 12:30（预估）",
+          "title": "首选 08:00 YoYo Express 直达 KLIA T2（🔴 急需购票！）",
+          "subtitle": "先重查当天票价与余位（此前 RM55）；约 11:30–12:30 抵 T2 为估算，天气与堵车可延误，预留 13:20 目标红线。",
+          "placeId": "bus-ipoh-klia2",
+          "priority": "redline",
+          "requiresConfirmation": true,
+          "confirmationPrompt": "立刻确认并购票：08:00（或 07:00）YoYo Express 直达 KLIA2；绝勿误买终到 KL Sentral 的 08:30 Aerobus！",
+          "planBIds": [
+            "ets-ipoh-klsentral"
+          ],
+          "planBNote": "08:00 售罄或极端暴雨担心堵车 -> 提前买 KTMB ETS EP9123（08:11 怡保老火车站发 → 10:35 KL Sentral → 11:00 KLIA Ekspres → 11:33 抵 T2）！"
+        },
+        {
+          "id": "d3-b3",
+          "timeWindow": "12:30 – 16:20",
+          "title": "KLIA T2 从容午饭、称重检查与国际登机",
+          "subtitle": "13:20 抵站红线｜14:20 线上补买随身行李最后期限｜15:20 关柜｜16:00 关登机口｜16:20 起飞",
+          "placeId": "airasia-t2-rules",
+          "priority": "redline",
+          "transferNote": "提前在 AirAsia MOVE App 拿好电子登机牌（免 RM 30 柜台费）；过完出境自助闸门后预留 25–40 分钟走天桥去 P/Q 登机口！"
+        }
+      ],
+      "alternativesSection": [
+        {
+          "label": "零堵车铁路备选（须行前预购，不可当天现买）",
+          "triggerCondition": "08:00 直达大巴售罄，或遇台风级暴雨担心南北大道严重拥堵",
+          "placeIds": [
+            "ets-ipoh-klsentral",
+            "klia-ekspres"
+          ],
+          "explanation": "仅选 EP9123（08:11 → 10:35，接 11:00 快线 11:33 抵 T2）或 EP9323（08:41 → 11:10，接 11:40 快线 12:13 抵 T2）；09:36 之后班次来不及！"
+        }
+      ]
+    }
+  ],
+  "places": {
+    "fai-kee-fish-head": {
+      "id": "fai-kee-fish-head",
+      "nameZh": "辉记鱼头米",
+      "nameLocal": "Fai Kee Fish Head Noodles (Medan Selera Stadium #43 / Restoran Hui Ji)",
+      "category": "food",
+      "dayIds": [
+        "day1",
+        "day2"
+      ],
+      "area": "体育馆食阁 Stall #43 / 市区 28 Jalan Seenivasagam",
+      "address": "体育馆食阁 Stall #43 Medan Selera Stadium / 市区冷气店 Restoran Hui Ji, 28 Jalan Seenivasagam, 30450 Ipoh",
+      "googleMapsQuery": "Fai Kee Fish Head Noodles Medan Selera Stadium Ipoh",
+      "phone": "+60 16-838 9558",
+      "hours": "体育馆 43 号档 07:30–16:00（存在周一/周四休市来源冲突！周二双方均确认营业）；市区辉记店每日 07:00–17:00",
+      "targetDayLabel": "12/14（周一）",
+      "targetDayStatus": "varies",
+      "statusNote": "交叉审计抓出休市冲突！体育馆 43 号档有来源称周一休、另有来源称周四休，因此强烈建议挪到 Day 2 周二午餐吃！",
+      "priceRange": "鱼头米 / 鱼滑米 RM 11–18",
+      "durationHint": "35 分钟",
+      "verdict": "乳白浓郁、加花雕酒与淡奶提鲜的暖胃鱼头米——因周一休市信息存在冲突，最稳妥是周二买完花生糖顺路去吃！",
+      "summary": "怡保人私藏的炸鱼头/鱼片米粉名档，以浓郁奶白鱼骨汤底配上炸石斑/松鱼肉、咸菜、番茄与滑溜粗米粉著称。",
+      "story": "这就是多 Agent 独立复核救下的又一次扑空风险：**体育馆食阁 43 号档的辉记鱼头米**，Google Maps 2026 年 11 月记录显示「周四公休、周一营业」，但多位怡保本地华文美食博主实拍又提到「周一公休」！\n\n面对来源冲突，我们的处理原则非常干脆：**周一绝不拿它赌午餐**（周一吃稳开的乐会居）；而**周二（12/15）两方常规营业资料均支持营业（07:30–16:00）**，买完明裕花生糖正好 12:15 杀去吃一碗热腾腾的鱼头米！如果周一实在想吃，也可以打车去市区室内有冷气的**辉记鱼头米市区店（Restoran Hui Ji, 28 Jalan Seenivasagam）**，出发前致电 `+60 16-838 9558`（体育馆）或 `+60 12-519 8083`（市区）一秒确认。",
+      "trivia": [],
+      "highlights": [
+        "浓白奶香鱼骨汤底，酸咸开胃的咸菜与番茄完美去腥",
+        "可选炸鱼块、鲜鱼片或弹牙手打鱼滑（不喜欢吐骨头直接点鱼滑/鱼片！）"
+      ],
+      "orderingTips": [
+        "怕卡鱼刺优先点「鲜鱼片米粉」或「鱼滑米粉」，爱啃香脆的选「招牌炸鱼头米」",
+        "加一勺花雕酒更提鲜；配料里咸菜与番茄的微酸是整碗汤的灵魂"
+      ],
+      "practicalTips": [
+        "优先排在 Day 2 周二午餐（12:15–13:15），避开周一休市争议",
+        "出发前可电询确认：体育馆 43 号档 +60 16-838 9558｜市区冷气店 +60 12-519 8083"
+      ],
+      "pros": [
+        "汤底浓香饱满，比普通清汤粉更有记忆点"
+      ],
+      "cons": [
+        "体育馆档口周一休市存在信息冲突；露天食阁午间较热"
+      ],
+      "risks": [
+        "周一营业状态存在多源冲突，建议周二前往或致电核实"
+      ],
+      "conflicts": [
+        "【待现场核实冲突】体育馆 43 号档在 Google 地图显示周四公休，但部分本地华文食评称周一公休；已规避周一风险并安排至双方均确认营业的周二午餐。"
+      ],
+      "photos": [
+        {
+          "src": "./images/fai-kee-fish-head-01.jpg",
+          "caption": "大马式奶白炸鱼头米实拍参考：炸香鱼肉块配上淡奶酸咸菜番茄汤底，作为周一午餐或周二灵活备选。",
+          "role": "food",
+          "author": "Alpha from Melbourne, Australia",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_Head_Noodle_in_Malaysia.jpg",
+          "sourceDate": "2010-03-31",
+          "isHistoric": true
+        }
+      ],
+      "evidence": [
+        {
+          "fact": "Google Maps snapshot for Hui Kee - Fish Head Rice Noodles (Gerai No. 43, Medan Selera Stadium, Data as of 2026-11-05, 4.0★/150 reviews): Mon-Wed 07:30-16:00, Thu Closed, Fri-Sun 08:00-16:00; Tel +60 16-838 9558; Dec 2025 review notes RM15/bowl and hot open-air food court.",
+          "url": "https://www.google.com/maps/place?q=place_id:ChIJyW-tBPDsyjERyWqIZf40RGI",
+          "sourceType": "maps_review",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        },
+        {
+          "fact": "TravelsWithSun (updated 2026-08-22) & ExploreIpoh (updated 2024-06-21): Both confirm Fai Kee Fish Head Noodle (Gerai No. 43, Medan Selera Stadium) opens 07:30-16:00, Closed Thursdays, RM14/bowl, 15-30 min wait after 09:00.",
+          "url": "https://www.travelswithsun.com/best-ipoh-food",
+          "sourceType": "guide",
+          "publishedDate": "2022-12-15",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        },
+        {
+          "fact": "Google Maps snapshot for Restoran Hui Ji (28 Jalan Seenivasagam, Data as of 2026-11-05, 4.1★/727 reviews): Daily 07:00-17:00 (Tue listing shows typo 2:30 AM-5 PM), Tel +60 12-519 8083; 2026 reviews praise fresh fish head noodles, fish congee, crispy fish skin & homemade pork patty, while Apr 2026 reviewer noted hitting closed twice.",
+          "url": "https://www.google.com/maps/place?q=place_id:ChIJlYdVCWLsyjERojrjDZoNVYc",
+          "sourceType": "maps_review",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        },
+        {
+          "fact": "Google Maps snapshot for Bercham Fai Kee Porridge and Noodle House (274 Jalan Bercham, Data as of 2026-11-05, 4.6★/825 reviews): Daily 08:00-21:00; reviewer confirms it is NOT a branch of Stadium/Seenivasagam Fai Kee.",
+          "url": "https://www.google.com/maps/place?q=place_id:ChIJpxYJhbTtyjERN50skISwZDQ",
+          "sourceType": "maps_review",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        }
+      ],
+      "verificationStatus": "conflict",
+      "lastVerified": "2026-12-09",
+      "isMainline": true
+    },
+    "ming-yue-peanut-candy": {
+      "id": "ming-yue-peanut-candy",
+      "nameZh": "明裕食品 · 现做手工花生糖（今日核心手信）",
+      "nameLocal": "Ming Yue Confectionery (50 Jalan Peh Kee Koh, Taman Kampar / 兵如港)",
+      "category": "snack",
+      "dayIds": [
+        "day2"
+      ],
+      "area": "怡保兵如港 / Taman Kampar",
+      "address": "50, Jalan Peh Kee Koh, Taman Kampar, 31650 Ipoh, Perak（兵如港旁）",
+      "googleMapsQuery": "Ming Yue Confectionery 50 Jalan Peh Kee Koh Ipoh",
+      "phone": "+60 5-255 4128",
+      "hours": "常规资料列 09:30–18:30，周一休市说法存在冲突；本次放在周二，花生糖通常 11:30 前后出炉。",
+      "targetDayLabel": "12/15（周二）",
+      "targetDayStatus": "open",
+      "statusNote": "关键规则：只收现金！建议 11:00–11:15 到场排队；按每人限购 1 kg（约 2–3 包）打底，备足 2 kg 现金约 RM 80–90",
+      "priceRange": "招牌芝麻花生糖约 RM 4/100g（~RM 11–13/300g，RM 40–44/kg）；萨其马/加央角 RM 8–15",
+      "durationHint": "排队 + 买货 40–90 分钟（因下午闲真别墅取消，今日时间充裕！）",
+      "verdict": "一咬即化、芝麻与炒花生香气在嘴里炸开的怡保天花板手信！也是 ViuTV《走佬去马拉》真正在怡保探访的神店——只收现金，千万别空手走！",
+      "summary": "兵如港旁隐蔽老店，三代手工现炒现切芝麻花生糖（Kacang Tumbuk / 贡糖酥感），酥脆不粘牙，全马吃货排队也要抢的头号手信。",
+      "story": "如果怡保只能带走一样可以合法过中国海关、让亲友吃完追着问链接的手信，**明裕花生糖**没有对手。它和市面上那种硬到硌牙、满嘴麦芽糖浆的普通花生糖完全是两种物种——明裕把炒到恰到好处的去衣花生碎与大量白芝麻用极薄一层脆糖轻拢成型，切开时还带着炉火余温，放进嘴里轻轻一抿就「嚓」地化开，满口都是焦香坚果与芝麻的纯正油脂香，甜度极克制、完全不粘牙！\n\n**帮你把网上最混乱的 4 个冲突点一次核实清楚**：\n1. **周二开不开？** 常规资料支持周二营业（09:30–18:30），但周一是否公休存在不同记录，且当日临时休店不可保证。\n2. **几点出炉排队？** 09:30 起先卖加央角/老婆饼/萨其马，最抢手的**手工花生糖通常在 11:30 前后出炉**！排队常分「糕饼队」和「花生糖专队」，建议 **11:00–11:15** 到场，先向前面排队阿嫂确认站对花生糖那条队（平日一般排 30–60 分钟；今天下午闲真别墅 14:00 闭场，反倒让你毫无赶场焦虑！）。\n3. **限购几公斤？** 店内贴有「每人每次排队限购 1 kg（约 2–3 包）」告示，但近期部分淡季游记也能买到 2 kg——按 **1 kg 保底、带够 2 kg 现金（~RM 85–90）**准备最从容。\n4. **支付方式与备胎**：**严格只收现金（Cash Only）**，且高峰期电话 `+60 5-255 4128` 几乎无人接听。万一当天真碰上突发停炉或队排到绝望，立刻切市区靠谱 Plan B：**新荣辉花生糖（Sin Weng Fai, 69 Jalan Yau Tet Shin，出炉以当天实际情况为准）**！",
+      "trivia": [],
+      "highlights": [
+        "ViuTV《走佬去马拉》实访真同款，酥脆化口、不甜不粘牙",
+        "100% 合法可随身或托运带回中国大陆的干式神级手信（注意 7kg 随身行李重量！）",
+        "除花生糖外，黑芝麻糖、萨其马（马仔）与豆沙饼也很值得顺手带"
+      ],
+      "orderingTips": [
+        "备好 **RM 100 左右现金小钞**（绝不要指望刷卡或扫二维码！）",
+        "买花生糖请重点算一下返程亚航 **7 kg 无托运随身行李额**——别一口气抢 3 公斤结果明早机场超重罚钱！",
+        "花生糖较娇嫩怕压碎，放进硬壳登机箱或用衣服裹好手提上机"
+      ],
+      "practicalTips": [
+        "建议 **11:00–11:15** 抵达 `50 Jalan Peh Kee Koh`，门口遮阳不多，带遮阳伞与小风扇",
+        "到场先问清队伍是不是「排花生糖（Peanut Candy）」的队列",
+        "Plan B 备用花生糖名店：新荣辉（Sin Weng Fai, 69 Jalan Yau Tet Shin）"
+      ],
+      "pros": [
+        "口感断层领先的怡保第一手信，且完全不触碰海关肉类/生鲜红线"
+      ],
+      "cons": [
+        "排队时间长（30–90 分钟）、只收现金、不保证百分百有货（售完即止）"
+      ],
+      "risks": [
+        "未带现金寸步难行；旺季可能临时限购 1 kg 或提前售罄，备好新荣辉 Plan B"
+      ],
+      "conflicts": [
+        "不同资料对周一公休有冲突，周二是保守选择。1kg 限购告示与 2kg 游记反馈并存，现金按实际需求准备，现场规则为准。"
+      ],
+      "photos": [
+        {
+          "src": "./images/ming-yue-peanut-candy-01.jpg",
+          "caption": "手工现切芝麻花生糖实拍参考（2026）：颗粒饱满、薄脆不粘牙；兵如港明裕食品常在上午出炉后限时限购，建议提早排队并备好现金。",
+          "role": "food",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260806_Peanut_candy_at_He_Ji_Huasheng_Tang.jpg",
+          "sourceDate": "2026-08-06",
+          "isHistoric": false
+        }
+      ],
+      "evidence": [
+        {
+          "fact": "Ming Yue Confectionery (50, Jalan Peh Kee Koh, Taman Kampar, 31650 Ipoh; phone +60 5-255 4128; 4.5824353, 101.0871177): Open DAILY Mon–Sun 9:30 AM–6:30 PM; 3.9/5 from 1,546 reviews (Data as of 2026-11-04; includes 5-star review 2026-07-05 praising fresh crunchy peanut candy & kaya puffs).",
+          "url": "https://www.google.com/maps/place?q=place_id:ChIJ8ZNuGmzsyjERXpBhMR5uNns",
+          "sourceType": "maps_review",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        },
+        {
+          "fact": "Official Facebook page '明裕食品mingyue confectionery' active in 2026 (confirming shop operates normally and only takes brief holiday breaks such as CNY Day 1–2, reopening Thu 19/02/2026).",
+          "url": "https://www.facebook.com/mingyueconfectionery",
+          "sourceType": "guide",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        },
+        {
+          "fact": "TravelsWithSun detailed guide notes peanut candy is usually available after 11:30 AM at ~RM4/100g, staff are too busy to answer phone inquiries, queues range 30 min off-peak to 1–3 hours peak, and separate queues exist for peanut candy vs mooncakes.",
+          "url": "https://www.travelswithsun.com/ming-yue-confectionery-in-ipoh",
+          "sourceType": "guide",
+          "publishedDate": "2023-08-06",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        },
+        {
+          "fact": "On-site counter notice documented by food blogger: 'Notice: Due to limited production, each adult are limited to only 1 kg of peanut candy. To purchase more, please queue again.'",
+          "url": "http://kokcheehou.blogspot.com/2020/08/ming-yue-confectionery-kampar-garden.html",
+          "sourceType": "guide",
+          "publishedDate": "2020-08-02",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        },
+        {
+          "fact": "Wanderlog visitor summary confirms cash-only payment policy ('Bring enough cash as Ming Yue only accepts cash payments') and daily 9:30 AM–6:30 PM hours.",
+          "url": "https://wanderlog.com/place/details/1418405/ming-yue-confectionery",
+          "sourceType": "guide",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_90d"
+        },
+        {
+          "fact": "KL Foodie (2019-05-29) confirms Ming Yue Confectionery (50 Jalan Peh Kee Koh) was featured (#5) on Chapman To's ViuTV show Pick Me Up To Malaysia for its sesame peanut candy.",
+          "url": "https://klfoodie.com/hong-kong-actor-chapman-uncovers-top-tastes-of-malaysia-here-are-the-10-must-visit",
+          "sourceType": "guide",
+          "publishedDate": "2019-05-29",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        }
+      ],
+      "verificationStatus": "verified_30d",
+      "lastVerified": "2026-12-09",
+      "isMainline": true
+    },
+    "han-chin-pet-soo": {
+      "id": "han-chin-pet-soo",
+      "nameZh": "闲真别墅（⚠️ 12/15 官网实查满员/闭场）",
+      "nameLocal": "Han Chin Pet Soo (3 Jalan Bijeh Timah, Old Town)",
+      "category": "heritage",
+      "dayIds": [
+        "day2"
+      ],
+      "area": "怡保旧街场 · 锡米街 3 号（紧挨何人可博物馆！）",
+      "address": "3, Jalan Bijeh Timah, 30000 Ipoh, Perak, Malaysia",
+      "googleMapsQuery": "Han Chin Pet Soo 3 Jalan Bijeh Timah Ipoh",
+      "officialUrl": "https://www.ipohworld.org/reservation/",
+      "hours": "周一公休；正常周二至周日有预约导览场，但 2026-12-09 官网实查 12/15（周二）11:00 已满、14:00 与 15:30 关闭！",
+      "targetDayLabel": "12/15（周二）",
+      "targetDayStatus": "closed",
+      "statusNote": "【重大实时发现】2026-12-09 浏览器直查 ipohworld.org/booking/：12/15 周二 11:00 FULL，14:00 & 15:30 CLOSED！主线已调整为何人可博物馆 + 闲真外观打卡（行前仍可刷官网捡漏 11:00 退票）",
+      "priceRange": "普通预约游客免固定门票（建议随喜捐赠 RM 10–15 维护老宅）；严禁无预约直接入内",
+      "durationHint": "若捡漏成功：导览 60 分钟；若仅外观打卡：10 分钟（就在何人可博物馆隔壁 10 米！）",
+      "verdict": "1893 年客家锡矿大亨私密俱乐部改建的马来西亚第一座锡矿博物馆！遗憾 12/15 实查无位，但一定要去隔壁看它的百年巴洛克白墙，并随时刷新官网捡漏！",
+      "summary": "（注意：不是韩江会馆！）由清末客家锡矿巨头梁碧如（Leong Fee）于 1893 年创立的客家矿主专属会所，1929 年重建为华丽南洋巴洛克骑楼，现由 IpohWorld 打造为全马口碑第一的沉浸式锡矿历史博物馆。",
+      "story": "这可能是本次多 Agent + 实时浏览器核查帮你省下最大一次白跑的实战案例：**虽然 Google 地图静态资料写着周二有 14:00 导览场，但我们 2026 年 12 月 9 日直接打开官网预约系统 `https://www.ipohworld.org/booking/` 实时查验，发现 2026 年 12 月 15 日（周二）当天：11:00 场已爆满（FULL），而 14:00 与 15:30 两场在 12 月平日直接处于关闭状态（CLOSED）！**（12 月 16 日周三 11:00 虽有余位，但与你的返程航班彻底冲突。）\n\n即便进不去室内，我也强烈推荐你在参观隔壁 10 米外的**何人可博物馆**时，站在锡米街 3 号门前抬头细看这座 1929 年落成的乳白巴洛克骑楼，听我给你讲讲门后的传奇故事——\n\n1893 年，从广东梅县赤手空拳下南洋挖锡发家的客籍巨富**梁碧如（Leong Fee）**买下这块地，创立了只收客家锡矿大亨与名流的顶级私人俱乐部「闲真别墅」。清末民初的怡保号称「锡都（The Town That Tin Built）」，一夜暴富的矿主们在这里谈下动辄百万的矿山交易，也在二楼关起门来沉浸于当年南洋声名狼藉的「四大恶习（Four Evils）」——鸦片烟榻、麻将赌局、青楼名妓与秘密帮会角力。直到 2015 年，公益组织 IpohWorld 接手修旧如旧，用极为逼真的蜡像、洗琉琅（女工手淘锡砂）实景与旧契约还原了这段滚烫又荒诞的南洋淘金史。\n\n**行动方案**：① 出发前 12/10–12/14 顺手多刷两次 `ipohworld.org/booking/`，看 12/15 11:00 有没有人退票捡漏（如捡漏成功，会收到含**进门密码 PIN** 的确认邮件，凭码提前 10 分钟入场，过时不候）；② 若无余位，则安心把今日文化主线交给隔壁免费的**何人可博物馆** + 闲真别墅外观摄影，反倒多出整整一小时从容逛打扪柚子园！",
+      "trivia": [
+        "「琉琅女（Dulang Washer）」是怡保锡矿史上最坚韧的群像——当年数以万计的粤籍/客籍女性头戴宽边竹笠、腰浸齐膝泥水，手端木盆「琉琅」一圈圈摇出沉底的乌黑锡米，撑起半座城的生计。",
+        "闲真别墅二楼当年连英国殖民官员和别籍富豪都进不去，会员卡门槛堪比百年前的私人航空俱乐部。"
+      ],
+      "highlights": [
+        "2026-12-09 实时官网查证：12/15 11:00 FULL，14:00/15:30 CLOSED",
+        "与何人可博物馆仅隔一堵墙（10 米），完美顺路瞻仰 1929 巴洛克老立面与门口锡矿壁画",
+        "官方预约/刷退票入口：https://www.ipohworld.org/reservation/"
+      ],
+      "orderingTips": [],
+      "practicalTips": [
+        "严禁没有预约确认信和密码就去敲门（大门电子锁常闭，不接现场 Walk-in）",
+        "万一刷到 12/15 11:00 退票，可把明裕花生糖微调至 12:15 或请同伴分头排队；若未刷到，完全不必遗憾，隔壁何人可博物馆非常精彩！"
+      ],
+      "pros": [
+        "马来西亚最硬核的南洋华商锡矿史故事，外墙与街景本身就极上镜"
+      ],
+      "cons": [
+        "2026-12-15 全天场次官网显示已满或关闭，现场不可直接进"
+      ],
+      "risks": [
+        "未收到官方确认邮件及进门 PIN 码前，绝不可将其当作已落实行程"
+      ],
+      "conflicts": [
+        "【交叉审计裁决】Google 地图静态信息虽写周二 14:00 有导览，但 2026-12-09 实时核查官方预约系统 ipohworld.org/booking/ 显示 12/15 当天 11:00 已满（FULL）、14:00 与 15:30 关闭（CLOSED），已按官网实时结果调线。"
+      ],
+      "photos": [
+        {
+          "src": "./images/han-chin-pet-soo-01.jpg",
+          "caption": "闲真别墅（Han Chin Pet Soo）1929 年落成的典雅米白巴洛克山花立面，金色“閒真別墅”匾额清晰可见（紧邻左侧宝蓝色何人可博物馆）。",
+          "role": "hero",
+          "author": "Slleong",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Han_Chin_Pet_Soo_1.jpg",
+          "sourceDate": "2021-01-02",
+          "isHistoric": false
+        },
+        {
+          "src": "./images/han-chin-pet-soo-02.jpg",
+          "caption": "位于旧街场锡米巷（Jalan Bijeh Timah）的闲真别墅全景，目前为全预约制博物馆，须凭确认信入场。",
+          "role": "scene",
+          "author": "World of Travolution",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Han_Chin_Pet_Soo_Museum,_Ipoh.jpg",
+          "sourceDate": "2019-12-31",
+          "isHistoric": true
+        },
+        {
+          "src": "./images/han-chin-pet-soo-03.jpg",
+          "caption": "馆内复原的 1920 年代锡矿富商宴会厅，免费导览员会娓娓道来近打谷的百年发家史。",
+          "role": "interior",
+          "author": "Chriscwy5435",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HCPS_Dining_hall.jpg",
+          "sourceDate": "2015-07-01",
+          "isHistoric": true
+        },
+        {
+          "src": "./images/han-chin-pet-soo-04.jpg",
+          "caption": "生动再现当年“琉琅女”（Dulang Washer）手托木盆淘洗锡米的蜡像展区，浓缩怡保建城记忆。",
+          "role": "detail",
+          "author": "Chriscwy5435",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HCPS_dulang_washer.jpg",
+          "sourceDate": "2015-07-01",
+          "isHistoric": true
+        }
+      ],
+      "evidence": [
+        {
+          "fact": "2026-12-09 晚间再次查看官方日历，12/15 11:00 FULL、14:00 CLOSED、15:30 CLOSED；维持何人可主线，未预订闲真。",
+          "url": "https://www.ipohworld.org/booking/",
+          "sourceType": "booking_portal",
+          "publishedDate": "2026-12-09",
+          "queriedDate": "2026-12-09",
+          "confidence": "official_active"
+        },
+        {
+          "fact": "【2026-12-09 内置浏览器直查官网预约日历】2026-12-15（周二）11:00 FULL（已满），14:00 CLOSED（关闭），15:30 CLOSED（关闭）；预约需带确认邮件与入门密码 PIN。",
+          "url": "https://www.ipohworld.org/booking/",
+          "sourceType": "booking_portal",
+          "publishedDate": "2026-12-09",
+          "queriedDate": "2026-12-09",
+          "confidence": "official_active"
+        },
+        {
+          "fact": "Official booking portal ipohworld.org/reservation/ (acquired 2026-12-06): Founded 1893 by Towkay Leong Fee; entry strictly by appointment up to 30 days ahead; instant confirmation email with booked group count and passcode required on phone or hard copy; no fixed fee for general public (donation requested); commercial tours RM10 adult / RM5 child-student; enquiry email hcps@ipohworld.org.",
+          "url": "https://www.ipohworld.org/reservation/",
+          "sourceType": "guide",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        },
+        {
+          "fact": "Google Maps Han Chin Pet Soo (3, Jalan Bijeh Timah, 30100 Ipoh; +60 5-241 4541; 4.5963007, 101.0790465; 4.7/5 from 1,163 reviews; Data as of 2026-11-04): Monday Closed; Tuesday–Sunday tour slots: 11:00 AM–12:00 PM, 2:00 PM–3:00 PM, 3:30 PM–4:30 PM.",
+          "url": "https://www.google.com/maps/place?q=place_id:ChIJ79sYUHzsyjERtPkfWlkqPSU",
+          "sourceType": "maps_review",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        },
+        {
+          "fact": "Ipoh Echo (2025-12-05) reports Han Chin Pet Soo regained #1 Things To Do in Ipoh on Tripadvisor, drawing ~1,000 monthly visitors, detailing 1893 founding by Leong Fee, 3-storey club history (opium, gambling, courtesans), life-size dioramas, palong workers, and dulang washers.",
+          "url": "https://www.ipohecho.com.my/2025/12/05/han-chin-pet-soo-is-the-top-place-to-visit-in-ipoh",
+          "sourceType": "guide",
+          "publishedDate": "2025-12-05",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        },
+        {
+          "fact": "Traveler guide (Life of Doing, 2024-05-28) confirms 3 guided 1-hour slots (11:00am, 2:00pm, 3:30pm), advising arrival at least 10 minutes early because the front door locks once the tour starts and stairs are required.",
+          "url": "https://lifeofdoing.com/1-day-in-ipoh-malaysia",
+          "sourceType": "guide",
+          "publishedDate": "2024-05-28",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        },
+        {
+          "fact": "IpohWorld official archive article (2015-03-12) notes 15-month restoration managed by curator Ian Anderson turning the former Hakka miners' & triad-linked clubhouse into an exhibition centre.",
+          "url": "https://www.ipohworld.org/han-chin-pet-soo/",
+          "sourceType": "guide",
+          "publishedDate": "2015-03-12",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        }
+      ],
+      "verificationStatus": "closed",
+      "lastVerified": "2026-12-09",
+      "isMainline": true
+    },
+    "bus-ipoh-klia2": {
+      "id": "bus-ipoh-klia2",
+      "nameZh": "怡保美露 → KLIA T2 直达机场大巴（🔴 尚未购票红警）",
+      "nameLocal": "YoYo Express / Sri Maju (Terminal Amanjaya → KLIA2 Transportation Hub)",
+      "category": "transport",
+      "dayIds": [
+        "day3"
+      ],
+      "area": "Terminal Meru Raya → KLIA T1 → KLIA T2 (klia2)",
+      "address": "Terminal Meru Raya (Amanjaya) → KLIA T1 → KLIA T2 (klia2 Level 1 Transportation Hub)",
+      "googleMapsQuery": "Terminal Meru Raya Ipoh",
+      "officialUrl": "https://www.busonlineticket.com/booking/ipoh-to-klia2-bus-tickets",
+      "hours": "12/9 上午查询记录：12/16 YoYo 06:00、07:00、08:00；Sri Maju 06:30。以当前购票页实际班次为准，不保证余位。",
+      "targetDayLabel": "12/16（周三）",
+      "targetDayStatus": "needs_confirmation",
+      "statusNote": "未收到购票确认。12/9 上午快照 08:00 YoYo 曾显示 RM55 / 8 座；当前库存须重新查询，终点选 KLIA2。",
+      "priceRange": "YoYo Express RM 55.00（官网偶有特惠约 RM 40–53）｜Sri Maju RM 45.00",
+      "durationHint": "实测工作日真实车程 3.5–4.5 小时（先停 KLIA T1，约 +15 分钟后终到 KLIA T2！）",
+      "verdict": "首选 08:00 或更早的直达 KLIA2 班次；必须实际出票并核对终点，不能把历史余票当作当前库存。",
+      "summary": "由美露巴士总站直发吉隆坡国际机场 T1 与 T2 的 1+2 宽座大巴。必须锚定 13:20 前抵达 KLIA T2（距 16:20 起飞留足 3 小时）。",
+      "story": "这是整个四天旅程里唯一不能有半点侥幸的「生命红线」——2026 年 12 月 9 日，我们的内置浏览器直接冲进 BusOnlineTicket 查验了 **2026 年 12 月 16 日（周三）** 的当时的班次与余票（仅为 12/9 上午快照，当前余票变动请重查），帮你揪出了 **4 个极度致命的实操情报**：\n\n1. **首选 08:00 YoYo Express，12/9 上午曾显示 8 个座位。**（票价 RM 55，1+2 宽敞商务座）。实测怡保到 KLIA2 约 254 公里，正常工作日真实车程是 **3.5–4.5 小时**（绝不能拿过时攻略里的 2.5 小时瞎猜！）。08:00 发车预计 **11:30–12:30 抵达 KLIA T2**，比 13:20 硬红线整整提前 50–110 分钟，仍需防堵车和天气延误。更早的 **07:00 YoYo（10 座）** 或 **06:30 Sri Maju（RM 45，26 座）** 也可重新查询作为备选。\n2. **超级购票陷阱警告**：BusOnlineTicket 搜索「Ipoh → KLIA2」时，会把终点是 **KL Sentral** 的班次混在同一列表里！页面上看到的 **08:30 Aerobus（RM 30）** 和 **08:00 Plusliner（RM 19.60）根本不到 KLIA2，只到 KL Sentral！** 买票付款前一定死盯目的地写着 **`KLIA2 Transportation Hub` / `KLIA 2`**！\n3. **为什么直接否决 09:00 及之后班次？** YoYo 09:00 发车按 3.5–4.5 小时算要 **12:30–13:30+** 才能到 T2，南北大道稍微来场暴雨或小追尾直接干到 14:00 以后，极其危险！\n4. **车上别下错航站楼**：YoYo 巴士南下顺序是 **先停 KLIA T1，再开约 15 分钟终到 KLIA T2（klia2 Level 1）**——看到 T1 站牌时千万稳住别下车，坐到终点 T2！",
+      "trivia": [],
+      "highlights": [
+        "12/9 上午快照：12/16 08:00 YoYo Express 曾显示 RM55 / 8 座（直达 KLIA2）；库存请重新查询。",
+        "更早候选：06:30 Sri Maju / 07:00 YoYo，实际班次和余位以预订时为准。",
+        "硬目标：最迟 13:20 抵达 KLIA T2（16:20 起飞前 3 小时），09:00 班次风险过高不建议"
+      ],
+      "orderingTips": [],
+      "practicalTips": [
+        "立即购票通道：YoYo 官网 `https://www.yoyo.my/` 或 BusOnlineTicket `https://www.busonlineticket.com/booking/ipoh-to-klia2-bus-tickets`",
+        "订完票立刻在「应急工具 → 导入/记录私人信息」中记下运营商、座位号、班次并把大巴清单勾绿！",
+        "万一 08:00 售罄，立刻启动 Plan B：提前买好 KTMB ETS 火车 `EP9123`（08:11 怡保站发车）！"
+      ],
+      "pros": [
+        "点对点直达 KLIA T2 底层，免去拖大箱子中途换乘，1+2 座椅宽大可补觉"
+      ],
+      "cons": [
+        "尚未收到购票确认，实时余位未知；受路况及天气影响应保留充足缓冲。"
+      ],
+      "risks": [
+        "当前未出票，严禁视为已确认绿色安全状态！",
+        "同页搜索结果混杂终到 KL Sentral 的 08:30 Aerobus / 08:00 Plusliner，下单务必核对终点 KLIA2",
+        "巴士先经停 KLIA T1，严禁提前误下"
+      ],
+      "conflicts": [
+        "此前查询发现搜索列表混入终到 KL Sentral 的班次，付款前务必核对 KLIA2。"
+      ],
+      "photos": [
+        {
+          "src": "./images/bus-ipoh-klia2-01.jpg",
+          "caption": "马来西亚长途快巴参考实景（2025）：订票时务必逐项核实班次直达终点含 KLIA T2、是否先停 T1 再停 T2 及预计抵达时间。",
+          "role": "scene",
+          "author": "Wiki Farazi",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Billion_Stars_Express_KGA_6222_BSE-786_at_Hentian_Duta,_Kuala_Lumpur_20250919_161901.jpg",
+          "sourceDate": "2025-09-19",
+          "isHistoric": false
+        }
+      ],
+      "evidence": [
+        {
+          "fact": "【2026-12-09 内置浏览器直查 BusOnlineTicket 12/16 实况】YoYo Express 08:00 直达 KLIA2 票价 RM 55 仅余 8 座；同页 08:30 Aerobus 与 08:00 Plusliner 终到 KL Sentral 而非 KLIA2！YoYo 须发车前 >=45 分钟柜台换登车牌。",
+          "url": "https://www.busonlineticket.com/booking/ipoh-to-klia2-bus-tickets",
+          "sourceType": "booking_portal",
+          "publishedDate": "2026-12-09",
+          "queriedDate": "2026-12-09",
+          "confidence": "official_active"
+        },
+        {
+          "fact": "Use HTTPS (not http://). Direct operator booking; verify whether mobile ticket still requires CTS counter exchange at Terminal Meru Raya.",
+          "url": "https://www.yoyo.my/",
+          "sourceType": "official",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "official_active"
+        },
+        {
+          "fact": "Shows live seats and KLIA2 platform fare (RM 53.00 checked 20 Nov 2026).",
+          "url": "https://ttklia.com/",
+          "sourceType": "official",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "official_active"
+        },
+        {
+          "fact": "Compares YoYo (RM 52), Sri Maju (RM 45), Billion Stars (RM 38); supports prepaid QR boarding pass (+RM 3 total charges).",
+          "url": "https://www.busonlineticket.com/booking/terminal-amanjaya-to-klia2-bus-tickets",
+          "sourceType": "official",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "official_active"
+        },
+        {
+          "fact": "Major MY aggregator; double-check pickup point = Terminal Meru Raya (Ipoh Amanjaya) and drop-off = KLIA2.",
+          "url": "https://www.easybook.com/en-my/bus/booking/ipoh-to-klia2",
+          "sourceType": "official",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "official_active"
+        },
+        {
+          "fact": "Shows operator options and ~4h 13m average YoYo duration.",
+          "url": "https://www.redbus.my/bus-tickets/ipoh-to-klia2",
+          "sourceType": "official",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "official_active"
+        },
+        {
+          "fact": "Yoyo Bus — klia2 & KLIA to Ipoh, Johor Bahru and Melaka (klia2.info)",
+          "url": "https://www.klia2.info/buses/bus-operators/yoyo-bus",
+          "sourceType": "official",
+          "publishedDate": "2026-11-20",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        },
+        {
+          "fact": "Terminal Amanjaya to KLIA2 Bus Tickets — BusOnlineTicket.com",
+          "url": "https://www.busonlineticket.com/booking/terminal-amanjaya-to-klia2-bus-tickets",
+          "sourceType": "official",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "official_active"
+        }
+      ],
+      "verificationStatus": "needs_confirmation",
+      "lastVerified": "2026-12-09",
+      "isMainline": true
+    }
+  },
+  "bookDay3BusChecklist": {
+    "id": "book-day3-bus",
+    "category": "transport",
+    "title": "【最紧急】立即锁定 12/16 早班直达 KLIA T2 车票（或 ETS EP9123）",
+    "detail": "此前 12/9 上午查询 YoYo Express 08:00 直达 KLIA2 票价 RM55、曾显示 8 座；库存不再视为实时，请重新查询并实际出票，核对终点 KLIA2（非 KL Sentral）。",
+    "deadline": "今天立即办理（越早越稳）",
+    "critical": true,
+    "actionUrl": "https://www.busonlineticket.com/booking/ipoh-to-klia2-bus-tickets",
+    "actionLabel": "查 12/16 实时余票"
+  },
+  "unvDay3Bus": {
+    "id": "unv-day3-bus",
+    "placeId": "bus-ipoh-klia2",
+    "title": "12/16 返程直达 KLIA T2 车票尚未购票",
+    "reason": "12/9 上午曾查到 08:00 YoYo 8 座，目前未重新核对具体库存，也未收到购票确认。",
+    "howToConfirm": "立即打开 BusOnlineTicket 或 YoYo 官网锁定 08:00（或 07:00）直达 KLIA2 车票，或改订 ETS EP9123。"
+  },
+  "unvDay0Shuttle": {
+    "id": "unv-day0-shuttle",
+    "placeId": "sepang-circuit",
+    "title": "12/13 赛事免费机场接驳、方向、站位、末班及乘车资格",
+    "reason": "未找到本场耐力赛明确的免费机场接驳公告，不套用其他赛事或机场航站楼间接驳资料。",
+    "howToConfirm": "抵达 T2 L1 交通枢纽询问赛事工作人员；如无确认，使用 Grab 或双方确认的机场接车备选。"
+  }
+}

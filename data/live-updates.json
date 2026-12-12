@@ -1,18 +1,18 @@
 {
-  "version": "2.0.3",
-  "updatedAt": "2026-12-09 22:29 MYT",
-  "updatedBy": "ChatGPT｜12/9 最新行程纠错与核查",
+  "version": "2.0.4",
+  "updatedAt": "2026-12-12 18:00 MYT",
+  "updatedBy": "Day 0 & Maps Navigation Sync (2026-12-12)",
   "alerts": [
     {
       "id": "alert-v202-pickup",
       "level": "critical",
-      "title": "首晚会合：回 KLIA T2 取包，确认接车点",
-      "body": "约 19:00–19:30 离开游玩地，乘机场大巴回 T2 取包；优先与朋友确认赛场公共会合点。赛事免费接驳未核实，必要时 Grab；机场接车只在双方明确确认时采用。",
+      "title": "首晚统一动线：市区 → KL Sentral LG → KLIA T2 → 会合后北上",
+      "body": "19:30–20:00 建议窗口至 KL Sentral LG 层（朝露天停车场 & Tun Sambanthan 一侧）乘大巴回 KLIA T2 取齐行李。之后待确认两分支：司机定在 T2 接则留 T2 等；朋友定在雪邦赛场会合则带齐行李按其所发公开接车定位前往（勿信未确认的免费赛事接驳或 Welcome Centre 夜间开放）。",
       "dayId": "day0",
-      "placeId": "sepang-circuit",
-      "createdAt": "2026-12-09 22:29 MYT",
+      "placeId": "kl-sentral-airport-bus",
+      "createdAt": "2026-12-12 18:00 MYT",
       "source": "manual",
-      "sourceUrl": "https://myticket.asia/events/12-hours-of-sepang/"
+      "sourceUrl": "https://www.skybus.com.my/"
     },
     {
       "id": "alert-init-bus",
@@ -51,9 +51,9 @@
   "placeOverrides": {},
   "pendingSuggestions": [],
   "lastCloudCheck": {
-    "ranAt": "2026-12-11 20:28 MYT",
+    "ranAt": "2026-12-12 17:37 MYT",
     "model": "gemini-3.5-flash-lite (Google Search grounding)",
     "status": "skipped_no_key",
-    "summary": "未配置 GEMINI_API_KEY Secret，已自动跳过云端联网巡检（不影响手机端手动远程更新）。"
+    "summary": "未配置 GEMINI_API_KEY Secret，已自动跳过云端联网巡检（导航与主行程正常可用，不影响手动更新）。"
   }
 }

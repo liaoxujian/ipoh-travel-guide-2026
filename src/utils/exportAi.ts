@@ -4,6 +4,7 @@ import type {
   PublicTripData,
   UserLocalState,
 } from '../types/trip';
+import { buildGoogleMapsDirectionsUrl, buildGoogleMapsSearchUrl } from './maps';
 
 /**
  * Generates an AI-ready JSON snapshot (for ChatGPT / Gemini / Muse real-time replanning)
@@ -62,6 +63,9 @@ export function buildAiExportJson(
                 status: liveOverride?.status || place.targetDayStatus,
                 statusNote: liveOverride?.note || place.statusNote,
                 address: place.address,
+                googleMapsPlaceId: place.googleMapsPlaceId,
+                googleMapsUrl: buildGoogleMapsSearchUrl(place),
+                googleMapsDirectionsUrl: buildGoogleMapsDirectionsUrl(place),
               }
             : null,
           alternatives: (b.planBIds || []).map((aid) => ({
@@ -142,7 +146,7 @@ export function buildAiExportMarkdown(
       const p = trip.places[activeId] || trip.places[b.placeId];
       const override = p ? live?.placeOverrides?.[p.id] : undefined;
       const placeLine = p
-        ? `${p.nameZh}（${p.nameLocal}）｜营业：${p.hours}｜状态：${override?.status || p.targetDayStatus}`
+        ? `${p.nameZh}（${p.nameLocal}）｜营业：${p.hours}｜状态：${override?.status || p.targetDayStatus}｜[定位](${buildGoogleMapsSearchUrl(p)}) / [导航](${buildGoogleMapsDirectionsUrl(p)})`
         : b.title;
       lines.push(`- **${b.timeWindow}** [${statusBadge}] **${b.title}** — ${placeLine}`);
       if (b.planBIds?.length) {
