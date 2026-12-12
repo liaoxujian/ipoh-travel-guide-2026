@@ -1,12 +1,12 @@
 {
-  "version": "2.0.2",
+  "version": "2.0.3",
   "updatedAt": "2026-12-09 22:29 MYT",
   "updatedBy": "ChatGPT｜12/9 最新行程纠错与核查",
   "alerts": [
     {
       "id": "alert-v202-pickup",
       "level": "critical",
-      "title": "首晚改线：取消万达酒店，优先提前赴雪邦赛场",
+      "title": "首晚会合：回 KLIA T2 取包，确认接车点",
       "body": "约 19:00–19:30 离开游玩地，乘机场大巴回 T2 取包；优先与朋友确认赛场公共会合点。赛事免费接驳未核实，必要时 Grab；机场接车只在双方明确确认时采用。",
       "dayId": "day0",
       "placeId": "sepang-circuit",

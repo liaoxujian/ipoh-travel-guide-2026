@@ -92,7 +92,7 @@ export const DAY0_EDITORIAL = {
     statusNote: '旧人工寄存柜台已撤，Dr. Locker 为站内唯一官方寄存点；按单次存取设计，切勿中途反复开柜',
     priceRange: '小柜 RM 10｜中柜 RM 20–30｜大柜 RM 50–55 / 24 小时（无现金扫码/刷卡为主，亦备少量现金）',
     durationHint: '存/取行李约 10 分钟；夜间取包后步行 5–8 分钟即达 Muzium Negara MRT',
-    verdict: '今日「轻装逛茨厂街 + 晚上直奔万达镇」的关键支点——行李放这里，绝不存机场走回头路。',
+    verdict: '已把行李带进市区时，可在 KL Sentral 临时寄存。',
     summary: 'KL Sentral 站内两处 Dr. Locker 自助柜分别位于 Level 1（往 Muzium Negara MRT 通道 / NU Sentral 扶梯旁）与 Level 2（ETS 进站口 / Richiamo Coffee 楼上），24 小时随时可取。',
     story: '以前老攻略常提到的 KTM 人工寄存柜台早已退出历史舞台，如今 KL Sentral 站内唯一的正规寄存就是 **Dr. Locker**。最实用的是它的 **Level 1 点位**——正好就在你晚上要走去 Muzium Negara MRT 地铁站的空调连廊口，取完箱子拖着走 5 分钟就直接上 Kajang Line 绿线，一条直线不绕路。\n\n不过老实说，Dr. Locker 在 Google 上的评分只有 2.8–3.0 分，槽点非常集中：第一，多数柜门严格实行「一存一取」，中途开柜拿东西可能直接结束订单重新计费；第二，付款前柜门不会预先打开给你比划大小；第三，周末上午大柜偶有紧俏。所以存包前务必把今天要用的充电宝、雨伞、薄外套、纸巾一次性掏进随身小包！',
     highlights: [
@@ -273,7 +273,7 @@ export const DAY0_EDITORIAL = {
     durationHint: '弹性 1.5–2.5 小时',
     verdict: '都在同一条 MRT 绿线上：下午精力够就挑一处吹冷气、喝杯咖啡消磨时光，绝不两头跑。',
     summary: '从 Pasar Seni 搭 MRT Kajang 绿线 2 站即到 Bukit Bintang（十号胡同/柏威年），3 站即到 Tun Razak Exchange（吉隆坡最新地标商场 + 10 英亩免费屋顶公园）。',
-    story: '为什么下午这两个地方最适合「二选一」？因为它们跟上午的 Pasar Seni、晚上要取包的 Muzium Negara、以及夜间集合的 Bandar Utama **全在同一条 MRT Kajang 绿线上**，完全不用换乘！\n\n怎么选最顺心？想吃点老吉隆坡风味（金莲记福建面、颂记牛肉面）或买买逛逛，选 **Bukit Bintang（十号胡同 + 柏威年 Pavilion）**；想看吉隆坡 2024–2026 最新的摩天大楼天际线、在 10 英亩的免费屋顶空中花园（TRX City Park）散步吹晚风、找家宽敞咖啡馆瘫着充电，**The Exchange TRX** 是质感最高、最不拥挤的选择。',
+    story: '为什么下午这两个地方最适合「二选一」？因为它们跟上午的 Pasar Seni、傍晚乘机场大巴的 KL Sentral的动线方便，可搭 MRT 回 Muzium Negara 再步行到 KL Sentral！\n\n怎么选最顺心？想吃点老吉隆坡风味（金莲记福建面、颂记牛肉面）或买买逛逛，选 **Bukit Bintang（十号胡同 + 柏威年 Pavilion）**；想看吉隆坡 2024–2026 最新的摩天大楼天际线、在 10 英亩的免费屋顶空中花园（TRX City Park）散步吹晚风、找家宽敞咖啡馆瘫着充电，**The Exchange TRX** 是质感最高、最不拥挤的选择。',
     highlights: [
       'Pasar Seni → Bukit Bintang（2 站）→ TRX（3 站），MRT 绿线一线贯通',
       'TRX 屋顶 10 英亩免费空中花园视野极佳，傍晚看夕阳与 106 交易塔很出片',
@@ -285,7 +285,7 @@ export const DAY0_EDITORIAL = {
     ],
     pros: ['全室内强冷气、地铁直达无堵车', 'TRX 空间开阔新净，有大片休息座椅与免费屋顶公园'],
     cons: ['周日下午武吉免登地面人车拥堵，尽量走地下/空桥地铁连廊'],
-    risks: ['切忌玩得太忘情错过 19:30–20:30 回 KL Sentral 取包窗口（务必 22:00 前抵 One World Hotel）']
+    risks: ['傍晚预留回 KL Sentral 机场巴士站的时间。']
   },
 
   'kl-dayuse-rest': {
@@ -342,63 +342,4 @@ export const DAY0_EDITORIAL = {
     cons: ['单人 3 小时 RM 135 偏贵，两人合计 RM 270 远不如市区正规酒店日用房'],
     risks: ['切勿误订 Airside（Gate Q）禁区分店，入境后无法折返禁区']
   },
-
-  'mrt-muzium-bandar-utama': {
-    nameZh: '晚间轨交：KL Sentral → Muzium Negara → Bandar Utama MRT',
-    nameLocal: 'MRT Kajang Line (KG15 Muzium Negara → KG09 Bandar Utama)',
-    category: 'transport',
-    area: 'KL Sentral → 万达镇 Bandar Utama',
-    hours: '周日提前 30 分钟收车！Muzium Negara 站 23:30 关闸，往 Kwasa Damansara 末班车 23:42（23:58 抵 Bandar Utama）',
-    targetDayStatus: 'open',
-    statusNote: '强烈建议 20:45–21:15 从 KL Sentral 出发，确保 22:00 前抵达 Bandar Utama（1 Utama 商场 22:00 关门！）',
-    priceRange: 'MRT 单程约 RM 2.30–2.80（现金购代币或 Touch \'n Go 卡）',
-    durationHint: '站内连廊步行 5–8 分钟 + MRT 5 站约 16 分钟，全程约 25–30 分钟',
-    verdict: '从市中心去万达镇最稳最不堵的轨道线——唯一死线就是「22:00 前到站」，走 B 口直通酒店！',
-    summary: 'KL Sentral 取包后经 240 米全室内空调连廊步行至国家博物馆地铁站（Muzium Negara KG15），乘 MRT Kajang 绿线（往 Kwasa Damansara 方向）5 站直达 Bandar Utama（KG09）。',
-    story: '这段夜间转场看似多了一步换乘，其实走起来非常顺滑：在 KL Sentral Level 1 Dr. Locker 取完行李，顺着醒目的绿线 **MRT Muzium Negara（Entrance C）** 标识，走一条约 240 米的全空调平层连廊（有扶梯和电梯，推大箱子也不费劲），5–8 分钟就到了地铁站闸机。坐上往 **Kwasa Damansara** 方向的绿线，只需 5 站、16 分钟就到 Bandar Utama。\n\n**这里有一个极其重要的实地陷阱，必须提前划红线**：Bandar Utama MRT 站**没有直接通往地面马路的街边出口**！它只有两个连桥出口：A 口连去 1Powerhouse，**B 口（Entrance B）才是连向 1 Utama 商场新翼（1 Utama E）与 One World Hotel 的通道**。而 **1 Utama 商场周日 22:00 准时关门落闸**！所以强烈建议你在 **19:30–20:30 取完行李、21:00 前后乘上 MRT，务必在 21:45 前通过 B 口室内通道舒舒服服走进 One World Hotel 大堂**，绝不要拖到 22:00 之后去赌商场连廊有没有锁门！',
-    highlights: [
-      'KL Sentral ↔ Muzium Negara 240 米全空调室内连廊，防晒避雨',
-      'MRT Kajang 绿线 5 站直达 Bandar Utama（仅约 16 分钟、RM 2.5 左右）',
-      '务必认准「往 Kwasa Damansara 方向」与出站「Entrance B」'
-    ],
-    practicalTips: [
-      '目标节奏：19:30–20:30 KL Sentral 取包 → 20:45–21:15 上 MRT → 21:30–21:45 抵 One World Hotel',
-      '周日 MRT 比平日提早半小时收车（23:30 关闸，23:42 末班），严禁踩末班线',
-      '万一晚于 22:00 才离开 KL Sentral，直接用 Grab 打车到 One World Hotel 正门大堂（约 20–25 分钟、RM 20–30），比走夜路安全得多'
-    ],
-    pros: ['极便宜、极准点，完全避开联邦大道晚间车流', '22:00 前全程室内空调直通酒店'],
-    cons: ['Bandar Utama MRT 无常规地面出口，22:00 商场闭馆后室内连通性未获官方书面保证'],
-    risks: ['22:00 后 1 Utama 闭馆可能导致 B 口室内动线受阻；超时请直接从 KL Sentral 打 Grab 到酒店正门']
-  },
-
-  'one-world-hotel': {
-    nameZh: '万达世界酒店正门大堂（首选夜间集合点）',
-    nameLocal: 'One World Hotel, Petaling Jaya (First Avenue, Bandar Utama)',
-    category: 'rest',
-    area: '万达镇 Bandar Utama（紧邻 NKVE 高速）',
-    hours: '五星酒店主大堂与有顶正门车道 24 小时明亮开放、保安值守',
-    targetDayStatus: 'needs_confirmation',
-    statusNote: '公共建议集合点（实际接车时间与司机路线请务必行前与朋友确认！12/13 雪邦 12h 赛 22:05 冲线）',
-    priceRange: '大堂短暂停留免费；如需点饮品坐大堂吧约 RM 18–35',
-    durationHint: '预计 22:00–23:45 间会合（视雪邦赛后散场实况）',
-    verdict: '给包车北上怡保设计的「黄金接头点」：灯火通明、有保安遮雨、紧贴南北高速入口，安全感拉满。',
-    summary: '紧邻 1 Utama 购物中心的五星级大酒店，正门有宽敞的照明落客车道（Porte Cochère）和 24 小时保安礼宾部，包车从雪邦经 ELITE→NKVE 北上怡保顺路接入南北大道极方便。',
-    story: '为什么要把夜间集合点定在 One World Hotel，而不是高速口、服务区或赛车场门口？原因很简单：**安全、明亮、有空调有座位、包车不走回头路**。从雪邦赛车场走 ELITE 高速转 NKVE/LDP 北上怡保，万达镇正好卡在雪兰莪西北高速咽喉上，司机接上你直接切上 NKVE 就能直冲南北大道北段。\n\n**两条实查的关键提醒**：\n1. **12/13 恰逢雪邦 12 小时耐力赛（12 Hours of Sepang 2026）**！官方赛程显示正赛 **10:00–22:05 MYT** 冲线、22:15 颁奖。如果朋友看完颁奖再驶出赛场（散场堵车 + 55 公里车程约 60–90 分钟），实际开到酒店门口很可能是 **23:00–23:45**，抵达怡保则是周一凌晨 01:30–02:30——所以行前一定要和朋友对好大概离场时间，也别把 Day 1 排早起！\n2. **千万别和云顶的「第一世界酒店 First World Hotel」弄混**！给司机发的必须是 **One World Hotel, Bandar Utama, Petaling Jaya**。如果要在 22:00 后作为非住客在酒店大堂等车，建议礼貌告知礼宾部（或点一杯大堂吧热茶），体面又稳妥。',
-    highlights: [
-      '24 小时照明充足、保安值守的五星级酒店正门落客车道，下雨也不淋湿',
-      '紧挨 NKVE / LDP / Sprint 三大高速枢纽，接人后直接北上怡保',
-      '酒店电话 +60 3-7681 1111｜WhatsApp +60 16-339 6132'
-    ],
-    practicalTips: [
-      '发给司机核对 3 件事：①是否顺路经 NKVE 接万达镇；②One World Hotel（Petaling Jaya）正门落客区上车；③若司机坚持走 KL Sentral 或 KLIA T2 则提前切换单一路线，绝不两头跑',
-      '22:00 前抵达酒店大堂最省心；等车时可在酒店内上洗手间、给手机补电、买瓶水备好夜间 2.5 小时车程',
-      '严禁约定在高速收费站、黑暗路边、封闭服务区或赛车场外围硬闯上车'
-    ],
-    pros: ['全天 24 小时安全明亮有座椅有空调，下大雨也能遮雨上车', '北上怡保少走市中心拥堵路段'],
-    cons: ['尚未与包车司机最终敲定路线前，仍属“待确认推荐点”', '若雪邦赛后散场晚，等候时间可能拉长至 23:30 以后'],
-    risks: [
-      '12/13 雪邦 12 小时耐力赛 22:05 结束，真实会合时间可能推迟至 23:00–23:45，凌晨抵怡保仅为估算',
-      '22:00 后非住客在酒店大堂长时间候车建议礼貌提前联系酒店 WhatsApp (+60 16-339 6132) 或消费一杯饮品'
-    ]
-  }
 };

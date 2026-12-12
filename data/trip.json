@@ -37,7 +37,7 @@
       "id": "confirm-day0-pickup",
       "category": "pickup",
       "title": "12/13 确认赛场公共会合点、免费赛事接驳与机场备用接车点",
-      "detail": "万达酒店路线取消。朋友确认出口/停车区和无票可进入的公共点；与司机确认机场备选接车是否可行及费用。免费赛事接驳仅在官方/现场确认方向、班次、资格后乘坐。",
+      "detail": "与朋友和司机确认 T2 接客点，或确认雪邦赛场的公共出口、停车区与会合时间。免费赛事接驳需核实方向、班次及乘坐资格。",
       "deadline": "2026-12-11 前敲定",
       "critical": true
     },
@@ -107,7 +107,7 @@
       ],
       "redlineBanner": {
         "level": "warning",
-        "title": "夜间改线｜取消万达酒店，优先雪邦赛场会合",
+        "title": "夜间会合｜先回 KLIA T2，再按确认地点接车",
         "detail": "先回 T2 取行李；争取 21:30–21:50 抵朋友确认的公开集合点，具体时间看路况。免费赛事接驳车、夜间入口与接客区均需核实；若无法进入或司机确认机场接人，留在 T2 明确公共集合处。",
         "checklistKey": "confirm-day0-pickup"
       },
@@ -1907,208 +1907,6 @@
         }
       ],
       "verificationStatus": "verified_30d",
-      "lastVerified": "2026-12-09",
-      "isMainline": false
-    },
-    "mrt-muzium-bandar-utama": {
-      "id": "mrt-muzium-bandar-utama",
-      "nameZh": "晚间轨交：KL Sentral → Muzium Negara → Bandar Utama MRT",
-      "nameLocal": "MRT Kajang Line (KG15 Muzium Negara → KG09 Bandar Utama)",
-      "category": "transport",
-      "dayIds": [],
-      "area": "KL Sentral → 万达镇 Bandar Utama",
-      "address": "Muzium Negara MRT (KG15, Entrance C 连廊接 KL Sentral) → Bandar Utama MRT (KG09, Entrance B)",
-      "googleMapsQuery": "MRT Bandar Utama Entrance B 1 Utama",
-      "officialUrl": "https://myrapid.com.my/",
-      "hours": "周日提前 30 分钟收车！Muzium Negara 站 23:30 关闸，往 Kwasa Damansara 末班车 23:42（23:58 抵 Bandar Utama）",
-      "targetDayLabel": "12/13（周日）",
-      "targetDayStatus": "open",
-      "statusNote": "12/9 已取消万达镇集合方案，仅保留历史地点资料，不属于本次首晚路线。",
-      "priceRange": "MRT 单程约 RM 2.30–2.80（现金购代币或 Touch 'n Go 卡）",
-      "durationHint": "站内连廊步行 5–8 分钟 + MRT 5 站约 16 分钟，全程约 25–30 分钟",
-      "verdict": "旧方案存档，不再安排到访。",
-      "summary": "旧方案存档。",
-      "story": "此前候选路线已取消；请按 12/13 最新行程返回机场并前往经确认的雪邦赛场集合点。",
-      "trivia": [],
-      "highlights": [],
-      "orderingTips": [],
-      "practicalTips": [],
-      "pros": [
-        "极便宜、极准点，完全避开联邦大道晚间车流",
-        "22:00 前全程室内空调直通酒店"
-      ],
-      "cons": [
-        "Bandar Utama MRT 无常规地面出口，22:00 商场闭馆后室内连通性未获官方书面保证"
-      ],
-      "risks": [],
-      "conflicts": [],
-      "photos": [
-        {
-          "src": "./images/mrt-muzium-bandar-utama-01.jpg",
-          "caption": "KL Sentral 往国家博物馆地铁站（Muzium Negara MRT）的室内步行连廊扶梯入口，取完行李后拖箱子全程室内遮雨可达。",
-          "role": "entrance",
-          "author": "Slleong",
-          "license": "CC0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KL_Sentral_MRT_Linkway_1.jpg",
-          "sourceDate": "2017-09-27",
-          "isHistoric": true
-        },
-        {
-          "src": "./images/mrt-muzium-bandar-utama-02.jpg",
-          "caption": "MRT 加影线（Kajang Line）无人驾驶列车，从 Muzium Negara（KG15）直达 Bandar Utama（KG09）仅需约 15 分钟。",
-          "role": "scene",
-          "author": "Takeshi Aida from Hong Kong, Hong Kong",
-          "license": "CC BY-SA 2.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MRT_Kajang_Line_Siemens_Inspiro_@_Pusat_Bandar_Damansara_20230709_(53332349319).jpg",
-          "sourceDate": "2023-07-09",
-          "isHistoric": false
-        },
-        {
-          "src": "./images/mrt-muzium-bandar-utama-03.jpg",
-          "caption": "万达镇地铁站（Bandar Utama MRT · KG09）实景外观，出站衔接 1 Utama 商场及 One World Hotel 方向。",
-          "role": "entrance",
-          "author": "Wiki Farazi",
-          "license": "CC0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KG09_Bandar_Utama_MRT_Exterior_20260410_150002.jpg",
-          "sourceDate": "2026-04-10",
-          "isHistoric": false
-        }
-      ],
-      "evidence": [
-        {
-          "fact": "mrt.com.my official Kajang Line Operating Hours table: On Sundays & Public Holidays, Muzium Negara (KG15) station closes at 11:30 pm with last train toward Kwasa Damansara at 11:42 pm (arriving Bandar Utama KG09 at 11:58 pm; Bandar Utama station closing time 11:15 pm, exiting via bypass door once shutters close). Mon–Sat Muzium Negara closes 12:00 am, last train 12:10 am.",
-          "url": "https://mrt.com.my/g-around/Operation_Hours.htm",
-          "sourceType": "guide",
-          "publishedDate": "",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "KL Observer (updated 24 August 2026) confirms Kajang Line shifts 30 minutes earlier on Sundays & public holidays (e.g., Bukit Bintang closes 11:30 pm vs 12:00 am Mon–Sat).",
-          "url": "https://www.klobserver.com/posts/kuala-lumpur-last-train-time-night",
-          "sourceType": "guide",
-          "publishedDate": "2026-07-29",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "klia2.info Muzium Negara MRT guide confirms the covered walkway to KL Sentral is 240m long from Entrance C (Level B2 fare gates) via 3 escalator flights across Jalan Stesen Sentral 5 into the KLIA Ekspres arrival hall (~5 min easy pace, free walkway, not paid-zone interchange).",
-          "url": "https://www.klia2.info/rail/mrt-sbk/muzium-negara-mrt-station/",
-          "sourceType": "guide",
-          "publishedDate": "2019-01-29",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "mrt.com.my & klia2.info Bandar Utama MRT Station confirm NO street-level entrance; Entrance A links to 1Powerhouse (and Shah Alam Line LRT3 opened 29 June 2026), while Entrance B links via covered pedestrian bridge through 1 Utama E to One World Hotel & 1 Utama Shopping Centre. 5 stops from Muzium Negara.",
-          "url": "https://mrt.com.my/stations/Bandar_Utama_Station.htm",
-          "sourceType": "guide",
-          "publishedDate": "",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "1 Utama official website confirms shopping centre operating hours: Sunday – Thursday 10:00 am – 10:00 pm; Friday – Saturday 10:00 am – 10:30 pm.",
-          "url": "https://www.1utama.com.my/",
-          "sourceType": "guide",
-          "publishedDate": "2019-11-26",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "Klook KL MRT Guide (25 November 2026) confirms Kajang Line trains run every 5 min weekday rush hours and every 10 min the rest of the day.",
-          "url": "https://www.klook.com/blog/kl-mrt-map",
-          "sourceType": "guide",
-          "publishedDate": "2026-11-25",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        }
-      ],
-      "verificationStatus": "verified_30d",
-      "lastVerified": "2026-12-09",
-      "isMainline": false
-    },
-    "one-world-hotel": {
-      "id": "one-world-hotel",
-      "nameZh": "万达世界酒店正门大堂（首选夜间集合点）",
-      "nameLocal": "One World Hotel, Petaling Jaya (First Avenue, Bandar Utama)",
-      "category": "rest",
-      "dayIds": [],
-      "area": "万达镇 Bandar Utama（紧邻 NKVE 高速）",
-      "address": "First Avenue, Bandar Utama City Centre, 47800 Petaling Jaya, Selangor, Malaysia",
-      "googleMapsQuery": "One World Hotel Petaling Jaya Bandar Utama",
-      "phone": "+60 3-7681 1111",
-      "officialUrl": "https://www.oneworldhotel.com.my/",
-      "hours": "五星酒店主大堂与有顶正门车道 24 小时明亮开放、保安值守",
-      "targetDayLabel": "12/13（周日）",
-      "targetDayStatus": "needs_confirmation",
-      "statusNote": "12/9 已取消万达镇集合方案，仅保留历史地点资料，不属于本次首晚路线。",
-      "priceRange": "大堂短暂停留免费；如需点饮品坐大堂吧约 RM 18–35",
-      "durationHint": "预计 22:00–23:45 间会合（视雪邦赛后散场实况）",
-      "verdict": "旧方案存档，不再安排到访。",
-      "summary": "旧方案存档。",
-      "story": "此前候选路线已取消；请按 12/13 最新行程返回机场并前往经确认的雪邦赛场集合点。",
-      "trivia": [],
-      "highlights": [],
-      "orderingTips": [],
-      "practicalTips": [],
-      "pros": [
-        "全天 24 小时安全明亮有座椅有空调，下大雨也能遮雨上车",
-        "北上怡保少走市中心拥堵路段"
-      ],
-      "cons": [
-        "尚未与包车司机最终敲定路线前，仍属“待确认推荐点”",
-        "若雪邦赛后散场晚，等候时间可能拉长至 23:30 以后"
-      ],
-      "risks": [],
-      "conflicts": [],
-      "photos": [
-        {
-          "src": "./images/one-world-hotel-01.jpg",
-          "caption": "万达广场（1 Utama）中庭实景，与 One World Hotel 室内直连；夜间会合建议在酒店照明充足、有人值守的正门大堂车道等候。",
-          "role": "scene",
-          "author": "Wiki Farazi",
-          "license": "CC0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_Utama_-_Oval.jpg",
-          "sourceDate": "2021-11-28",
-          "isHistoric": false
-        }
-      ],
-      "evidence": [
-        {
-          "fact": "One World Hotel official Contact & Location page (acquired 2026-12-07): First Avenue, Bandar Utama City Centre, 47800 Petaling Jaya, Selangor, Malaysia; Tel +60 3-7681 1111, WhatsApp +60 16-339 6132, enquiry@oneworldhotel.com.my.",
-          "url": "https://www.oneworldhotel.com.my/contact-location/",
-          "sourceType": "guide",
-          "publishedDate": "",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "One World Hotel official website & virtual tour confirm 5-star hotel with 452 rooms, dedicated Porte-Cochère, Main Lobby, and Concierge directly adjoined to 1 Utama Shopping Centre.",
-          "url": "https://www.actsugi.com/OneWorldHotelPetalingJaya/",
-          "sourceType": "guide",
-          "publishedDate": "",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "mrt.com.my & klia2.info confirm Bandar Utama MRT Entrance B connects directly via covered pedestrian link bridge (through 1 Utama E) to One World Hotel and 1 Utama Shopping Centre.",
-          "url": "https://www.klia2.info/rail/mrt-sbk/bandar-utama-mrt-station",
-          "sourceType": "guide",
-          "publishedDate": "2019-01-29",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "Preferred Hotels & Resorts official listing confirms One World Hotel location at First Avenue, Bandar Utama City Centre, Petaling Jaya, Selangor.",
-          "url": "https://meetings.preferredhotels.com/hotels/malaysia/one-world-hotel",
-          "sourceType": "guide",
-          "publishedDate": "",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        }
-      ],
-      "verificationStatus": "needs_confirmation",
       "lastVerified": "2026-12-09",
       "isMainline": false
     },
@@ -5936,21 +5734,6 @@
   "changelog": [
     {
       "date": "2026-12-09",
-      "placeId": "sepang-circuit",
-      "originalPlan": "万达镇酒店候选集合点。",
-      "updatedPlan": "取消万达酒店；T2 寄包及返程取包、雪邦赛场提前会合优先，机场确认接车备用。",
-      "reason": "按 12/9 最新行程决定纠正旧版本；实际赛事接驳与会合区待确认。",
-      "sourceUrl": "https://file.51gt3.com/rac/article/202611/0a032318a0fe4a65be9c421bfc01d7ed.pdf#page=2"
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "one-world-hotel",
-      "originalPlan": "以较晚班次赴万达镇直接等车。",
-      "updatedPlan": "保留用户首选 One World Hotel，增加 18:30–19:30 提前赴 1 Utama 的弹性方案；补充单人低预算日用房、晚起/雨天/疲劳简化路线。",
-      "reason": "对照 Gemini 12/8 对话与现行版本；司机、住宿及天气仍需当日确认，不把旧建议当作新订单。"
-    },
-    {
-      "date": "2026-12-09",
       "placeId": "han-chin-pet-soo",
       "originalPlan": "12/15 何人可博物馆主场、闲真别墅外观。",
       "updatedPlan": "晚间复核预约官网并维持主线；花生糖、辉记与巴士库存的表述改为有时效性的常规情况或历史快照。",
@@ -5972,14 +5755,6 @@
       "updatedPlan": "① 地址勘误为 No. 1, Persiaran Meru Raya 5（非 1 号，严禁去 Medan Kidd）；② 提前至 06:35–06:50 出门（07:15 抵站）；③ 强推立即购票 08:00 YoYo Express（RM 55，仅剩 8 座），严警同页 08:30 Aerobus 实为终到 KL Sentral 而非 KLIA2！",
       "reason": "BusOnlineTicket 2026-12-09 实时核查显示 YoYo 要求发车前 ≥45 分钟换登车牌、仅剩 8 座，且无 08:30 直达 KLIA2 班次。",
       "sourceUrl": "https://www.busonlineticket.com/booking/ipoh-to-klia2-bus-tickets"
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "one-world-hotel",
-      "originalPlan": "Day 0 晚 19:30–21:00 取包搭 MRT 赴 Bandar Utama，预计 22:00 后在 One World Hotel 会合。",
-      "updatedPlan": "锁定 20:45–21:15 从 KL Sentral 出发，务必 22:00 前通过 Bandar Utama MRT Entrance B 室内走廊进入酒店大堂；并预警实际接车时间可能延至 23:00–23:45。",
-      "reason": "① 1 Utama 商场周日 22:00 关门且 Bandar Utama MRT 无地面出口；② 核实 12/13 恰逢雪邦 12 小时耐力赛（22:05 冲线）。",
-      "sourceUrl": "https://myrapid.com.my/"
     },
     {
       "date": "2026-12-09",
@@ -6092,11 +5867,6 @@
       "label": "外交部全球领事保护与服务应急热线",
       "number": "+86-10-12308",
       "note": "24 小时中文领保热线"
-    },
-    {
-      "label": "One World Hotel 礼宾部（Bandar Utama）",
-      "number": "+60 3-7681 1111",
-      "note": "WhatsApp: +60 16-339 6132（Day 0 夜间候车联系）"
     },
     {
       "label": "KL Sentral Dr. Locker 驻点值守",

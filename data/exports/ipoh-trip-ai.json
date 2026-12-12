@@ -1,7 +1,7 @@
 {
   "schema": "ipoh-travel-ai-handoff/v2",
-  "generatedAt": "2026-12-11T12:28:45.508Z",
-  "version": "2.0.2",
+  "generatedAt": "2026-12-12T09:17:34.290Z",
+  "version": "2.0.3",
   "timezone": "Asia/Kuala_Lumpur",
   "lastVerifiedAt": "2026-12-09 06:30 MYT",
   "liveUpdatedAt": "2026-12-09 22:29 MYT",
@@ -10,7 +10,7 @@
     {
       "id": "alert-v202-pickup",
       "level": "critical",
-      "title": "首晚改线：取消万达酒店，优先提前赴雪邦赛场",
+      "title": "首晚会合：回 KLIA T2 取包，确认接车点",
       "body": "约 19:00–19:30 离开游玩地，乘机场大巴回 T2 取包；优先与朋友确认赛场公共会合点。赛事免费接驳未核实，必要时 Grab；机场接车只在双方明确确认时采用。",
       "dayId": "day0",
       "placeId": "sepang-circuit",
@@ -79,7 +79,7 @@
       "id": "confirm-day0-pickup",
       "category": "pickup",
       "title": "12/13 确认赛场公共会合点、免费赛事接驳与机场备用接车点",
-      "detail": "万达酒店路线取消。朋友确认出口/停车区和无票可进入的公共点；与司机确认机场备选接车是否可行及费用。免费赛事接驳仅在官方/现场确认方向、班次、资格后乘坐。",
+      "detail": "与朋友和司机确认 T2 接客点，或确认雪邦赛场的公共出口、停车区与会合时间。免费赛事接驳需核实方向、班次及乘坐资格。",
       "deadline": "2026-12-11 前敲定",
       "critical": true
     },
@@ -143,7 +143,7 @@
       ],
       "redlineBanner": {
         "level": "warning",
-        "title": "夜间改线｜取消万达酒店，优先雪邦赛场会合",
+        "title": "夜间会合｜先回 KLIA T2，再按确认地点接车",
         "detail": "先回 T2 取行李；争取 21:30–21:50 抵朋友确认的公开集合点，具体时间看路况。免费赛事接驳车、夜间入口与接客区均需核实；若无法进入或司机确认机场接人，留在 T2 明确公共集合处。",
         "checklistKey": "confirm-day0-pickup"
       },
@@ -749,21 +749,6 @@
   "changelog": [
     {
       "date": "2026-12-09",
-      "placeId": "sepang-circuit",
-      "originalPlan": "万达镇酒店候选集合点。",
-      "updatedPlan": "取消万达酒店；T2 寄包及返程取包、雪邦赛场提前会合优先，机场确认接车备用。",
-      "reason": "按 12/9 最新行程决定纠正旧版本；实际赛事接驳与会合区待确认。",
-      "sourceUrl": "https://file.51gt3.com/rac/article/202611/0a032318a0fe4a65be9c421bfc01d7ed.pdf#page=2"
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "one-world-hotel",
-      "originalPlan": "以较晚班次赴万达镇直接等车。",
-      "updatedPlan": "保留用户首选 One World Hotel，增加 18:30–19:30 提前赴 1 Utama 的弹性方案；补充单人低预算日用房、晚起/雨天/疲劳简化路线。",
-      "reason": "对照 Gemini 12/8 对话与现行版本；司机、住宿及天气仍需当日确认，不把旧建议当作新订单。"
-    },
-    {
-      "date": "2026-12-09",
       "placeId": "han-chin-pet-soo",
       "originalPlan": "12/15 何人可博物馆主场、闲真别墅外观。",
       "updatedPlan": "晚间复核预约官网并维持主线；花生糖、辉记与巴士库存的表述改为有时效性的常规情况或历史快照。",
@@ -785,14 +770,6 @@
       "updatedPlan": "① 地址勘误为 No. 1, Persiaran Meru Raya 5（非 1 号，严禁去 Medan Kidd）；② 提前至 06:35–06:50 出门（07:15 抵站）；③ 强推立即购票 08:00 YoYo Express（RM 55，仅剩 8 座），严警同页 08:30 Aerobus 实为终到 KL Sentral 而非 KLIA2！",
       "reason": "BusOnlineTicket 2026-12-09 实时核查显示 YoYo 要求发车前 ≥45 分钟换登车牌、仅剩 8 座，且无 08:30 直达 KLIA2 班次。",
       "sourceUrl": "https://www.busonlineticket.com/booking/ipoh-to-klia2-bus-tickets"
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "one-world-hotel",
-      "originalPlan": "Day 0 晚 19:30–21:00 取包搭 MRT 赴 Bandar Utama，预计 22:00 后在 One World Hotel 会合。",
-      "updatedPlan": "锁定 20:45–21:15 从 KL Sentral 出发，务必 22:00 前通过 Bandar Utama MRT Entrance B 室内走廊进入酒店大堂；并预警实际接车时间可能延至 23:00–23:45。",
-      "reason": "① 1 Utama 商场周日 22:00 关门且 Bandar Utama MRT 无地面出口；② 核实 12/13 恰逢雪邦 12 小时耐力赛（22:05 冲线）。",
-      "sourceUrl": "https://myrapid.com.my/"
     },
     {
       "date": "2026-12-09",

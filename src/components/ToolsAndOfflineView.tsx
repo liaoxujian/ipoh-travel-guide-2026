@@ -95,9 +95,11 @@ export const ToolsAndOfflineView: React.FC<ToolsAndOfflineViewProps> = ({
         ...base.privateSchedules,
         day0Pickup: {
           status: quickDriver ? '已记录司机信息' : base.privateSchedules?.day0Pickup?.status || '待确认',
-          preferredPoint: base.privateSchedules?.day0Pickup?.preferredPoint || 'One World Hotel 正门大堂',
           estimatedTime: base.privateSchedules?.day0Pickup?.estimatedTime || '2026-12-13 22:00+',
           ...base.privateSchedules?.day0Pickup,
+          preferredPoint: /One World Hotel|Bandar Utama|万达/i.test(base.privateSchedules?.day0Pickup?.preferredPoint || '')
+            ? 'KLIA T2 或雪邦赛场（待确认）'
+            : base.privateSchedules?.day0Pickup?.preferredPoint || 'KLIA T2 或雪邦赛场（待确认）',
           driverContact: quickDriver,
         },
         hanChinPetSooBooking: {

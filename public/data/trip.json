@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "2.0.0",
+    "version": "2.0.2",
     "title": "怡保手账 · Ipoh & KL 2026",
     "subtitle": "吉隆坡转场与怡保南洋老城、喀斯特山水、白咖啡及返程红线守护",
     "timezone": "Asia/Kuala_Lumpur",
@@ -17,7 +17,7 @@
       "id": "book-day3-bus",
       "category": "transport",
       "title": "【最紧急】立即锁定 12/16 早班直达 KLIA T2 车票（或 ETS EP9123）",
-      "detail": "2026-12-09 实查 YoYo Express 08:00 直达 KLIA2（RM 55）仅余 8 座！付款前确认终点为 KLIA2（非 08:30 Aerobus 终到 KL Sentral）。",
+      "detail": "此前 12/9 上午查询 YoYo Express 08:00 直达 KLIA2 票价 RM55、曾显示 8 座；库存不再视为实时，请重新查询并实际出票，核对终点 KLIA2（非 KL Sentral）。",
       "deadline": "今天立即办理（越早越稳）",
       "critical": true,
       "actionUrl": "https://www.busonlineticket.com/booking/ipoh-to-klia2-bus-tickets",
@@ -36,8 +36,8 @@
     {
       "id": "confirm-day0-pickup",
       "category": "pickup",
-      "title": "与朋友及包车司机确认 12/13 夜间会合点与大概时间",
-      "detail": "12/13 雪邦 12 小时耐力赛 22:05 冲线，实到可能延至 23:00–23:45。确认司机是否同意 One World Hotel（Petaling Jaya）正门接人，或改约 KL Sentral / KLIA T2（只走单一路线），并核实酒店夜间候车安排。",
+      "title": "12/13 确认赛场公共会合点、免费赛事接驳与机场备用接车点",
+      "detail": "与朋友和司机确认 T2 接客点，或确认雪邦赛场的公共出口、停车区与会合时间。免费赛事接驳需核实方向、班次及乘坐资格。",
       "deadline": "2026-12-11 前敲定",
       "critical": true
     },
@@ -94,35 +94,35 @@
       "weekdayZh": "周日",
       "city": "吉隆坡 → 怡保",
       "title": "红眼落地、老城茶香与夜奔怡保",
-      "tagline": "廉价大巴进城存包轻逛茨厂街；体力优先不赶路，22:00 前进驻万达世界酒店等雪邦赛后北上包车。",
+      "tagline": "廉价大巴进城，白天轻装逛老城；傍晚回 KLIA T2 取包，优先提前去雪邦赛车场与朋友会合，再北上怡保。",
       "heroImage": "./images/kwai-chai-hong-01.jpg",
       "heroCaption": "吉隆坡茨厂街与鬼仔巷南洋老城街景",
       "moodColor": "#B8432E",
       "weatherSummary": "吉隆坡 12 月典型阵雨季：上午晴热 25–32°C，午后 14:00–17:00 易有短时雷阵雨，带轻便折叠伞。",
       "paceNote": "红眼航班落地日！随时允许启动 Plan B（市区正规日用房补觉 3–4 小时），绝对不要为了打卡硬扛困倦。",
       "keyReminders": [
-        "KLIA T2 → KL Sentral 机场大巴现价 RM 16（非旧攻略 RM 10），刷闸机进候车区前先上洗手间",
-        "KL Sentral Dr. Locker 24 小时开放（大柜 RM 50–55），按单次存取准备，存包前把随身物品一次掏清",
-        "2026-12-13 恰逢雪邦 12 小时耐力赛（22:05 冲线），夜间接人可能推迟至 23:00–23:45；务必 22:00 前抵 One World Hotel 避开 1 Utama 商场闭馆落闸！"
+        "机场大巴预算约 RM16/程，确认方向和终点 T2；早上在 T2 寄存行李，晚上先取回。",
+        "19:00–19:30 从游玩地撤离，目标 19:30–20:00 左右从 KL Sentral 上车；不要赌末班。",
+        "暂定比赛 22:05 冲线、22:15 颁奖；优先提前赴经确认的赛场公共集合点。免费赛事接驳未确认，必要时 Grab；机场等车仅在双方确认时启用。"
       ],
       "redlineBanner": {
         "level": "warning",
-        "title": "夜间接人安排待确认｜雪邦 12 小时耐力赛 22:05 冲线",
-        "detail": "One World Hotel 正门大堂为公共首选推荐会合点，尚未与司机敲定前请勿视作已约定；务必 20:45–21:15 从 KL Sentral 搭 MRT 出发，22:00 前走 B 口室内进入酒店大堂！",
+        "title": "夜间会合｜先回 KLIA T2，再按确认地点接车",
+        "detail": "先回 T2 取行李；争取 21:30–21:50 抵朋友确认的公开集合点，具体时间看路况。免费赛事接驳车、夜间入口与接客区均需核实；若无法进入或司机确认机场接人，留在 T2 明确公共集合处。",
         "checklistKey": "confirm-day0-pickup"
       },
-      "routeSourceNote": "车程参考：KLIA2 大巴官网 ttklia.com（60–75 分钟）、Rapid KL MRT Kajang 线官方站间时刻（16 分钟）、Google Maps 非高峰估算（2026-12-09 核查，非当日实时路况）。",
+      "routeSourceNote": "Aerobus 官方双向班次查询、Gateway@klia2 官方寄存目录及雪邦耐力赛暂定时刻表；具体班次、接驳、Grab 时间/费用与交通管制须当日确认。",
       "routeSchematic": [
         {
-          "label": "KLIA Terminal 2 (klia2)",
-          "area": "07:25 参考落地 · 自助通关",
-          "modeToNext": "机场大巴 RM 16",
-          "estMinutesToNext": "60–75 分钟"
+          "label": "KLIA Terminal 2",
+          "area": "07:25 参考落地 · T2 寄存行李",
+          "modeToNext": "机场大巴 约 RM16",
+          "estMinutesToNext": "60–90 分钟（另候车）"
         },
         {
-          "label": "KL Sentral 中环广场",
-          "area": "L1 Dr. Locker 24h 存行李",
-          "modeToNext": "LRT 粉红线 1 站",
+          "label": "KL Sentral",
+          "area": "进城交通枢纽",
+          "modeToNext": "LRT 1 站",
           "estMinutesToNext": "约 5 分钟"
         },
         {
@@ -132,44 +132,50 @@
           "estMinutesToNext": "约 8 分钟"
         },
         {
-          "label": "Bukit Bintang / TRX（二选一）",
-          "area": "下午吹冷气漫步，或切日用房补觉",
-          "modeToNext": "MRT 绿线回 Muzium Negara 取包",
-          "estMinutesToNext": "约 25 分钟（含取包）"
+          "label": "Bukit Bintang / TRX（可选）",
+          "area": "轻松自由活动 · 19:00–19:30 撤离",
+          "modeToNext": "MRT → KL Sentral → 机场大巴",
+          "estMinutesToNext": "预留候车和塞车缓冲"
         },
         {
-          "label": "One World Hotel 正门大堂",
-          "area": "Bandar Utama B 口 · 22:00 前抵达等车北上",
-          "note": "距怡保南郊车程约 2–2.5 小时"
+          "label": "KLIA T2",
+          "area": "晚上取回行李；询问赛事接驳",
+          "modeToNext": "经确认赛事接驳或 Grab",
+          "estMinutesToNext": "以现场交通为准"
+        },
+        {
+          "label": "Sepang International Circuit",
+          "area": "目标 21:30–21:50 到已确认公开集合点",
+          "note": "若赛场不可达或已明确机场接车，则 T2 公共处等待。北上时间视散场、车流和天气。"
         }
       ],
       "blocks": [
         {
           "id": "d0-b1",
-          "timeWindow": "07:25 – 09:45",
-          "title": "红眼落地入境 → 便宜机场大巴进城",
-          "subtitle": "电子护照 + MDAC 走自助闸门，L1 交通枢纽搭 RM 16 大巴赴 KL Sentral",
-          "placeId": "klia-bus-klsentral",
+          "timeWindow": "07:25 – 08:45（弹性）",
+          "title": "红眼落地入境 → T2 寄存行李",
+          "subtitle": "先寄存行李再进城；携带护照、现金、充电宝、雨伞和取件凭证。",
+          "placeId": "klia-t2-luggage",
           "priority": "core",
-          "transferNote": "08:45 / 09:15 / 09:45 多家大巴滚动发车（Aerobus / SkyBus / Airport Coach 皆 RM 16），随买随走。",
+          "transferNote": "Gateway L1-08，官网列 24 小时服务；先确认价格和晚间取回规则。",
           "planBIds": [
-            "klia-ekspres",
-            "capsule-transit-t2"
+            "capsule-transit-t2",
+            "kl-sentral-luggage"
           ],
-          "planBNote": "极度赶时间/暴雨选 KLIA Ekspres（33 分钟 RM 55）；实在困到走不动选 L1 陆侧 CapsuleTransit 洗澡或睡 3 小时。"
+          "planBNote": "若实在困，可先在机场休息；无法寄存时随身携带或核实替代寄存。"
         },
         {
           "id": "d0-b2",
-          "timeWindow": "09:45 – 10:15",
-          "title": "KL Sentral 寄存行李（轻装上阵）",
-          "subtitle": "Dr. Locker 24 小时自助柜（优先 Level 1 往 MRT 通道旁），绝不把箱子存机场",
-          "placeId": "kl-sentral-luggage",
-          "priority": "must",
-          "transferNote": "存包后转 Kelana Jaya 线 LRT 1 站（3 分钟）即达 Pasar Seni；记得一次掏出充电宝/雨伞/现金。",
+          "timeWindow": "08:45 – 10:15（弹性）",
+          "title": "机场大巴 → KL Sentral 轻装进城",
+          "subtitle": "约 RM16，现场买合适班次；不用把箱子拖进城。",
+          "placeId": "klia-bus-klsentral",
+          "priority": "core",
+          "transferNote": "L1 Transportation Hub 购票出发；到 KL Sentral 转 LRT 至 Pasar Seni。",
           "planBIds": [
-            "kl-dayuse-rest"
+            "klia-ekspres"
           ],
-          "planBNote": "若已决定先去 Pasar Seni 旁 Travelodge 住 4–6 小时日用房，可直接拖箱去酒店省一笔柜费！"
+          "planBNote": "便宜大巴优先，快线仅延误或其他紧急情况备用。"
         },
         {
           "id": "d0-b3",
@@ -183,7 +189,7 @@
             "petaling-street",
             "kl-dayuse-rest"
           ],
-          "planBNote": "红眼犯困立刻切 Plan B：步行 2 分钟入住 Travelodge 日用房洗澡补觉 3–4 小时（含税约 RM 100–120/双人）！",
+          "planBNote": "若犯困，先用 Flow 查 D’Loft / Teedo 等低价日用房或 Travelodge；看当前含税价、评价和空房再决定，未订房不要假定可入住。",
           "weatherNote": "若上午突降阵雨，先逛全室内的中央艺术坊（10:00 开门）。"
         },
         {
@@ -202,7 +208,7 @@
         },
         {
           "id": "d0-b5",
-          "timeWindow": "15:00 – 19:00",
+          "timeWindow": "15:00 – 19:00（弹性）",
           "title": "弹性午后（体力好二选一）：The Exchange TRX 或 武吉免登",
           "subtitle": "MRT Kajang 绿线直达 2–3 站，挑一处吹冷气喝咖啡、傍晚看 TRX 空中花园，不赶场",
           "placeId": "bukit-bintang-trx",
@@ -212,32 +218,35 @@
             "kl-dayuse-rest",
             "pasar-seni-area"
           ],
-          "planBNote": "困了累了直接跳过商场，在酒店补觉或找一家咖啡馆坐到傍晚。"
+          "planBNote": "困了就休息；19:00–19:30 从游玩地点撤离，目标乘 19:30–20:00 左右机场大巴。"
         },
         {
           "id": "d0-b6",
-          "timeWindow": "19:30 – 21:45",
-          "title": "KL Sentral 取包 → MRT 绿线赴 Bandar Utama（22:00 前进酒店！）",
-          "subtitle": "经 240 米空调连廊进 Muzium Negara MRT → 5 站直达 Bandar Utama 走 B 口",
-          "placeId": "mrt-muzium-bandar-utama",
+          "timeWindow": "19:00 – 21:20（弹性）",
+          "title": "结束市区活动 → KL Sentral 大巴回 T2 → 取行李",
+          "subtitle": "目标 19:30–20:00 左右发车，提前到站并查实班次，取包后询问赛事接驳。",
+          "placeId": "kl-sentral-airport-bus",
           "priority": "redline",
-          "originalPlanNote": "核查发现 1 Utama 商场周日 22:00 关门且 Bandar Utama MRT 无地面街口，因此提前锁定 20:45–21:15 出发、22:00 前进酒店！",
-          "adjustmentReason": "避免 22:00 后 1 Utama 室内走廊落闸受阻，同时远离周日 MRT 提前收车线（23:30 关闸）。",
-          "transferNote": "若晚于 22:00 才离开 KL Sentral，直接从 KL Sentral 打 Grab 去 One World Hotel 正门（约 RM 20–30）。"
+          "transferNote": "机场巴士终点核对 T2；晚间有交通和候车不确定，尽可能赶更早一班。",
+          "planBIds": [
+            "klia-t2-luggage",
+            "klia-ekspres"
+          ],
+          "planBNote": "免费赛事接驳需工作人员明确确认；如果不运行或方向不对，准备 Grab。"
         },
         {
           "id": "d0-b7",
-          "timeWindow": "22:00 – 23:45（预估）",
-          "title": "One World Hotel 正门大堂会合 → 包车北上怡保",
-          "subtitle": "24 小时明亮有保安有顶落客车道；12/13 雪邦 12 小时耐力赛 22:05 冲线，实到可能较晚",
-          "placeId": "one-world-hotel",
+          "timeWindow": "21:20 – 23:30+（弹性）",
+          "title": "优先雪邦赛车场提前会合 → 包车北上怡保",
+          "subtitle": "目标 21:30–21:50 到双方确认的公共接车区；暂定 22:05 冲线，散场可能延迟。",
+          "placeId": "sepang-circuit",
           "priority": "redline",
           "requiresConfirmation": true,
-          "confirmationPrompt": "行前务必与朋友和包车司机敲定：是否同意 One World Hotel 接人？或改约 KL Sentral / KLIA T2（只走单一路线！）",
+          "confirmationPrompt": "请朋友确认出口、停车区、无票可到的公共集合点；免费赛事接驳的方向、站位、尾班和资格须核实。",
           "planBIds": [
             "klia-t2"
           ],
-          "planBNote": "若司机明确改在 KL Sentral 接人，可省去 MRT 赴万达镇；若明确改约 KLIA T2，则晚上乘大巴/快线回机场。"
+          "planBNote": "若赛场无法安全抵达，或司机明确确认机场接人，则约定 T2 公共到达厅等候，不前往偏僻道路。"
         }
       ],
       "alternativesSection": [
@@ -249,7 +258,7 @@
             "capsule-transit-t2",
             "klia-ekspres"
           ],
-          "explanation": "两人同行强烈优先 Pasar Seni 旁正规日用房（含税 ~RM 100–120 睡 4–6h 洗热水澡）；仅单人急洗或机场集合再选 T2 陆侧 CapsuleTransit。"
+          "explanation": "当天白天单人自由活动，按实际精神与预算选择。Flow 曾列出 D’Loft / Teedo 等低价日用房（基础价约 RM 42–46，税费及当日空房另核），Travelodge 可作更舒适备选；很困就取消逛街，不必为打卡硬撑。"
         }
       ]
     },
@@ -443,6 +452,18 @@
             "aun-kheng-lim"
           ],
           "explanation": "糖水街、PALO 101 与 CU Mart 仅隔 3 分钟步程最顺路；Greentown/Bercham 的 CU Mart 均已永久停业！"
+        },
+        {
+          "label": "晚起 / 疲劳 / 下雨简化路线",
+          "triggerCondition": "凌晨抵达后晚起，或上午下雨、洞区临时关闭",
+          "placeIds": [
+            "lok-wee-kei",
+            "funny-mountain-taufufah",
+            "sin-eng-heong",
+            "nam-heong-old-town",
+            "august-healing"
+          ],
+          "explanation": "优先补觉，若 11:00 后才出门就只挑一处附近山水或直接进城吃早午餐；保留周一才有机会的豆花、加央角和蛋糕，勿追赶全部景点。暴雨时不把另一个户外洞区当自动平替。"
         }
       ]
     },
@@ -461,7 +482,7 @@
       "paceNote": "因为官网实查 12/15 闲真别墅 14:00 场关闭、11:00 满员，今天下午反而卸下卡点压力！从容排队买花生糖 → 吃鱼头米 → 逛何人可博物馆 → 早一点抵打扪柚子园，晚上早归打包备战明早 06:40 出发！",
       "keyReminders": [
         "【重大调线】2026-12-09 官网直查：闲真别墅 12/15 全天无位（11:00 FULL，14:00/15:30 CLOSED）；已无缝切换至隔壁 10 米「何人可博物馆（免费+送凉茶）」+ 闲真外观打卡，行前仍可刷退票！",
-        "【现金铁律】明裕花生糖严格只收现金（备足 RM 100 零钱），11:30 批次出炉，建议 11:00–11:15 站队！",
+        "【花生糖优先】准备马币现金，11:00–11:15 到场；11:30 是常见出炉时间，限购及临时停炉需到店核实。",
         "【周二陷阱】富山茶楼周二休息 -> 如早茶选明阁香港点心请 08:00 前到，避开溢出人潮！",
         "【明早准备】今晚务必早归、打包好 ≤7kg 随身行李并定好明早 06:15 闹钟（06:40 出门赶 08:00 机场大巴）！"
       ],
@@ -481,12 +502,12 @@
         },
         {
           "label": "兵如港 · 明裕食品花生糖",
-          "area": "11:00 站队 · 11:30 出炉 · 只收现金",
+          "area": "11:00 排队 · 11:30 前后常见出炉 · 备现金",
           "modeToNext": "Grab 10 分钟",
           "estMinutesToNext": "10 分钟"
         },
         {
-          "label": "辉记鱼头米（周二铁定营业！）",
+          "label": "辉记鱼头米（周二较稳妥）",
           "area": "12:15–13:15 避开周一休市争议",
           "modeToNext": "Grab 10 分钟",
           "estMinutesToNext": "10 分钟"
@@ -526,10 +547,10 @@
           "id": "d2-b2",
           "timeWindow": "11:00 – 12:10",
           "title": "兵如港 · 明裕食品手工花生糖（头号手信）",
-          "subtitle": "确认周二正常营业（09:30–18:30）；11:30 出炉批次、只收现金、按 1kg/人保底规划行李重量！",
+          "subtitle": "周二按常规营业安排；11:30 前后通常出炉，建议 11:00–11:15 到，现金与限购以当天为准。",
           "placeId": "ming-yue-peanut-candy",
           "priority": "must",
-          "originalPlanNote": "已解决周一/周二休市来源冲突（每日 09:30–18:30 营业），维持周二 11:00–11:15 到场排队最佳策略。",
+          "originalPlanNote": "Gemini 与 Muse 对周一休市有分歧；原版本地图与目录支持周二营业，但不保证当天现货，维持周二方案。",
           "planBIds": [],
           "planBNote": "万一当天突发停炉或队排超 90 分钟，立刻转战市区「新荣辉花生糖（69 Jalan Yau Tet Shin）」不耽误下午。"
         },
@@ -537,11 +558,11 @@
           "id": "d2-b3",
           "timeWindow": "12:15 – 13:15",
           "title": "辉记鱼头米（周二午餐最佳落点）",
-          "subtitle": "避开体育馆 43 号档周一休市冲突——周二两方证据 100% 确认营业（07:30–16:00）！",
+          "subtitle": "避开周一休市争议；已有来源均支持周二营业（07:30–16:00），当日如有变化请电询。",
           "placeId": "fai-kee-fish-head",
           "priority": "core",
-          "originalPlanNote": "原案安排周一或周二弹性吃辉记；交叉审计抓出周一休市矛盾后，锁定周二午餐零风险！",
-          "adjustmentReason": "周二营业确定性 100%，且刚好承接买完花生糖后的午餐时间。",
+          "originalPlanNote": "原本周一或周二弹性吃辉记；因休市资料有冲突，安排在周二更稳妥。",
+          "adjustmentReason": "周二是两类营业记录重叠的日期，但临时休息或售罄仍有可能。",
           "planBIds": [
             "onn-kee-chicken"
           ],
@@ -554,7 +575,7 @@
           "subtitle": "免费入场送凉茶（建议先在 picktime.com/hyhm 占位）；出门 10 米拍闲真别墅百年巴洛克立面",
           "placeId": "ho-yan-hor-museum",
           "priority": "must",
-          "originalPlanNote": "原计划 14:00 闲真别墅导览并顺搭何人可；因 2026-12-09 实时核查闲真官网 12/15 11:00 满员、14:00/15:30 关闭，升级何人可为主场，保留闲真外观与官网退票追踪。",
+          "originalPlanNote": "原计划 14:00 闲真别墅导览并顺搭何人可；因 2026-12-09 实时核查闲真官网 12/15 11:00 满员、14:00/15:30 关闭，升级何人可为主场，保留闲真外观与官网退票追踪。 2026-12-09 晚间再次打开官网，三场状态未变。",
           "adjustmentReason": "基于 2026-12-09 官网实时日历证据进行必要路线修正，避免白跑吃闭门羹。",
           "requiresConfirmation": true,
           "confirmationPrompt": "请在出发前顺手免费预约何人可博物馆 13:30 时段（picktime.com/hyhm），并顺手刷一次闲真别墅官网看 12/15 11:00 有无退票。",
@@ -581,7 +602,7 @@
           "id": "d2-b6",
           "timeWindow": "17:45 – 19:45",
           "title": "周二告别晚餐：巴占新嘉盛（顺路！）或 安记/高文街芽菜鸡",
-          "subtitle": "距高晶柚子园仅 10 分钟车程；出发前请怡保朋友核对新嘉盛定位！饭后早归打包早睡",
+          "subtitle": "新嘉盛若经朋友确认且顺路可选；朋友原来推荐的安记仍是回市区较合适的备选。只选一顿，饭后早归打包。",
           "placeId": "sin-kar-seng",
           "priority": "core",
           "requiresConfirmation": true,
@@ -600,6 +621,16 @@
             "kellies-castle"
           ],
           "explanation": "外籍成人票 2026 已调至 RM 19；仅建议白天单独走南向线，不要轻信周二有常规夜游鬼屋团，且郊外天黑极难打车回城。"
+        },
+        {
+          "label": "花生糖排队太久 / 下午疲劳的轻量路线",
+          "triggerCondition": "花生糖排队过久、午后雷雨或想提早回住处",
+          "placeIds": [
+            "fai-kee-fish-head",
+            "ho-yan-hor-museum",
+            "onn-kee-chicken"
+          ],
+          "explanation": "优先保留花生糖与一顿本地美食；博物馆若未预约或迟到，改逛旧街场室内店。果园可取消，回城吃朋友原推荐的安记，不硬刷两家芽菜鸡；早点打包休息。"
         }
       ]
     },
@@ -610,14 +641,14 @@
       "weekdayZh": "周三",
       "city": "怡保 → KLIA T2 → 返程",
       "title": "红线守护 · 稳妥抵港返程",
-      "tagline": "返程日零观光、零侥幸！06:40 出门赶 08:00 YoYo 直达 KLIA T2（目前未购票，仅余 8 座！），目标 13:20 前稳抵 T2，16:20 起飞回家。",
+      "tagline": "返程不安排观光；06:35–06:50 出门赶首选 08:00 YoYo 直达 KLIA T2（尚待购票确认），目标 13:20 前抵达。",
       "heroImage": "./images/ets-ipoh-klsentral-01.jpg",
       "heroCaption": "怡保百年老火车站（Plan B ETS 始发站）与返程交通总览",
       "moodColor": "#B91C1C",
       "weatherSummary": "周三清晨出发最易避开午后雷雨与南北大道延误；随身留一件长袖防大巴与航站楼强冷气。",
       "paceNote": "今天全天只有一件事：平平安安、不慌不忙坐上 16:20 的返程飞机。所有时间线均以 13:20 抵达 KLIA T2（起飞前 3 小时）为硬锚点倒推！",
       "keyReminders": [
-        "🔴 截至 2026-12-09 返程巴士尚未购票！YoYo Express 08:00 直达 KLIA2 仅剩 8 座（RM 55），请立刻买票或改锁 ETS EP9123！",
+        "🔴 尚未收到返程购票确认！12/9 上午快照 08:00 YoYo 曾余 8 座（RM55），当前库存请重查；若售罄立即核对更早直达或 ETS 方案。",
         "⚠️ 致命买票陷阱：BusOnlineTicket 同页的 08:30 Aerobus 与 08:00 Plusliner 终到 KL Sentral，不到 KLIA2！",
         "⏰ YoYo 要求提前 ≥45 分钟到美露总站（Persiaran Meru Raya 5，严禁去 Medan Kidd！）换登车牌 -> 必须 06:35–06:50 出门！",
         "✈️ 亚航硬红线：2026-04-13 起柜台禁买超重随身行李（最迟 14:20 前 App 买）；15:20 硬关柜；16:00 关登机口；严禁带肉类/鲜柚回国！"
@@ -625,7 +656,7 @@
       "redlineBanner": {
         "level": "critical",
         "title": "🔴 返程交通尚未购票！禁止视为绿色安全状态",
-        "detail": "2026-12-09 实查 12/16（周三）08:00 YoYo 直达 KLIA2（RM 55）仅余 8 座！请在出发前立刻订票（若售罄则马上订 KTMB ETS EP9123 08:11 火车）；未出票前本红线常亮警示！",
+        "detail": "12/9 上午查询 08:00 YoYo 直达 KLIA2 曾显示 RM55/8 座；实时价格和库存会变动。未确认出票前保留红色提醒；若售罄尽早改查 07:00 或 ETS 早班。",
         "checklistKey": "book-day3-bus"
       },
       "routeSourceNote": "班次与时间依据：2026-12-09 BusOnlineTicket 12/16 实时余票、KTMB 2026-06-01 有效官方时刻表、亚航官方值机规定（2025-08-27 更新）与 2026-04-13 行李新规。",
@@ -674,7 +705,7 @@
           "id": "d3-b2",
           "timeWindow": "08:00 – 12:30（预估）",
           "title": "首选 08:00 YoYo Express 直达 KLIA T2（🔴 急需购票！）",
-          "subtitle": "RM 55（2026-12-09 仅剩 8 座）；先停 T1 勿下车，约 11:30–12:30 稳抵 T2，比 13:20 红线早 1 小时以上",
+          "subtitle": "先重查当天票价与余位（此前 RM55）；约 11:30–12:30 抵 T2 为估算，天气与堵车可延误，预留 13:20 目标红线。",
           "placeId": "bus-ipoh-klia2",
           "priority": "redline",
           "requiresConfirmation": true,
@@ -1029,9 +1060,9 @@
       "statusNote": "旧人工寄存柜台已撤，Dr. Locker 为站内唯一官方寄存点；按单次存取设计，切勿中途反复开柜",
       "priceRange": "小柜 RM 10｜中柜 RM 20–30｜大柜 RM 50–55 / 24 小时（无现金扫码/刷卡为主，亦备少量现金）",
       "durationHint": "存/取行李约 10 分钟；夜间取包后步行 5–8 分钟即达 Muzium Negara MRT",
-      "verdict": "今日「轻装逛茨厂街 + 晚上直奔万达镇」的关键支点——行李放这里，绝不存机场走回头路。",
+      "verdict": "仅当机场寄存不可用且能顺路取回时备用。",
       "summary": "KL Sentral 站内两处 Dr. Locker 自助柜分别位于 Level 1（往 Muzium Negara MRT 通道 / NU Sentral 扶梯旁）与 Level 2（ETS 进站口 / Richiamo Coffee 楼上），24 小时随时可取。",
-      "story": "以前老攻略常提到的 KTM 人工寄存柜台早已退出历史舞台，如今 KL Sentral 站内唯一的正规寄存就是 **Dr. Locker**。最实用的是它的 **Level 1 点位**——正好就在你晚上要走去 Muzium Negara MRT 地铁站的空调连廊口，取完箱子拖着走 5 分钟就直接上 Kajang Line 绿线，一条直线不绕路。\n\n不过老实说，Dr. Locker 在 Google 上的评分只有 2.8–3.0 分，槽点非常集中：第一，多数柜门严格实行「一存一取」，中途开柜拿东西可能直接结束订单重新计费；第二，付款前柜门不会预先打开给你比划大小；第三，周末上午大柜偶有紧俏。所以存包前务必把今天要用的充电宝、雨伞、薄外套、纸巾一次性掏进随身小包！",
+      "story": "本次优先 T2 寄存。若必须在 KL Sentral 寄存，取包后再乘返程机场大巴；先确认尺寸、费用与存取限制。",
       "trivia": [],
       "highlights": [
         "24 小时自助存取，周日晚 19:30–21:00 取箱毫无关门焦虑",
@@ -1106,7 +1137,7 @@
       ],
       "verificationStatus": "verified_30d",
       "lastVerified": "2026-12-09",
-      "isMainline": true
+      "isMainline": false
     },
     "pasar-seni-area": {
       "id": "pasar-seni-area",
@@ -1624,7 +1655,7 @@
       "durationHint": "弹性 1.5–2.5 小时",
       "verdict": "都在同一条 MRT 绿线上：下午精力够就挑一处吹冷气、喝杯咖啡消磨时光，绝不两头跑。",
       "summary": "从 Pasar Seni 搭 MRT Kajang 绿线 2 站即到 Bukit Bintang（十号胡同/柏威年），3 站即到 Tun Razak Exchange（吉隆坡最新地标商场 + 10 英亩免费屋顶公园）。",
-      "story": "为什么下午这两个地方最适合「二选一」？因为它们跟上午的 Pasar Seni、晚上要取包的 Muzium Negara、以及夜间集合的 Bandar Utama **全在同一条 MRT Kajang 绿线上**，完全不用换乘！\n\n怎么选最顺心？想吃点老吉隆坡风味（金莲记福建面、颂记牛肉面）或买买逛逛，选 **Bukit Bintang（十号胡同 + 柏威年 Pavilion）**；想看吉隆坡 2024–2026 最新的摩天大楼天际线、在 10 英亩的免费屋顶空中花园（TRX City Park）散步吹晚风、找家宽敞咖啡馆瘫着充电，**The Exchange TRX** 是质感最高、最不拥挤的选择。",
+      "story": "为什么下午这两个地方最适合「二选一」？因为它们跟上午的 Pasar Seni、晚上可经 Muzium Negara 返回 KL Sentral **全在同一条 MRT Kajang 绿线上**，完全不用换乘！\n\n怎么选最顺心？想吃点老吉隆坡风味（金莲记福建面、颂记牛肉面）或买买逛逛，选 **Bukit Bintang（十号胡同 + 柏威年 Pavilion）**；想看吉隆坡 2024–2026 最新的摩天大楼天际线、在 10 英亩的免费屋顶空中花园（TRX City Park）散步吹晚风、找家宽敞咖啡馆瘫着充电，**The Exchange TRX** 是质感最高、最不拥挤的选择。",
       "trivia": [],
       "highlights": [
         "Pasar Seni → Bukit Bintang（2 站）→ TRX（3 站），MRT 绿线一线贯通",
@@ -1644,7 +1675,7 @@
         "周日下午武吉免登地面人车拥堵，尽量走地下/空桥地铁连廊"
       ],
       "risks": [
-        "切忌玩得太忘情错过 19:30–20:30 回 KL Sentral 取包窗口（务必 22:00 前抵 One World Hotel）"
+        "19:00–19:30 撤离，预留去 KL Sentral、机场巴士候车与取包时间。"
       ],
       "conflicts": [],
       "photos": [
@@ -1732,27 +1763,29 @@
       "hours": "典型日用时段 08:00–16:00 或 10:00–18:00（视酒店房态实时确认）",
       "targetDayLabel": "12/13（周日）",
       "targetDayStatus": "conditional",
-      "statusNote": "红眼航班困倦触发！实查 Flow 平台 Travelodge（近 Pasar Seni）4 小时含税约 RM 95–120/双人，远比机场胶囊划算",
-      "priceRange": "茨厂街/中央市场周边正规酒店日用房（4–6h）含税约 RM 95–140/房（两人均摊超值）；KL Sentral 四五星日用约 RM 150–350+",
+      "statusNote": "单人红眼落地优先核算整间房含税价；低价备选 D’Loft / Teedo 曾显示 RM 42–46 起（非 12/13 已确认房态），Travelodge 为舒适备选。",
+      "priceRange": "低预算房源曾显示 RM42–46 起（未含税、非当日确认）；Travelodge 此前 4 小时约 RM95–120/房含税；实时查价。",
       "durationHint": "补觉 + 洗澡 2–4 小时",
-      "verdict": "红眼飞行最懂人性的救急牌：两人平摊不到百来马币，就能在 Pasar Seni 旁洗个热水澡、躺平睡 3 小时。",
+      "verdict": "红眼航班的救急选项：单人也能按预算订白天钟点房，先确认当日价格与安全，再决定是否入住。",
       "summary": "核查了真实日用房平台（Flow App / Dayuse），Pasar Seni 步行 2 分钟的 Travelodge KL City Centre（4.6★）等正规酒店提供 4–6 小时白天钟点房，洗澡补觉完正好精力满血逛下午。",
-      "story": "凌晨三点起飞的红眼航班最怕硬撑——人一旦睡眠不足，再好吃的茶室、再美的老街都会索然无味。之前很多人会误以为市区日用房只要三五十马币，但 2026 年实查 Flow 与 Dayuse 平台，正规干净、评价靠谱的酒店 4–6 小时含税总价通常在 **RM 95–140/间**（例如 Pasar Seni 旁评分 4.6 的 Travelodge KL City Centre：4 小时基础价约 RM 79.76、6 小时约 RM 88.18，叠加大马旅游税 RM 10/晚及服务税后约 RM 100–120）。\n\n算一笔账就很清楚：哪怕一个人住也比机场 3 小时胶囊舱（RM 135）便宜且有独立大床卫浴；如果是两人同行，人均只需 RM 50–60 就能彻底重启状态！退房前顺便问一句前台能否免费寄存行李到晚上（若可，连 KL Sentral 行李柜钱都省了）。",
+      "story": "凌晨三点起飞的红眼航班最怕硬撑——人一旦睡眠不足，再好吃的茶室、再美的老街都会索然无味。之前很多人会误以为市区日用房只要三五十马币，但 2026 年实查 Flow 与 Dayuse 平台，正规干净、评价靠谱的酒店 4–6 小时含税总价通常在 **RM 95–140/间**（例如 Pasar Seni 旁评分 4.6 的 Travelodge KL City Centre：4 小时基础价约 RM 79.76、6 小时约 RM 88.18，叠加大马旅游税 RM 10/晚及服务税后约 RM 100–120）。\n\n算一笔账就很清楚：哪怕一个人住也比机场 3 小时胶囊舱（RM 135）便宜且有独立大床卫浴；本次白天单人活动，按整房实付价考虑，不以双人分摊为预算。退房前顺便问一句前台能否免费寄存行李到晚上（若可，连 KL Sentral 行李柜钱都省了）。",
       "trivia": [],
       "highlights": [
         "Travelodge KL City Centre（7 Jalan Hang Kasturi）距 Pasar Seni 站仅 2 分钟",
         "独立卫浴热水澡 + 真正双人床躺平补觉，状态立刻回满",
-        "备选清单：lyf Chinatown（轻潮青旅风）、AnCasa Hotel、KL Sentral 周边 Aloft / Hilton"
+        "备选清单：lyf Chinatown（轻潮青旅风）、AnCasa Hotel、KL Sentral 周边 Aloft / Hilton",
+        "预算优先：Flow 搜 Chinatown 日用房，D’Loft / Teedo 曾列低价；注意税费、房态和退房时间。"
       ],
       "orderingTips": [],
       "practicalTips": [
         "下载/打开 Flow App 或 Dayuse.com 实时查周日（12/13）当日房态与含税总价，切勿无预订直接去前台碰运气",
         "外国游客入住酒店通常需现金或刷卡另付 RM 10 马来西亚旅游税（TTx）",
-        "退房后先礼貌询问礼宾部（Concierge）能否寄存行李至 20:00，若不方便则仍存回 KL Sentral Dr. Locker"
+        "退房后先礼貌询问礼宾部（Concierge）能否寄存行李至 20:00，若不方便则仍存回 KL Sentral Dr. Locker",
+        "单人按整间房总价判断，不能按两人平摊；若有钟点房可先问是否可寄存行李，省去重复存取。"
       ],
       "pros": [
-        "正规酒店独立卫浴，两人分摊性价比碾压机场胶囊",
-        "就在老城核心区，睡醒下楼就能吃饭"
+        "正规酒店可选独立卫浴；若单人低预算先比较 Flow 的经济型房源",
+        "老城附近补觉，醒来即可就近用餐"
       ],
       "cons": [
         "周日房态浮动，需提前或落地后在 App 实时锁房",
@@ -1876,233 +1909,6 @@
       "verificationStatus": "verified_30d",
       "lastVerified": "2026-12-09",
       "isMainline": false
-    },
-    "mrt-muzium-bandar-utama": {
-      "id": "mrt-muzium-bandar-utama",
-      "nameZh": "晚间轨交：KL Sentral → Muzium Negara → Bandar Utama MRT",
-      "nameLocal": "MRT Kajang Line (KG15 Muzium Negara → KG09 Bandar Utama)",
-      "category": "transport",
-      "dayIds": [
-        "day0"
-      ],
-      "area": "KL Sentral → 万达镇 Bandar Utama",
-      "address": "Muzium Negara MRT (KG15, Entrance C 连廊接 KL Sentral) → Bandar Utama MRT (KG09, Entrance B)",
-      "googleMapsQuery": "MRT Bandar Utama Entrance B 1 Utama",
-      "officialUrl": "https://myrapid.com.my/",
-      "hours": "周日提前 30 分钟收车！Muzium Negara 站 23:30 关闸，往 Kwasa Damansara 末班车 23:42（23:58 抵 Bandar Utama）",
-      "targetDayLabel": "12/13（周日）",
-      "targetDayStatus": "open",
-      "statusNote": "强烈建议 20:45–21:15 从 KL Sentral 出发，确保 22:00 前抵达 Bandar Utama（1 Utama 商场 22:00 关门！）",
-      "priceRange": "MRT 单程约 RM 2.30–2.80（现金购代币或 Touch 'n Go 卡）",
-      "durationHint": "站内连廊步行 5–8 分钟 + MRT 5 站约 16 分钟，全程约 25–30 分钟",
-      "verdict": "从市中心去万达镇最稳最不堵的轨道线——唯一死线就是「22:00 前到站」，走 B 口直通酒店！",
-      "summary": "KL Sentral 取包后经 240 米全室内空调连廊步行至国家博物馆地铁站（Muzium Negara KG15），乘 MRT Kajang 绿线（往 Kwasa Damansara 方向）5 站直达 Bandar Utama（KG09）。",
-      "story": "这段夜间转场看似多了一步换乘，其实走起来非常顺滑：在 KL Sentral Level 1 Dr. Locker 取完行李，顺着醒目的绿线 **MRT Muzium Negara（Entrance C）** 标识，走一条约 240 米的全空调平层连廊（有扶梯和电梯，推大箱子也不费劲），5–8 分钟就到了地铁站闸机。坐上往 **Kwasa Damansara** 方向的绿线，只需 5 站、16 分钟就到 Bandar Utama。\n\n**这里有一个极其重要的实地陷阱，必须提前划红线**：Bandar Utama MRT 站**没有直接通往地面马路的街边出口**！它只有两个连桥出口：A 口连去 1Powerhouse，**B 口（Entrance B）才是连向 1 Utama 商场新翼（1 Utama E）与 One World Hotel 的通道**。而 **1 Utama 商场周日 22:00 准时关门落闸**！所以强烈建议你在 **19:30–20:30 取完行李、21:00 前后乘上 MRT，务必在 21:45 前通过 B 口室内通道舒舒服服走进 One World Hotel 大堂**，绝不要拖到 22:00 之后去赌商场连廊有没有锁门！",
-      "trivia": [],
-      "highlights": [
-        "KL Sentral ↔ Muzium Negara 240 米全空调室内连廊，防晒避雨",
-        "MRT Kajang 绿线 5 站直达 Bandar Utama（仅约 16 分钟、RM 2.5 左右）",
-        "务必认准「往 Kwasa Damansara 方向」与出站「Entrance B」"
-      ],
-      "orderingTips": [],
-      "practicalTips": [
-        "目标节奏：19:30–20:30 KL Sentral 取包 → 20:45–21:15 上 MRT → 21:30–21:45 抵 One World Hotel",
-        "周日 MRT 比平日提早半小时收车（23:30 关闸，23:42 末班），严禁踩末班线",
-        "万一晚于 22:00 才离开 KL Sentral，直接用 Grab 打车到 One World Hotel 正门大堂（约 20–25 分钟、RM 20–30），比走夜路安全得多"
-      ],
-      "pros": [
-        "极便宜、极准点，完全避开联邦大道晚间车流",
-        "22:00 前全程室内空调直通酒店"
-      ],
-      "cons": [
-        "Bandar Utama MRT 无常规地面出口，22:00 商场闭馆后室内连通性未获官方书面保证"
-      ],
-      "risks": [
-        "22:00 后 1 Utama 闭馆可能导致 B 口室内动线受阻；超时请直接从 KL Sentral 打 Grab 到酒店正门"
-      ],
-      "conflicts": [],
-      "photos": [
-        {
-          "src": "./images/mrt-muzium-bandar-utama-01.jpg",
-          "caption": "KL Sentral 往国家博物馆地铁站（Muzium Negara MRT）的室内步行连廊扶梯入口，取完行李后拖箱子全程室内遮雨可达。",
-          "role": "entrance",
-          "author": "Slleong",
-          "license": "CC0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KL_Sentral_MRT_Linkway_1.jpg",
-          "sourceDate": "2017-09-27",
-          "isHistoric": true
-        },
-        {
-          "src": "./images/mrt-muzium-bandar-utama-02.jpg",
-          "caption": "MRT 加影线（Kajang Line）无人驾驶列车，从 Muzium Negara（KG15）直达 Bandar Utama（KG09）仅需约 15 分钟。",
-          "role": "scene",
-          "author": "Takeshi Aida from Hong Kong, Hong Kong",
-          "license": "CC BY-SA 2.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MRT_Kajang_Line_Siemens_Inspiro_@_Pusat_Bandar_Damansara_20230709_(53332349319).jpg",
-          "sourceDate": "2023-07-09",
-          "isHistoric": false
-        },
-        {
-          "src": "./images/mrt-muzium-bandar-utama-03.jpg",
-          "caption": "万达镇地铁站（Bandar Utama MRT · KG09）实景外观，出站衔接 1 Utama 商场及 One World Hotel 方向。",
-          "role": "entrance",
-          "author": "Wiki Farazi",
-          "license": "CC0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KG09_Bandar_Utama_MRT_Exterior_20260410_150002.jpg",
-          "sourceDate": "2026-04-10",
-          "isHistoric": false
-        }
-      ],
-      "evidence": [
-        {
-          "fact": "mrt.com.my official Kajang Line Operating Hours table: On Sundays & Public Holidays, Muzium Negara (KG15) station closes at 11:30 pm with last train toward Kwasa Damansara at 11:42 pm (arriving Bandar Utama KG09 at 11:58 pm; Bandar Utama station closing time 11:15 pm, exiting via bypass door once shutters close). Mon–Sat Muzium Negara closes 12:00 am, last train 12:10 am.",
-          "url": "https://mrt.com.my/g-around/Operation_Hours.htm",
-          "sourceType": "guide",
-          "publishedDate": "",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "KL Observer (updated 24 August 2026) confirms Kajang Line shifts 30 minutes earlier on Sundays & public holidays (e.g., Bukit Bintang closes 11:30 pm vs 12:00 am Mon–Sat).",
-          "url": "https://www.klobserver.com/posts/kuala-lumpur-last-train-time-night",
-          "sourceType": "guide",
-          "publishedDate": "2026-07-29",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "klia2.info Muzium Negara MRT guide confirms the covered walkway to KL Sentral is 240m long from Entrance C (Level B2 fare gates) via 3 escalator flights across Jalan Stesen Sentral 5 into the KLIA Ekspres arrival hall (~5 min easy pace, free walkway, not paid-zone interchange).",
-          "url": "https://www.klia2.info/rail/mrt-sbk/muzium-negara-mrt-station/",
-          "sourceType": "guide",
-          "publishedDate": "2019-01-29",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "mrt.com.my & klia2.info Bandar Utama MRT Station confirm NO street-level entrance; Entrance A links to 1Powerhouse (and Shah Alam Line LRT3 opened 29 June 2026), while Entrance B links via covered pedestrian bridge through 1 Utama E to One World Hotel & 1 Utama Shopping Centre. 5 stops from Muzium Negara.",
-          "url": "https://mrt.com.my/stations/Bandar_Utama_Station.htm",
-          "sourceType": "guide",
-          "publishedDate": "",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "1 Utama official website confirms shopping centre operating hours: Sunday – Thursday 10:00 am – 10:00 pm; Friday – Saturday 10:00 am – 10:30 pm.",
-          "url": "https://www.1utama.com.my/",
-          "sourceType": "guide",
-          "publishedDate": "2019-11-26",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "Klook KL MRT Guide (25 November 2026) confirms Kajang Line trains run every 5 min weekday rush hours and every 10 min the rest of the day.",
-          "url": "https://www.klook.com/blog/kl-mrt-map",
-          "sourceType": "guide",
-          "publishedDate": "2026-11-25",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        }
-      ],
-      "verificationStatus": "verified_30d",
-      "lastVerified": "2026-12-09",
-      "isMainline": true
-    },
-    "one-world-hotel": {
-      "id": "one-world-hotel",
-      "nameZh": "万达世界酒店正门大堂（首选夜间集合点）",
-      "nameLocal": "One World Hotel, Petaling Jaya (First Avenue, Bandar Utama)",
-      "category": "rest",
-      "dayIds": [
-        "day0"
-      ],
-      "area": "万达镇 Bandar Utama（紧邻 NKVE 高速）",
-      "address": "First Avenue, Bandar Utama City Centre, 47800 Petaling Jaya, Selangor, Malaysia",
-      "googleMapsQuery": "One World Hotel Petaling Jaya Bandar Utama",
-      "phone": "+60 3-7681 1111",
-      "officialUrl": "https://www.oneworldhotel.com.my/",
-      "hours": "五星酒店主大堂与有顶正门车道 24 小时明亮开放、保安值守",
-      "targetDayLabel": "12/13（周日）",
-      "targetDayStatus": "needs_confirmation",
-      "statusNote": "公共建议集合点（实际接车时间与司机路线请务必行前与朋友确认！12/13 雪邦 12h 赛 22:05 冲线）",
-      "priceRange": "大堂短暂停留免费；如需点饮品坐大堂吧约 RM 18–35",
-      "durationHint": "预计 22:00–23:45 间会合（视雪邦赛后散场实况）",
-      "verdict": "给包车北上怡保设计的「黄金接头点」：灯火通明、有保安遮雨、紧贴南北高速入口，安全感拉满。",
-      "summary": "紧邻 1 Utama 购物中心的五星级大酒店，正门有宽敞的照明落客车道（Porte Cochère）和 24 小时保安礼宾部，包车从雪邦经 ELITE→NKVE 北上怡保顺路接入南北大道极方便。",
-      "story": "为什么要把夜间集合点定在 One World Hotel，而不是高速口、服务区或赛车场门口？原因很简单：**安全、明亮、有空调有座位、包车不走回头路**。从雪邦赛车场走 ELITE 高速转 NKVE/LDP 北上怡保，万达镇正好卡在雪兰莪西北高速咽喉上，司机接上你直接切上 NKVE 就能直冲南北大道北段。\n\n**两条实查的关键提醒**：\n1. **12/13 恰逢雪邦 12 小时耐力赛（12 Hours of Sepang 2026）**！官方赛程显示正赛 **10:00–22:05 MYT** 冲线、22:15 颁奖。如果朋友看完颁奖再驶出赛场（散场堵车 + 55 公里车程约 60–90 分钟），实际开到酒店门口很可能是 **23:00–23:45**，抵达怡保则是周一凌晨 01:30–02:30——所以行前一定要和朋友对好大概离场时间，也别把 Day 1 排早起！\n2. **千万别和云顶的「第一世界酒店 First World Hotel」弄混**！给司机发的必须是 **One World Hotel, Bandar Utama, Petaling Jaya**。如果要在 22:00 后作为非住客在酒店大堂等车，建议礼貌告知礼宾部（或点一杯大堂吧热茶），体面又稳妥。",
-      "trivia": [],
-      "highlights": [
-        "24 小时照明充足、保安值守的五星级酒店正门落客车道，下雨也不淋湿",
-        "紧挨 NKVE / LDP / Sprint 三大高速枢纽，接人后直接北上怡保",
-        "酒店电话 +60 3-7681 1111｜WhatsApp +60 16-339 6132"
-      ],
-      "orderingTips": [],
-      "practicalTips": [
-        "发给司机核对 3 件事：①是否顺路经 NKVE 接万达镇；②One World Hotel（Petaling Jaya）正门落客区上车；③若司机坚持走 KL Sentral 或 KLIA T2 则提前切换单一路线，绝不两头跑",
-        "22:00 前抵达酒店大堂最省心；等车时可在酒店内上洗手间、给手机补电、买瓶水备好夜间 2.5 小时车程",
-        "严禁约定在高速收费站、黑暗路边、封闭服务区或赛车场外围硬闯上车"
-      ],
-      "pros": [
-        "全天 24 小时安全明亮有座椅有空调，下大雨也能遮雨上车",
-        "北上怡保少走市中心拥堵路段"
-      ],
-      "cons": [
-        "尚未与包车司机最终敲定路线前，仍属“待确认推荐点”",
-        "若雪邦赛后散场晚，等候时间可能拉长至 23:30 以后"
-      ],
-      "risks": [
-        "12/13 雪邦 12 小时耐力赛 22:05 结束，真实会合时间可能推迟至 23:00–23:45，凌晨抵怡保仅为估算",
-        "22:00 后非住客在酒店大堂长时间候车建议礼貌提前联系酒店 WhatsApp (+60 16-339 6132) 或消费一杯饮品"
-      ],
-      "conflicts": [],
-      "photos": [
-        {
-          "src": "./images/one-world-hotel-01.jpg",
-          "caption": "万达广场（1 Utama）中庭实景，与 One World Hotel 室内直连；夜间会合建议在酒店照明充足、有人值守的正门大堂车道等候。",
-          "role": "scene",
-          "author": "Wiki Farazi",
-          "license": "CC0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_Utama_-_Oval.jpg",
-          "sourceDate": "2021-11-28",
-          "isHistoric": false
-        }
-      ],
-      "evidence": [
-        {
-          "fact": "One World Hotel official Contact & Location page (acquired 2026-12-07): First Avenue, Bandar Utama City Centre, 47800 Petaling Jaya, Selangor, Malaysia; Tel +60 3-7681 1111, WhatsApp +60 16-339 6132, enquiry@oneworldhotel.com.my.",
-          "url": "https://www.oneworldhotel.com.my/contact-location/",
-          "sourceType": "guide",
-          "publishedDate": "",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "One World Hotel official website & virtual tour confirm 5-star hotel with 452 rooms, dedicated Porte-Cochère, Main Lobby, and Concierge directly adjoined to 1 Utama Shopping Centre.",
-          "url": "https://www.actsugi.com/OneWorldHotelPetalingJaya/",
-          "sourceType": "guide",
-          "publishedDate": "",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "mrt.com.my & klia2.info confirm Bandar Utama MRT Entrance B connects directly via covered pedestrian link bridge (through 1 Utama E) to One World Hotel and 1 Utama Shopping Centre.",
-          "url": "https://www.klia2.info/rail/mrt-sbk/bandar-utama-mrt-station",
-          "sourceType": "guide",
-          "publishedDate": "2019-01-29",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        },
-        {
-          "fact": "Preferred Hotels & Resorts official listing confirms One World Hotel location at First Avenue, Bandar Utama City Centre, Petaling Jaya, Selangor.",
-          "url": "https://meetings.preferredhotels.com/hotels/malaysia/one-world-hotel",
-          "sourceType": "guide",
-          "publishedDate": "",
-          "queriedDate": "2026-12-09",
-          "confidence": "verified_30d"
-        }
-      ],
-      "verificationStatus": "needs_confirmation",
-      "lastVerified": "2026-12-09",
-      "isMainline": true
     },
     "breakfast-near-home": {
       "id": "breakfast-near-home",
@@ -3012,7 +2818,7 @@
       "durationHint": "35 分钟",
       "verdict": "乳白浓郁、加花雕酒与淡奶提鲜的暖胃鱼头米——因周一休市信息存在冲突，最稳妥是周二买完花生糖顺路去吃！",
       "summary": "怡保人私藏的炸鱼头/鱼片米粉名档，以浓郁奶白鱼骨汤底配上炸石斑/松鱼肉、咸菜、番茄与滑溜粗米粉著称。",
-      "story": "这就是多 Agent 独立复核救下的又一次扑空风险：**体育馆食阁 43 号档的辉记鱼头米**，Google Maps 2026 年 11 月记录显示「周四公休、周一营业」，但多位怡保本地华文美食博主实拍又提到「周一公休」！\n\n面对来源冲突，我们的处理原则非常干脆：**周一绝不拿它赌午餐**（周一吃稳开的乐会居）；而**周二（12/15）两方来源 100% 确认营业（07:30–16:00）**，买完明裕花生糖正好 12:15 杀去吃一碗热腾腾的鱼头米！如果周一实在想吃，也可以打车去市区室内有冷气的**辉记鱼头米市区店（Restoran Hui Ji, 28 Jalan Seenivasagam）**，出发前致电 `+60 16-838 9558`（体育馆）或 `+60 12-519 8083`（市区）一秒确认。",
+      "story": "这就是多 Agent 独立复核救下的又一次扑空风险：**体育馆食阁 43 号档的辉记鱼头米**，Google Maps 2026 年 11 月记录显示「周四公休、周一营业」，但多位怡保本地华文美食博主实拍又提到「周一公休」！\n\n面对来源冲突，我们的处理原则非常干脆：**周一绝不拿它赌午餐**（周一吃稳开的乐会居）；而**周二（12/15）两方常规营业资料均支持营业（07:30–16:00）**，买完明裕花生糖正好 12:15 杀去吃一碗热腾腾的鱼头米！如果周一实在想吃，也可以打车去市区室内有冷气的**辉记鱼头米市区店（Restoran Hui Ji, 28 Jalan Seenivasagam）**，出发前致电 `+60 16-838 9558`（体育馆）或 `+60 12-519 8083`（市区）一秒确认。",
       "trivia": [],
       "highlights": [
         "浓白奶香鱼骨汤底，酸咸开胃的咸菜与番茄完美去腥",
@@ -4405,7 +4211,7 @@
       "address": "50, Jalan Peh Kee Koh, Taman Kampar, 31650 Ipoh, Perak（兵如港旁）",
       "googleMapsQuery": "Ming Yue Confectionery 50 Jalan Peh Kee Koh Ipoh",
       "phone": "+60 5-255 4128",
-      "hours": "每日 09:30–18:30（实核周一及周二均正常营业！招牌花生糖常于 11:30 后出炉）",
+      "hours": "常规资料列 09:30–18:30，周一休市说法存在冲突；本次放在周二，花生糖通常 11:30 前后出炉。",
       "targetDayLabel": "12/15（周二）",
       "targetDayStatus": "open",
       "statusNote": "关键规则：只收现金！建议 11:00–11:15 到场排队；按每人限购 1 kg（约 2–3 包）打底，备足 2 kg 现金约 RM 80–90",
@@ -4413,7 +4219,7 @@
       "durationHint": "排队 + 买货 40–90 分钟（因下午闲真别墅取消，今日时间充裕！）",
       "verdict": "一咬即化、芝麻与炒花生香气在嘴里炸开的怡保天花板手信！也是 ViuTV《走佬去马拉》真正在怡保探访的神店——只收现金，千万别空手走！",
       "summary": "兵如港旁隐蔽老店，三代手工现炒现切芝麻花生糖（Kacang Tumbuk / 贡糖酥感），酥脆不粘牙，全马吃货排队也要抢的头号手信。",
-      "story": "如果怡保只能带走一样可以合法过中国海关、让亲友吃完追着问链接的手信，**明裕花生糖**没有对手。它和市面上那种硬到硌牙、满嘴麦芽糖浆的普通花生糖完全是两种物种——明裕把炒到恰到好处的去衣花生碎与大量白芝麻用极薄一层脆糖轻拢成型，切开时还带着炉火余温，放进嘴里轻轻一抿就「嚓」地化开，满口都是焦香坚果与芝麻的纯正油脂香，甜度极克制、完全不粘牙！\n\n**帮你把网上最混乱的 4 个冲突点一次核实清楚**：\n1. **周二开不开？** 100% 开！经 Google Maps（2026-11）、官方 FB 专页与 Agent 4 独立核查，明裕**每日 09:30–18:30 营业**（除农历新年等大节外周一二均开）。\n2. **几点出炉排队？** 09:30 起先卖加央角/老婆饼/萨其马，最抢手的**手工花生糖通常在 11:30 前后出炉**！排队常分「糕饼队」和「花生糖专队」，建议 **11:00–11:15** 到场，先向前面排队阿嫂确认站对花生糖那条队（平日一般排 30–60 分钟；今天下午闲真别墅 14:00 闭场，反倒让你毫无赶场焦虑！）。\n3. **限购几公斤？** 店内贴有「每人每次排队限购 1 kg（约 2–3 包）」告示，但近期部分淡季游记也能买到 2 kg——按 **1 kg 保底、带够 2 kg 现金（~RM 85–90）**准备最从容。\n4. **支付方式与备胎**：**严格只收现金（Cash Only）**，且高峰期电话 `+60 5-255 4128` 几乎无人接听。万一当天真碰上突发停炉或队排到绝望，立刻切市区靠谱 Plan B：**新荣辉花生糖（Sin Weng Fai, 69 Jalan Yau Tet Shin，10:00 即出第一炉）**！",
+      "story": "如果怡保只能带走一样可以合法过中国海关、让亲友吃完追着问链接的手信，**明裕花生糖**没有对手。它和市面上那种硬到硌牙、满嘴麦芽糖浆的普通花生糖完全是两种物种——明裕把炒到恰到好处的去衣花生碎与大量白芝麻用极薄一层脆糖轻拢成型，切开时还带着炉火余温，放进嘴里轻轻一抿就「嚓」地化开，满口都是焦香坚果与芝麻的纯正油脂香，甜度极克制、完全不粘牙！\n\n**帮你把网上最混乱的 4 个冲突点一次核实清楚**：\n1. **周二开不开？** 常规资料支持周二营业（09:30–18:30），但周一是否公休存在不同记录，且当日临时休店不可保证。\n2. **几点出炉排队？** 09:30 起先卖加央角/老婆饼/萨其马，最抢手的**手工花生糖通常在 11:30 前后出炉**！排队常分「糕饼队」和「花生糖专队」，建议 **11:00–11:15** 到场，先向前面排队阿嫂确认站对花生糖那条队（平日一般排 30–60 分钟；今天下午闲真别墅 14:00 闭场，反倒让你毫无赶场焦虑！）。\n3. **限购几公斤？** 店内贴有「每人每次排队限购 1 kg（约 2–3 包）」告示，但近期部分淡季游记也能买到 2 kg——按 **1 kg 保底、带够 2 kg 现金（~RM 85–90）**准备最从容。\n4. **支付方式与备胎**：**严格只收现金（Cash Only）**，且高峰期电话 `+60 5-255 4128` 几乎无人接听。万一当天真碰上突发停炉或队排到绝望，立刻切市区靠谱 Plan B：**新荣辉花生糖（Sin Weng Fai, 69 Jalan Yau Tet Shin，出炉以当天实际情况为准）**！",
       "trivia": [],
       "highlights": [
         "ViuTV《走佬去马拉》实访真同款，酥脆化口、不甜不粘牙",
@@ -4440,7 +4246,7 @@
         "未带现金寸步难行；旺季可能临时限购 1 kg 或提前售罄，备好新荣辉 Plan B"
       ],
       "conflicts": [
-        "【交叉审计裁决】多源确认周一与周二均营业（09:30–18:30）且只收现金；每人限购 1kg 告示与 2kg 游记反馈并存，按 1kg 保底、备足 2kg 现金最稳。"
+        "不同资料对周一公休有冲突，周二是保守选择。1kg 限购告示与 2kg 游记反馈并存，现金按实际需求准备，现场规则为准。"
       ],
       "photos": [
         {
@@ -4598,6 +4404,14 @@
         }
       ],
       "evidence": [
+        {
+          "fact": "2026-12-09 晚间再次查看官方日历，12/15 11:00 FULL、14:00 CLOSED、15:30 CLOSED；维持何人可主线，未预订闲真。",
+          "url": "https://www.ipohworld.org/booking/",
+          "sourceType": "booking_portal",
+          "publishedDate": "2026-12-09",
+          "queriedDate": "2026-12-09",
+          "confidence": "official_active"
+        },
         {
           "fact": "【2026-12-09 内置浏览器直查官网预约日历】2026-12-15（周二）11:00 FULL（已满），14:00 CLOSED（关闭），15:30 CLOSED（关闭）；预约需带确认邮件与入门密码 PIN。",
           "url": "https://www.ipohworld.org/booking/",
@@ -5255,19 +5069,19 @@
       "address": "Terminal Meru Raya (Amanjaya) → KLIA T1 → KLIA T2 (klia2 Level 1 Transportation Hub)",
       "googleMapsQuery": "Terminal Meru Raya Ipoh",
       "officialUrl": "https://www.busonlineticket.com/booking/ipoh-to-klia2-bus-tickets",
-      "hours": "2026-12-09 实时查得 12/16 早班直达 KLIA2：YoYo 06:00 (10座) / Sri Maju 06:30 (26座) / YoYo 07:00 (10座) / YoYo 08:00 (仅剩 8 座!!)",
+      "hours": "12/9 上午查询记录：12/16 YoYo 06:00、07:00、08:00；Sri Maju 06:30。以当前购票页实际班次为准，不保证余位。",
       "targetDayLabel": "12/16（周三）",
       "targetDayStatus": "needs_confirmation",
-      "statusNote": "🔴 尚未购票！禁止显示绿色安全！实查 12/16 YoYo 08:00 直达 KLIA2 票价 RM 55、仅剩 8 座，且 08:30 Aerobus 实为终到 KL Sentral（绝勿买错！）",
+      "statusNote": "未收到购票确认。12/9 上午快照 08:00 YoYo 曾显示 RM55 / 8 座；当前库存须重新查询，终点选 KLIA2。",
       "priceRange": "YoYo Express RM 55.00（官网偶有特惠约 RM 40–53）｜Sri Maju RM 45.00",
       "durationHint": "实测工作日真实车程 3.5–4.5 小时（先停 KLIA T1，约 +15 分钟后终到 KLIA T2！）",
-      "verdict": "返程命脉红线！请立刻锁死 12/16 08:00（或 07:00）YoYo 直达 KLIA2 车票——实查仅剩 8 座，且千万避开终点为 KL Sentral 的 08:30 Aerobus 陷阱！",
+      "verdict": "首选 08:00 或更早的直达 KLIA2 班次；必须实际出票并核对终点，不能把历史余票当作当前库存。",
       "summary": "由美露巴士总站直发吉隆坡国际机场 T1 与 T2 的 1+2 宽座大巴。必须锚定 13:20 前抵达 KLIA T2（距 16:20 起飞留足 3 小时）。",
-      "story": "这是整个四天旅程里唯一不能有半点侥幸的「生命红线」——2026 年 12 月 9 日，我们的内置浏览器直接冲进 BusOnlineTicket 查验了 **2026 年 12 月 16 日（周三）** 的真实班次与实时余票，帮你揪出了 **4 个极度致命的实操情报**：\n\n1. **首选 08:00 YoYo Express 仅剩 8 个座位！**（票价 RM 55，1+2 宽敞商务座）。实测怡保到 KLIA2 约 254 公里，正常工作日真实车程是 **3.5–4.5 小时**（绝不能拿过时攻略里的 2.5 小时瞎猜！）。08:00 发车预计 **11:30–12:30 抵达 KLIA T2**，比 13:20 硬红线整整提前 50–110 分钟，稳如泰山！更早的 **07:00 YoYo（10 座）** 或 **06:30 Sri Maju（RM 45，26 座）** 同样超安全。\n2. **超级购票陷阱警告**：BusOnlineTicket 搜索「Ipoh → KLIA2」时，会把终点是 **KL Sentral** 的班次混在同一列表里！页面上看到的 **08:30 Aerobus（RM 30）** 和 **08:00 Plusliner（RM 19.60）根本不到 KLIA2，只到 KL Sentral！** 买票付款前一定死盯目的地写着 **`KLIA2 Transportation Hub` / `KLIA 2`**！\n3. **为什么直接否决 09:00 及之后班次？** YoYo 09:00 发车按 3.5–4.5 小时算要 **12:30–13:30+** 才能到 T2，南北大道稍微来场暴雨或小追尾直接干到 14:00 以后，极其危险！\n4. **车上别下错航站楼**：YoYo 巴士南下顺序是 **先停 KLIA T1，再开约 15 分钟终到 KLIA T2（klia2 Level 1）**——看到 T1 站牌时千万稳住别下车，坐到终点 T2！",
+      "story": "这是整个四天旅程里唯一不能有半点侥幸的「生命红线」——2026 年 12 月 9 日，我们的内置浏览器直接冲进 BusOnlineTicket 查验了 **2026 年 12 月 16 日（周三）** 的当时的班次与余票（仅为 12/9 上午快照，当前余票变动请重查），帮你揪出了 **4 个极度致命的实操情报**：\n\n1. **首选 08:00 YoYo Express，12/9 上午曾显示 8 个座位。**（票价 RM 55，1+2 宽敞商务座）。实测怡保到 KLIA2 约 254 公里，正常工作日真实车程是 **3.5–4.5 小时**（绝不能拿过时攻略里的 2.5 小时瞎猜！）。08:00 发车预计 **11:30–12:30 抵达 KLIA T2**，比 13:20 硬红线整整提前 50–110 分钟，仍需防堵车和天气延误。更早的 **07:00 YoYo（10 座）** 或 **06:30 Sri Maju（RM 45，26 座）** 也可重新查询作为备选。\n2. **超级购票陷阱警告**：BusOnlineTicket 搜索「Ipoh → KLIA2」时，会把终点是 **KL Sentral** 的班次混在同一列表里！页面上看到的 **08:30 Aerobus（RM 30）** 和 **08:00 Plusliner（RM 19.60）根本不到 KLIA2，只到 KL Sentral！** 买票付款前一定死盯目的地写着 **`KLIA2 Transportation Hub` / `KLIA 2`**！\n3. **为什么直接否决 09:00 及之后班次？** YoYo 09:00 发车按 3.5–4.5 小时算要 **12:30–13:30+** 才能到 T2，南北大道稍微来场暴雨或小追尾直接干到 14:00 以后，极其危险！\n4. **车上别下错航站楼**：YoYo 巴士南下顺序是 **先停 KLIA T1，再开约 15 分钟终到 KLIA T2（klia2 Level 1）**——看到 T1 站牌时千万稳住别下车，坐到终点 T2！",
       "trivia": [],
       "highlights": [
-        "2026-12-09 实时票务证据：12/16 08:00 YoYo Express RM 55（仅余 8 座，直达 KLIA2）",
-        "更早保底直达：06:30 Sri Maju（RM 45，26 座）｜07:00 YoYo（RM 55，10 座）",
+        "12/9 上午快照：12/16 08:00 YoYo Express 曾显示 RM55 / 8 座（直达 KLIA2）；库存请重新查询。",
+        "更早候选：06:30 Sri Maju / 07:00 YoYo，实际班次和余位以预订时为准。",
         "硬目标：最迟 13:20 抵达 KLIA T2（16:20 起飞前 3 小时），09:00 班次风险过高不建议"
       ],
       "orderingTips": [],
@@ -5280,7 +5094,7 @@
         "点对点直达 KLIA T2 底层，免去拖大箱子中途换乘，1+2 座椅宽大可补觉"
       ],
       "cons": [
-        "目前尚未购票且 08:00 仅剩 8 座；受南北大道交通及天气影响需留足 4 小时车程预算"
+        "尚未收到购票确认，实时余位未知；受路况及天气影响应保留充足缓冲。"
       ],
       "risks": [
         "当前未出票，严禁视为已确认绿色安全状态！",
@@ -5288,7 +5102,7 @@
         "巴士先经停 KLIA T1，严禁提前误下"
       ],
       "conflicts": [
-        "【交叉审计裁决】BusOnlineTicket 同页搜索结果混杂终到 KL Sentral 的 08:30 Aerobus 与 08:00 Plusliner，下单务必核对终点为 KLIA2（YoYo 08:00 仅余 8 座、RM 55）。"
+        "此前查询发现搜索列表混入终到 KL Sentral 的班次，付款前务必核对 KLIA2。"
       ],
       "photos": [
         {
@@ -5758,9 +5572,174 @@
       "verificationStatus": "official_active",
       "lastVerified": "2026-12-09",
       "isMainline": true
+    },
+    "klia-t2-luggage": {
+      "category": "transport",
+      "dayIds": [
+        "day0"
+      ],
+      "targetDayLabel": "12/13（周日）",
+      "targetDayStatus": "open",
+      "verificationStatus": "official_active",
+      "lastVerified": "2026-12-09",
+      "isMainline": true,
+      "trivia": [],
+      "highlights": [],
+      "orderingTips": [],
+      "practicalTips": [
+        "保管凭证，确认取件方式；若无法寄存，随身携带或用可提前确认的替代寄存。"
+      ],
+      "pros": [],
+      "cons": [],
+      "risks": [],
+      "conflicts": [],
+      "photos": [],
+      "evidence": [
+        {
+          "fact": "Gateway@klia2 官方商户目录：L1-08 提供短期寄存，24 小时营业。",
+          "url": "https://www.gatewayklia2.com.my/directory/store.aspx?c=7&f=1&tid=12365",
+          "sourceType": "official",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "official_active"
+        }
+      ],
+      "id": "klia-t2-luggage",
+      "nameZh": "KLIA T2 行李寄存｜Baggage Solutions",
+      "nameLocal": "Baggage Solutions, Gateway@klia2 L1-08",
+      "area": "KLIA T2 Gateway L1",
+      "address": "Lot L1-08, Gateway@klia2, KLIA Terminal 2, Sepang, Malaysia",
+      "googleMapsQuery": "Baggage Solutions Gateway klia2 Level 1",
+      "officialUrl": "https://www.gatewayklia2.com.my/directory/store.aspx?c=7&f=1&tid=12365",
+      "hours": "商场官网列为 24 小时；到店确认当天收取与取回规则",
+      "statusNote": "官网列出短期寄存和 24 小时工作人员；未预约，现场确认尺寸与价格。",
+      "priceRange": "按件/24小时计价，以柜台现价为准",
+      "durationHint": "预留 15–30 分钟寄存或取回",
+      "verdict": "既然晚上折返机场，早上把箱子存 T2，白天轻装进城最省拖箱麻烦。",
+      "summary": "优先 Level 1 L1-08，与机场大巴交通枢纽同层。另有 Level 2 L2-136A。",
+      "story": "早上寄存时确认取件凭证、晚上取包时段与价格。护照、手机、现金、充电宝等随身，不存柜。晚上先领回箱子再去赛车场，避免散场后还得折返。"
+    },
+    "kl-sentral-airport-bus": {
+      "category": "transport",
+      "dayIds": [
+        "day0"
+      ],
+      "targetDayLabel": "12/13（周日）",
+      "targetDayStatus": "conditional",
+      "verificationStatus": "needs_confirmation",
+      "lastVerified": "2026-12-09",
+      "isMainline": true,
+      "trivia": [],
+      "highlights": [],
+      "orderingTips": [],
+      "practicalTips": [
+        "去程与回程不同方向；看 KL Sentral → KLIA 班次，确认停 T2。",
+        "若大巴延误明显，先联系朋友；快线仅为应急选择。"
+      ],
+      "pros": [],
+      "cons": [],
+      "risks": [],
+      "conflicts": [],
+      "photos": [],
+      "evidence": [
+        {
+          "fact": "Aerobus 运营商时刻表提供 KL Sentral 与 KLIA 双向查询；具体 12/13 返程班次、余位需另核。",
+          "url": "https://www.aerobus.com.my/bus-schedules",
+          "sourceType": "official",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "official_active"
+        }
+      ],
+      "id": "kl-sentral-airport-bus",
+      "nameZh": "KL Sentral → KLIA T2 回机场大巴",
+      "nameLocal": "KL Sentral Airport Bus (Aerobus / SkyBus)",
+      "area": "KL Sentral 底层巴士区",
+      "address": "KL Sentral Lower Ground Bus Terminal, Kuala Lumpur, Malaysia",
+      "googleMapsQuery": "KL Sentral Airport Bus Terminal",
+      "officialUrl": "https://www.aerobus.com.my/bus-schedules",
+      "hours": "按当日运营商售票时刻；目标 19:30–20:00 左右发车，不依赖末班",
+      "statusNote": "回程具体班次及余位待当日查询，目标直达 KLIA T2。",
+      "priceRange": "约 RM16 单程，实际以当日售票界面为准",
+      "durationHint": "车程约 60–90 分钟，另留候车和塞车缓冲",
+      "verdict": "先离开市区，争取 19:30–20:00 左右乘车，不要为了省时间赌末班。",
+      "summary": "先核对运营商日期、方向与终点 T2，尽早购买当晚目标车票。",
+      "story": "若要提前抵达赛车场，建议 19:00–19:30 结束晚餐/离开逛街区，尽量赶上 19:30 左右的班次，20:00 仅是计划目标而非已核实班次。到机场还要取包、候车/打车，周日晚高峰和赛事交通可能拖慢。"
+    },
+    "sepang-circuit": {
+      "category": "transport",
+      "dayIds": [
+        "day0"
+      ],
+      "targetDayLabel": "12/13（周日）",
+      "targetDayStatus": "conditional",
+      "verificationStatus": "needs_confirmation",
+      "lastVerified": "2026-12-09",
+      "isMainline": true,
+      "trivia": [],
+      "highlights": [
+        "提前半小时至一小时到约定公共点（视实际散场调整）",
+        "免费赛事接驳仅在当日确认后采用，否则 Grab",
+        "行李先取回，保留机场公共候车备选"
+      ],
+      "orderingTips": [],
+      "practicalTips": [
+        "Ask: Is there a shuttle from KLIA Terminal 2 to Sepang International Circuit tonight? Which bay, last departure, and do I need a race ticket?",
+        "到场前确认朋友停车区、出口和可进出公共接车点，手机保持电量。",
+        "赛事接驳≠机场 T1/T2 免费接驳；T1与T2不能当作步行相连的航站楼。"
+      ],
+      "pros": [],
+      "cons": [],
+      "risks": [
+        "赛事时刻为暂定；不保证几点散场",
+        "未经确认不得把 Welcome Centre 当作固定会合点",
+        "注意夜间交通、临时管制及无票进入限制"
+      ],
+      "conflicts": [],
+      "photos": [],
+      "evidence": [
+        {
+          "fact": "赛事售票页列 12 月 11–13 日活动。",
+          "url": "https://myticket.asia/events/12-hours-of-sepang/",
+          "sourceType": "booking_portal",
+          "publishedDate": "",
+          "queriedDate": "2026-12-09",
+          "confidence": "official_active"
+        },
+        {
+          "fact": "10 月 28 日版暂定赛事时刻表：12/13 22:05 冲线、22:15 颁奖，主办方可调整。",
+          "url": "https://file.51gt3.com/rac/article/202611/0a032318a0fe4a65be9c421bfc01d7ed.pdf#page=2",
+          "sourceType": "guide",
+          "publishedDate": "2026-10-28",
+          "queriedDate": "2026-12-09",
+          "confidence": "verified_30d"
+        }
+      ],
+      "id": "sepang-circuit",
+      "nameZh": "雪邦国际赛车场｜赛后与朋友会合",
+      "nameLocal": "Sepang International Circuit (SIC)",
+      "area": "雪邦 · 赛车场",
+      "address": "Sepang International Circuit, Sepang, Selangor, Malaysia",
+      "googleMapsQuery": "Sepang International Circuit Welcome Centre",
+      "officialUrl": "https://myticket.asia/events/12-hours-of-sepang/",
+      "hours": "12/13 暂定比赛 10:03–22:05，22:15 颁奖；夜间接客区与无票进入规则待确认",
+      "statusNote": "比赛有暂定赛程，但实际散场时间、公共集合区、免费接驳车未确认。",
+      "priceRange": "Grab 价格随需求变化；赛事接驳是否免费、是否需票均待确认",
+      "durationHint": "机场出发车程及等待受管制影响；计划 21:30–21:50 抵达，允许弹性",
+      "verdict": "优先提前到朋友确认的公开、有人有照明的集合点；不要让司机临时决定你在哪等。",
+      "summary": "先从 T2 取回行李。只有工作人员确认当晚免费接驳车由机场前往赛场且可乘坐才使用，否则从机场正规电召车区预约 Grab。Welcome Centre 仅作导航候选，不是已确认接客点。",
+      "story": "暂定赛程显示 22:05 冲线、22:15 颁奖；实际可能推迟。先让朋友确认停车区与出口及公众可到达的位置。T2 L1 Transportation Hub 是可询问赛事接驳的交通枢纽，但不能把此前其他赛事接驳车的站点当成 12/13 的已确认站点。若无票不能进入、现场交通限制或接驳停运，不在偏僻路口等车；改为双方明确定好的 T2 到达厅公共集合处。"
     }
   },
   "changelog": [
+    {
+      "date": "2026-12-09",
+      "placeId": "han-chin-pet-soo",
+      "originalPlan": "12/15 何人可博物馆主场、闲真别墅外观。",
+      "updatedPlan": "晚间复核预约官网并维持主线；花生糖、辉记与巴士库存的表述改为有时效性的常规情况或历史快照。",
+      "reason": "12/15 闲真仍为 11:00 FULL，14:00/15:30 CLOSED；具体交通余位需在订票页重查。",
+      "sourceUrl": "https://www.ipohworld.org/booking/"
+    },
     {
       "date": "2026-12-09",
       "placeId": "han-chin-pet-soo",
@@ -5776,14 +5755,6 @@
       "updatedPlan": "① 地址勘误为 No. 1, Persiaran Meru Raya 5（非 1 号，严禁去 Medan Kidd）；② 提前至 06:35–06:50 出门（07:15 抵站）；③ 强推立即购票 08:00 YoYo Express（RM 55，仅剩 8 座），严警同页 08:30 Aerobus 实为终到 KL Sentral 而非 KLIA2！",
       "reason": "BusOnlineTicket 2026-12-09 实时核查显示 YoYo 要求发车前 ≥45 分钟换登车牌、仅剩 8 座，且无 08:30 直达 KLIA2 班次。",
       "sourceUrl": "https://www.busonlineticket.com/booking/ipoh-to-klia2-bus-tickets"
-    },
-    {
-      "date": "2026-12-09",
-      "placeId": "one-world-hotel",
-      "originalPlan": "Day 0 晚 19:30–21:00 取包搭 MRT 赴 Bandar Utama，预计 22:00 后在 One World Hotel 会合。",
-      "updatedPlan": "锁定 20:45–21:15 从 KL Sentral 出发，务必 22:00 前通过 Bandar Utama MRT Entrance B 室内走廊进入酒店大堂；并预警实际接车时间可能延至 23:00–23:45。",
-      "reason": "① 1 Utama 商场周日 22:00 关门且 Bandar Utama MRT 无地面出口；② 核实 12/13 恰逢雪邦 12 小时耐力赛（22:05 冲线）。",
-      "sourceUrl": "https://myrapid.com.my/"
     },
     {
       "date": "2026-12-09",
@@ -5821,15 +5792,22 @@
       "id": "unv-day3-bus",
       "placeId": "bus-ipoh-klia2",
       "title": "12/16 返程直达 KLIA T2 车票尚未购票",
-      "reason": "2026-12-09 实查 YoYo 08:00 仅余 8 座，余票随时变动，未实际下单前不可判为安全。",
+      "reason": "12/9 上午曾查到 08:00 YoYo 8 座，目前未重新核对具体库存，也未收到购票确认。",
       "howToConfirm": "立即打开 BusOnlineTicket 或 YoYo 官网锁定 08:00（或 07:00）直达 KLIA2 车票，或改订 ETS EP9123。"
     },
     {
       "id": "unv-day0-pickup",
-      "placeId": "one-world-hotel",
-      "title": "12/13 雪邦赛后夜间接人路线、具体时间与酒店大堂 22:00 后非住客候车政策",
-      "reason": "雪邦 12 小时耐力赛 22:05 冲线，司机路线与是否同意 One World Hotel 接人尚未落实；22:00 后 1 Utama 室内通道状态无官方书面公告。",
-      "howToConfirm": "行前与朋友/司机书面敲定单一集合点；22:00 前进酒店大堂，或经 One World Hotel WhatsApp (+60 16-339 6132) 礼貌致意。"
+      "placeId": "sepang-circuit",
+      "title": "12/13 雪邦赛场会合点与实际散场时间",
+      "reason": "暂定赛程 22:05 冲线；尚未确认公共接车区、入口限制及朋友车辆停车位置。",
+      "howToConfirm": "朋友确认具体公共集合点及停车区；如不能安全抵达，和司机确认 T2 的具体公共接人点。"
+    },
+    {
+      "id": "unv-day0-shuttle",
+      "placeId": "sepang-circuit",
+      "title": "12/13 赛事免费机场接驳、方向、站位、末班及乘车资格",
+      "reason": "未找到本场耐力赛明确的免费机场接驳公告，不套用其他赛事或机场航站楼间接驳资料。",
+      "howToConfirm": "抵达 T2 L1 交通枢纽询问赛事工作人员；如无确认，使用 Grab 或双方确认的机场接车备选。"
     },
     {
       "id": "unv-sin-kar-seng",
@@ -5889,11 +5867,6 @@
       "label": "外交部全球领事保护与服务应急热线",
       "number": "+86-10-12308",
       "note": "24 小时中文领保热线"
-    },
-    {
-      "label": "One World Hotel 礼宾部（Bandar Utama）",
-      "number": "+60 3-7681 1111",
-      "note": "WhatsApp: +60 16-339 6132（Day 0 夜间候车联系）"
     },
     {
       "label": "KL Sentral Dr. Locker 驻点值守",
