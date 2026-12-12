@@ -1,0 +1,285 @@
+{
+  "klia-t2": {
+    "lat": 2.742851,
+    "lng": 101.6864175,
+    "source": "https://www.openstreetmap.org/way/1033454787",
+    "note": "T2 主楼建筑位置"
+  },
+  "klia-bus-klsentral": {
+    "lat": 2.74532,
+    "lng": 101.68465,
+    "source": "https://mapcarta.com/W1033454785",
+    "note": "定位为机场大巴上车端"
+  },
+  "klia-ekspres": {
+    "lat": 2.742851,
+    "lng": 101.6864175,
+    "source": "https://www.kliaekspres.com/",
+    "note": "定位为机场 T2 主楼，站台请按楼层指引"
+  },
+  "kl-sentral-luggage": {
+    "lat": 3.13368,
+    "lng": 101.68686,
+    "source": "https://mapcarta.com/N1993254005",
+    "note": "定位为 KL Sentral 大楼，柜位另见详情"
+  },
+  "pasar-seni-area": {
+    "lat": 3.1445997,
+    "lng": 101.6955316,
+    "source": "https://www.openstreetmap.org/node/7822870233"
+  },
+  "petaling-street": {
+    "lat": 3.1434705,
+    "lng": 101.6977375,
+    "source": "https://www.openstreetmap.org/way/446256442",
+    "note": "街区位置"
+  },
+  "kwai-chai-hong": {
+    "lat": 3.1416091,
+    "lng": 101.6977314,
+    "source": "https://www.openstreetmap.org/way/801320516"
+  },
+  "ho-kow-hainam": {
+    "lat": 3.1413488,
+    "lng": 101.6976799,
+    "source": "https://www.openstreetmap.org/node/5441907821"
+  },
+  "lai-foong-lala": {
+    "lat": 3.1446,
+    "lng": 101.6987,
+    "source": "https://www.melayualamat.com/en/99-jalan-sultan-city-centre-50000-kuala-lumpur-wilayah-persekutuan-malaysia",
+    "note": "99 Jalan Sultan 地址参考点"
+  },
+  "bukit-bintang-trx": {
+    "lat": 3.1425382,
+    "lng": 101.7180795,
+    "source": "https://www.openstreetmap.org/way/863227716",
+    "note": "此条标 The Exchange TRX"
+  },
+  "kl-dayuse-rest": {
+    "lat": 3.1440108,
+    "lng": 101.695612,
+    "source": "https://www.openstreetmap.org/node/4238799691",
+    "note": "此条标 Travelodge City Centre"
+  },
+  "capsule-transit-t2": {
+    "lat": 2.74532,
+    "lng": 101.68465,
+    "source": "https://capsuletransit.com/klia-2/landside",
+    "note": "定位为巴士枢纽旁，店铺在 Gateway@klia2 L1"
+  },
+  "klia-t2-transport-hub": {
+    "lat": 2.74532,
+    "lng": 101.68465,
+    "source": "https://mapcarta.com/W1033454785",
+    "note": "L1 巴士枢纽建筑位置"
+  },
+  "yik-see-ho-bkt": {
+    "lat": 3.13594,
+    "lng": 101.71383,
+    "source": "https://www.makanmana.com.my/spot/yik-see-ho-bak-kut-teh-pudu/"
+  },
+  "duriyen-garden": {
+    "lat": 3.145555,
+    "lng": 101.707205,
+    "source": "https://malaysia-streets.openalfa.com/streets/tengkat-tong-shin-bukit-bintang-kuala-lumpur",
+    "note": "按 11 Tengkat Tong Shin 门牌定位，实际门店请先确认"
+  },
+  "breakfast-near-home": {
+    "lat": 4.55546,
+    "lng": 101.114,
+    "source": "https://www.findglocal.com/MY/Ipoh/500950296432417/怡樂茶铺-Yee-Lok-Kopitiam",
+    "note": "此条标 Yee Lok 怡乐茶铺"
+  },
+  "tasik-cermin": {
+    "lat": 4.5589503,
+    "lng": 101.1204432,
+    "source": "https://www.openstreetmap.org/way/696105994",
+    "note": "湖区位置，入园请用地点详情导航"
+  },
+  "kek-lok-tong": {
+    "lat": 4.5574384,
+    "lng": 101.129313,
+    "source": "https://www.openstreetmap.org/node/2431921189"
+  },
+  "sam-poh-tong": {
+    "lat": 4.5637378,
+    "lng": 101.1154155,
+    "source": "https://www.openstreetmap.org/node/2638098456"
+  },
+  "qing-xin-ling": {
+    "lat": 4.5618417,
+    "lng": 101.1233979,
+    "source": "https://www.openstreetmap.org/node/3918239850",
+    "note": "园区位置，请用最新入园导航"
+  },
+  "chang-jiang-kin-loong": {
+    "lat": 4.560182,
+    "lng": 101.1177799,
+    "source": "https://www.openstreetmap.org/node/11462603804"
+  },
+  "chang-jiang-people-park": {
+    "lat": 4.5894497,
+    "lng": 101.0959464,
+    "source": "https://www.openstreetmap.org/way/909948273",
+    "note": "此条标 Jalan Windsor 老洋房"
+  },
+  "lok-wee-kei": {
+    "lat": 4.5951491,
+    "lng": 101.0837208,
+    "source": "https://www.openstreetmap.org/node/14165466934"
+  },
+  "fai-kee-fish-head": {
+    "lat": 4.609101,
+    "lng": 101.104556,
+    "source": "https://hotelstation18.com.my/food-delights/100-food-hunt/",
+    "note": "此条标体育馆食阁"
+  },
+  "sin-eng-heong": {
+    "lat": 4.5948857,
+    "lng": 101.0847908,
+    "source": "https://www.openstreetmap.org/node/4936374442"
+  },
+  "funny-mountain-taufufah": {
+    "lat": 4.5949228,
+    "lng": 101.0843799,
+    "source": "https://www.openstreetmap.org/node/4819346021"
+  },
+  "concubine-lane": {
+    "lat": 4.5962037,
+    "lng": 101.0784056,
+    "source": "https://www.openstreetmap.org/way/506240329",
+    "note": "巷道位置"
+  },
+  "nam-heong-old-town": {
+    "lat": 4.5931858,
+    "lng": 101.0771239,
+    "source": "https://www.openstreetmap.org/node/4133879832"
+  },
+  "august-healing": {
+    "lat": 4.594703,
+    "lng": 101.083235,
+    "source": "https://wanderlog.com/place/details/1325083/august-healing"
+  },
+  "aun-kheng-lim": {
+    "lat": 4.59457,
+    "lng": 101.08331,
+    "source": "https://makansifu.com/venue/aun-kheng-lim"
+  },
+  "stadium-yoon-kee": {
+    "lat": 4.609101,
+    "lng": 101.104556,
+    "source": "https://www.waze.com/live-map/directions/my/perak/ipoh/perak-stadium-hawkers-centre?to=place.ChIJw39Us2jtyjERP-yLCGNW5L4",
+    "note": "体育馆食阁 #23，地图标食阁位置"
+  },
+  "sin-kar-seng": {
+    "lat": 4.628538,
+    "lng": 101.1268169,
+    "source": "https://makansifu.com/ms/venue/kah-seng-restaurant",
+    "note": "地图标 223 Jalan Bercham 店址，分店以当天确认"
+  },
+  "paloh-101": {
+    "lat": 4.5932659,
+    "lng": 101.0862725,
+    "source": "https://www.openstreetmap.org/way/1412477815"
+  },
+  "tong-sui-kai": {
+    "lat": 4.5957339,
+    "lng": 101.0872701,
+    "source": "https://www.openstreetmap.org/node/4348356590"
+  },
+  "yuen-wah-snow-beer": {
+    "lat": 4.5960676,
+    "lng": 101.0789658,
+    "source": "https://www.openstreetmap.org/node/6120600885"
+  },
+  "cu-mart-ipoh": {
+    "lat": 4.5932659,
+    "lng": 101.0862725,
+    "source": "https://www.openstreetmap.org/way/1412477815",
+    "note": "地图标 PALO 101 商场位置"
+  },
+  "xi-yang-cha-pu": {
+    "lat": 4.57647,
+    "lng": 101.12387,
+    "source": "https://www.foodpanda.my/restaurant/iz6o/xi-yang-kopitiam-xi-yang-cha-pu-taman-ipoh-jaya?opening_type=pickup"
+  },
+  "ming-court-dim-sum": {
+    "lat": 4.59703,
+    "lng": 101.08629,
+    "source": "https://www.openstreetmap.org/node/4360237791"
+  },
+  "ming-yue-peanut-candy": {
+    "lat": 4.5825041,
+    "lng": 101.0870871,
+    "source": "https://www.malaysianfoodie.com/2016/07/ming-yue-confectionery-ipoh-the-kaya-puff-heaven.html",
+    "note": "沿用店址坐标，营业时间以当天为准"
+  },
+  "han-chin-pet-soo": {
+    "lat": 4.5962611,
+    "lng": 101.0790011,
+    "source": "https://www.openstreetmap.org/node/6755503489"
+  },
+  "ho-yan-hor-museum": {
+    "lat": 4.59601,
+    "lng": 101.079,
+    "source": "https://malaysia.worldplaces.me/places-in-ipoh/30042218-ho-yan-hor-museum.html"
+  },
+  "go-chin-pomelo": {
+    "lat": 4.5961469,
+    "lng": 101.1442148,
+    "source": "https://www.openstreetmap.org/way/762435763",
+    "note": "园区位置"
+  },
+  "onn-kee-chicken": {
+    "lat": 4.59384,
+    "lng": 101.08389,
+    "source": "https://malaysia.worldplaces.me/chinese-restaurants-in-ipoh/50837346-onn-kee-restaurant.html"
+  },
+  "kellies-castle": {
+    "lat": 4.4745062,
+    "lng": 101.0877825,
+    "source": "https://www.openstreetmap.org/way/339101041"
+  },
+  "terminal-meru-raya": {
+    "lat": 4.6697198,
+    "lng": 101.0732883,
+    "source": "https://www.openstreetmap.org/way/505743992"
+  },
+  "bus-ipoh-klia2": {
+    "lat": 4.6697198,
+    "lng": 101.0732883,
+    "source": "https://www.openstreetmap.org/way/505743992",
+    "note": "定位为怡保美露巴士总站上车端"
+  },
+  "ets-ipoh-klsentral": {
+    "lat": 4.5970418,
+    "lng": 101.0735662,
+    "source": "https://www.openstreetmap.org/node/4348357795",
+    "note": "定位为怡保火车站上车端"
+  },
+  "airasia-t2-rules": {
+    "lat": 2.742851,
+    "lng": 101.6864175,
+    "source": "https://www.openstreetmap.org/way/1033454787",
+    "note": "定位为 T2 主楼，国际出发在 L3"
+  },
+  "kl-sentral-airport-bus": {
+    "lat": 3.13368,
+    "lng": 101.68686,
+    "source": "https://mapcarta.com/N1993254005",
+    "note": "KL Sentral 巴士站，请认 LG 楼层"
+  },
+  "klia-t2-luggage": {
+    "lat": 2.74532,
+    "lng": 101.68465,
+    "source": "https://www.gatewayklia2.com.my/directory/store.aspx?c=7&f=1&tid=12365",
+    "note": "定位为巴士枢纽旁，寄存在 Gateway@klia2 L1-08"
+  },
+  "sepang-circuit": {
+    "lat": 2.75997,
+    "lng": 101.7369154,
+    "source": "https://www.openstreetmap.org/way/144292569",
+    "note": "赛场位置，入场或接车请按指定入口"
+  }
+}

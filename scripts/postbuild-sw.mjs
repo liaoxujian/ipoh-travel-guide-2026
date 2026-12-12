@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -26,7 +27,8 @@ const precacheList = [
   ...builtAssets,
 ];
 
-const cacheTag = `ipoh-guide-v2-${(live.version || '2.0.0').replace(/[^a-zA-Z0-9.-]/g, '')}`;
+const assetHash = createHash('sha256').update(builtAssets.sort().join('\n')).digest('hex').slice(0, 10);
+const cacheTag = `ipoh-guide-v2-${(live.version || '2.0.0').replace(/[^a-zA-Z0-9.-]/g, '')}-${assetHash}`;
 
 const swCode = `/* Auto-generated Service Worker for Ipoh Travel Guide 2026 */
 const CORE_CACHE = '${cacheTag}';

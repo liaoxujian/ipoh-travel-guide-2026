@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
-import { Camera, Search } from 'lucide-react';
+import { Camera, List, Map, Search } from 'lucide-react';
 import type { LiveUpdatesData, PlaceCategory, PublicTripData } from '../types/trip';
+import { PlacesMapView } from './PlacesMapView';
 import { statusLabel } from './PlaceDetailSheet';
 
 interface PlacesDirectoryViewProps {
@@ -26,6 +27,7 @@ export const PlacesDirectoryView: React.FC<PlacesDirectoryViewProps> = ({
   live,
   onSelectPlace,
 }) => {
+  const [mapOpen, setMapOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [cat, setCat] = useState<'all' | PlaceCategory>('all');
   const [dayFilter, setDayFilter] = useState<'all' | 'day0' | 'day1' | 'day2' | 'day3' | 'risk'>('all');
@@ -66,10 +68,20 @@ export const PlacesDirectoryView: React.FC<PlacesDirectoryViewProps> = ({
           地点图鉴与快查
         </h1>
         <span className="tabular" style={{ fontSize: 12.5, color: 'var(--ink-muted)' }}>
-          共 {filtered.length} / {allList.length} 处
+          {mapOpen ? `共 ${allList.length} 条` : `共 ${filtered.length} / ${allList.length} 处`}
         </span>
       </div>
 
+      <div className="places-view-switch" aria-label="地点浏览方式">
+        <button type="button" className={`action-btn ${mapOpen ? 'outline' : 'primary'}`} aria-pressed={!mapOpen} onClick={() => setMapOpen(false)}>
+          <List size={16} aria-hidden="true" /> 地点列表
+        </button>
+        <button type="button" className={`action-btn ${mapOpen ? 'primary' : 'outline'}`} aria-pressed={mapOpen} onClick={() => setMapOpen(true)}>
+          <Map size={16} aria-hidden="true" /> 地图总览
+        </button>
+      </div>
+
+      {mapOpen ? <PlacesMapView places={allList} onSelectPlace={onSelectPlace} /> : <>
       {/* Instant Search */}
       <div className="search-box">
         <Search size={18} className="search-icon" />
@@ -177,6 +189,7 @@ export const PlacesDirectoryView: React.FC<PlacesDirectoryViewProps> = ({
           })}
         </div>
       )}
+      </>}
     </div>
   );
 };

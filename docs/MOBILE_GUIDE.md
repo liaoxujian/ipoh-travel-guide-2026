@@ -60,3 +60,13 @@
 
 ### 方式 C：使用 Codex Cloud / ChatGPT / Gemini 异地协作维护（可选）
 - 若您已授权 **Codex Cloud**（`chatgpt.com/codex`）连接本 GitHub 仓库，可在手机浏览器直接发起自然语言修改任务（例如“把 Day 1 晚餐改为安记并重新构建导出”），审阅 PR 差异后合并至 `main` 即自动触发部署（注：普通 ChatGPT 对话只连仓库未必具备写权限，请通过 Codex Cloud 任务或直接复制本助手首页「AI Markdown/JSON」粘贴给 AI 生成修改建议再经方式 A 更新）。
+
+## 地点图鉴的地图总览
+
+点「地图总览」可缩放和拖动地图。按「定位我」并允许定位后，地图显示蓝点及定位误差范围，附近列表按直线距离排列。离开地图页时停止定位。网站不向自己的服务器保存或发送定位坐标，移动地图视野时会向当前底图服务请求对应区域。
+
+地图默认在线加载 OpenStreetMap 瓦片。点地点卡的「导航」用谷歌地图打开既有地点链接。底图断网时，仍可查看已载入手册的地点资料。
+
+如需使用谷歌底图，开启 Google Maps JavaScript API 并配置绑定计费的浏览器密钥。限制 API 为 Maps JavaScript API，限制来源为 `https://liaoxujian.github.io/*`，在仓库 Settings → Secrets and variables → Actions → Variables 添加 `GOOGLE_MAPS_BROWSER_KEY`，重新部署 Pages。该密钥会嵌入网页，只能使用上述网站受限的公开浏览器密钥。Google 官方设置说明在 https://developers.google.com/maps/documentation/javascript/get-api-key 。
+
+新增地点时，给公共地点记录补充 `coords.lat` 和 `coords.lng` 即可自动进入地图。现有地点的人工核对坐标在 `data/place-map.json`，附出处。综合地点标注代表建筑或默认分店，私人住处坐标不纳入公开数据。

@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
+const mapsBrowserKey = process.env.VITE_GOOGLE_MAPS_BROWSER_KEY?.trim();
 const PUBLIC_FLIGHT_CODES = new Set(['AK129', 'AK122']);
 
 // Generic public-safe patterns + dynamically loaded local private values (so private literals never live in public source!)
@@ -66,8 +67,12 @@ for (const relDir of PUBLIC_SCAN_DIRS) {
   const fullDir = path.join(ROOT, relDir);
   for (const file of walk(fullDir)) {
     scannedCount++;
-    const text = fs.readFileSync(file, 'utf8');
     const rel = path.relative(ROOT, file);
+    const content = fs.readFileSync(file, 'utf8');
+    // Only the designated website-restricted Maps key may appear in compiled scripts.
+    const text = mapsBrowserKey && path.dirname(rel) === path.join('dist', 'assets') && rel.endsWith('.js')
+      ? content.replaceAll(mapsBrowserKey, '[public Maps browser key]')
+      : content;
     for (const pat of FORBIDDEN_PATTERNS) {
       if (pat.regex.test(text)) {
         findings.push({ file: rel, rule: pat.name });
