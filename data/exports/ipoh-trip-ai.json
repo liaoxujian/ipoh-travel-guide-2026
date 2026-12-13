@@ -1,6 +1,6 @@
 {
   "schema": "ipoh-travel-ai-handoff/v2",
-  "generatedAt": "2026-12-13T10:28:01.576Z",
+  "generatedAt": "2026-12-13T12:10:25.306Z",
   "version": "2.0.5",
   "timezone": "Asia/Kuala_Lumpur",
   "lastVerifiedAt": "2026-12-09 06:30 MYT",
@@ -147,6 +147,35 @@
         "detail": "回机场认准 KL Sentral Bus Station LG 层（朝露天停车场 & Jalan Tun Sambanthan 一侧）；回 KLIA T2 后按当日确认：司机若定在 T2 接则在 T2 公共处等候，朋友若定在雪邦赛场会合则取齐行李再赴其指定的公开接车点（两分支均待确认）。",
         "checklistKey": "confirm-day0-pickup"
       },
+      "actualStops": [
+        {
+          "id": "kl-gastrofest",
+          "name": "独立广场 KL GastroFest",
+          "note": "逛过一圈，没看到想吃的，所以没在那里吃。"
+        },
+        {
+          "id": "yik-see-ho-bkt",
+          "name": "驰名瓦煲肉骨茶（Yik See Ho）",
+          "note": "吃过，味道不错，份量偏小。",
+          "plannedBlockId": "d0-b5"
+        },
+        {
+          "id": "duriyen-garden",
+          "name": "榴心花园（Duriyen Garden · Tengkat Tong Shin 店）",
+          "note": "吃了榴莲。",
+          "plannedBlockId": "d0-b6"
+        },
+        {
+          "id": "pavilion-kuala-lumpur",
+          "name": "柏威年广场（Pavilion Kuala Lumpur）",
+          "note": "逛过。"
+        },
+        {
+          "id": "klcc",
+          "name": "KLCC 双子塔一带",
+          "note": "在双子塔周边逛过，没有登塔。"
+        }
+      ],
       "blocks": [
         {
           "id": "d0-b1",

@@ -48,6 +48,7 @@ const aiJson = {
     tagline: d.tagline,
     keyReminders: d.keyReminders,
     redlineBanner: d.redlineBanner || null,
+    actualStops: d.actualStops,
     blocks: d.blocks.map((b) => {
       const p = trip.places[b.placeId];
       const ov = p ? live.placeOverrides?.[p.id] : null;
@@ -120,6 +121,13 @@ for (const d of trip.days) {
     md.push(`> ⚠️ **${d.redlineBanner.title}**：${d.redlineBanner.detail}`);
   }
   md.push('');
+  if (d.actualStops?.length) {
+    md.push('### 实际到访', '');
+    d.actualStops.forEach((stop, index) => {
+      md.push(`- [x] ${index + 1}. ${stop.name} — ${stop.note}`);
+    });
+    md.push('', '### 原计划', '');
+  }
   for (const b of d.blocks) {
     const p = trip.places[b.placeId];
     const ov = p ? live.placeOverrides?.[p.id] : null;
@@ -210,7 +218,10 @@ const emergencyHtml = `<!doctype html>
     .map(
       (d) => `
     <h2>Day ${d.dayNumber}｜${esc(d.date)}（${esc(d.weekdayZh)}）· ${esc(d.city)}</h2>
-    <div class="small" style="margin-bottom:8px">${esc(d.tagline)}</div>
+    <div class="small" style="margin-bottom:8px">${esc(d.tagline)}</div>${d.actualStops?.length ? `
+    <div class="box"><h3>实际到访</h3><ol>
+      ${d.actualStops.map((stop) => `<li><strong>✓ ${esc(stop.name)}</strong> — ${esc(stop.note)}</li>`).join('\n')}
+    </ol></div><h3>原计划</h3>` : ''}
     ${d.redlineBanner ? `<div class="box ${d.redlineBanner.level === 'critical' ? 'red' : 'warn'}"><strong>${esc(d.redlineBanner.title)}</strong><br><span class="small" style="color:inherit">${esc(d.redlineBanner.detail)}</span></div>` : ''}
     ${d.blocks
       .map((b) => {

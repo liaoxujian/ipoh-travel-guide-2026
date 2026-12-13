@@ -60,6 +60,7 @@ export const DayItineraryView: React.FC<DayItineraryViewProps> = ({
   const [routeOpen, setRouteOpen] = useState(true);
   const day: DayPlan = trip.days.find((d) => d.id === selectedDayId) || trip.days[0];
   const isReturnBusBooked = !!userState.completedChecklist['book-day3-bus'];
+  const actualStops = day.actualStops ?? [];
 
   const handleCopy = async (text: string) => {
     const ok = await copyToClipboard(text);
@@ -107,6 +108,26 @@ export const DayItineraryView: React.FC<DayItineraryViewProps> = ({
       </div>
 
       <div className="section">
+        {actualStops.length > 0 && (
+          <section aria-labelledby="actual-stops-heading" style={{ marginBottom: 22 }}>
+            <h2 id="actual-stops-heading" className="section-title">实际到访</h2>
+            <ol role="list" style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+              {actualStops.map((stop, index) => (
+                <li key={stop.id} className="check-item">
+                  <CheckCircle2 size={20} color="var(--status-open)" style={{ flexShrink: 0 }} aria-hidden="true" />
+                  <div>
+                    <h3 className="stop-title">{index + 1}. {stop.name}</h3>
+                    <p className="stop-summary" style={{ marginBottom: 0 }}>{stop.note}</p>
+                  </div>
+                  <span className="status-tag open" style={{ marginLeft: 'auto' }}>已完成</span>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
+
+        {actualStops.length > 0 && <h2 className="section-title">原计划</h2>}
+
         {/* Redline Banner (Day 3 NEVER turns green unless return bus checklist item is explicitly confirmed!) */}
         {day.redlineBanner && (
           <div
@@ -207,7 +228,8 @@ export const DayItineraryView: React.FC<DayItineraryViewProps> = ({
         {/* Mainline Timeline Cards */}
         <div className="timeline-list">
           {day.blocks.map((block) => {
-            const bState = userState.blockStates[block.id] || 'default';
+            const recordedVisit = actualStops.some((stop) => stop.plannedBlockId === block.id);
+            const bState = recordedVisit ? 'done' : userState.blockStates[block.id] || 'default';
             const activePlaceId =
               bState === 'plan_b' && userState.activePlanBMap[block.id]
                 ? userState.activePlanBMap[block.id]
@@ -232,7 +254,9 @@ export const DayItineraryView: React.FC<DayItineraryViewProps> = ({
                     <Clock size={14} /> {block.timeWindow}
                   </div>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                    {bState === 'done' && <span className="status-tag open">已打卡</span>}
+                    {bState === 'done' && (
+                      <span className="status-tag open">{recordedVisit ? '见实际到访' : '已打卡'}</span>
+                    )}
                     {bState === 'skipped' && <span className="status-tag warn">已跳过</span>}
                     {bState === 'plan_b' && <span className="status-tag cobalt">已切备选</span>}
                     <span className={`status-tag ${badge.cls}`}>{badge.text}</span>
@@ -325,7 +349,8 @@ export const DayItineraryView: React.FC<DayItineraryViewProps> = ({
                             <button
                               key={altId}
                               className={`action-btn sm ${isChosen ? 'cobalt' : 'ghost'}`}
-                              onClick={() => onSetBlockState(block.id, 'plan_b', altId)}
+                            disabled={recordedVisit}
+                            onClick={() => onSetBlockState(block.id, 'plan_b', altId)}
                             >
                               切至：{altP.nameZh.split('（')[0].replace(/^Plan [BC]｜/, '')}
                             </button>
@@ -456,13 +481,15 @@ export const DayItineraryView: React.FC<DayItineraryViewProps> = ({
                     </button>
                     <button
                       className={`action-btn sm ${bState === 'done' ? 'cobalt' : 'ghost'}`}
+                      disabled={recordedVisit}
                       onClick={() => onSetBlockState(block.id, bState === 'done' ? 'default' : 'done')}
                       title="标记已去"
                     >
-                      <CheckCircle2 size={13} /> {bState === 'done' ? '已去' : '完成'}
+                      {!recordedVisit && <CheckCircle2 size={13} />} {bState === 'done' ? '已去' : '完成'}
                     </button>
                     <button
                       className="action-btn ghost sm"
+                      disabled={recordedVisit}
                       onClick={() => onSetBlockState(block.id, bState === 'skipped' ? 'default' : 'skipped')}
                       title="现场跳过"
                     >

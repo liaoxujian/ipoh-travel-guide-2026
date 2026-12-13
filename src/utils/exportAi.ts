@@ -41,8 +41,10 @@ export function buildAiExportJson(
       city: day.city,
       title: day.title,
       keyReminders: day.keyReminders,
+      actualStops: day.actualStops,
       blocks: day.blocks.map((b) => {
-        const state = userState.blockStates[b.id] || 'default';
+        const recordedVisit = day.actualStops?.some((stop) => stop.plannedBlockId === b.id);
+        const state = recordedVisit ? 'done' : userState.blockStates[b.id] || 'default';
         const chosenPlaceId =
           state === 'plan_b' && userState.activePlanBMap[b.id]
             ? userState.activePlanBMap[b.id]
@@ -132,17 +134,27 @@ export function buildAiExportMarkdown(
       lines.push(`> ⚠️ **红线提醒**：${day.redlineBanner.title} — ${day.redlineBanner.detail}`);
     }
     lines.push('');
+    if (day.actualStops?.length) {
+      lines.push('### 实际到访', '');
+      day.actualStops.forEach((stop, index) => {
+        lines.push(`- [x] ${index + 1}. ${stop.name} — ${stop.note}`);
+      });
+      lines.push('', '### 原计划', '');
+    }
     for (const b of day.blocks) {
+      const recordedVisit = day.actualStops?.some((stop) => stop.plannedBlockId === b.id);
       const st = userState.blockStates[b.id] || 'default';
       const statusBadge =
-        st === 'done'
+        recordedVisit
+          ? '见实际到访'
+          : st === 'done'
           ? '✅已完成'
           : st === 'skipped'
           ? '⏭已跳过'
           : st === 'plan_b'
           ? '🔀已切备选'
           : '计划中';
-      const activeId = st === 'plan_b' && userState.activePlanBMap[b.id] ? userState.activePlanBMap[b.id] : b.placeId;
+      const activeId = !recordedVisit && st === 'plan_b' && userState.activePlanBMap[b.id] ? userState.activePlanBMap[b.id] : b.placeId;
       const p = trip.places[activeId] || trip.places[b.placeId];
       const override = p ? live?.placeOverrides?.[p.id] : undefined;
       const placeLine = p

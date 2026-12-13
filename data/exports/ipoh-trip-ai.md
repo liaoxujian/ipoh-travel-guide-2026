@@ -24,6 +24,16 @@
 > 早上轻装进城自由活动（可选 Pudu 肉骨茶 → Bukit Bintang 榴心花园）；傍晚统一回 KL Sentral LG 层坐大巴往 KLIA T2，取齐行李后按确认结果在 T2 或雪邦赛场会合北上怡保。
 > ⚠️ **首晚动线｜市区 → KL Sentral LG → KLIA T2 → 会合后北上**：回机场认准 KL Sentral Bus Station LG 层（朝露天停车场 & Jalan Tun Sambanthan 一侧）；回 KLIA T2 后按当日确认：司机若定在 T2 接则在 T2 公共处等候，朋友若定在雪邦赛场会合则取齐行李再赴其指定的公开接车点（两分支均待确认）。
 
+### 实际到访
+
+- [x] 1. 独立广场 KL GastroFest — 逛过一圈，没看到想吃的，所以没在那里吃。
+- [x] 2. 驰名瓦煲肉骨茶（Yik See Ho） — 吃过，味道不错，份量偏小。
+- [x] 3. 榴心花园（Duriyen Garden · Tengkat Tong Shin 店） — 吃了榴莲。
+- [x] 4. 柏威年广场（Pavilion Kuala Lumpur） — 逛过。
+- [x] 5. KLCC 双子塔一带 — 在双子塔周边逛过，没有登塔。
+
+### 原计划
+
 ### 07:25 – 08:45（弹性）｜红眼落地入境 KLIA T2 → L1-08 寄存行李
 - **地点**：吉隆坡国际机场 2 号航站楼（KLIA T2）（`KLIA Terminal 2 (klia2) / Gateway@klia2`）
 - **地址**：KLIA Terminal 2 (klia2), 64000 Sepang, Selangor, Malaysia

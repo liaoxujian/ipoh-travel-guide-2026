@@ -105,6 +105,13 @@ export interface RouteStopSchematic {
   note?: string;
 }
 
+export interface ActualStop {
+  id: string;
+  name: string;
+  note: string;
+  plannedBlockId?: string;
+}
+
 export interface DayPlan {
   id: string; // 'day0' | 'day1' | 'day2' | 'day3'
   dayNumber: number;
@@ -127,6 +134,7 @@ export interface DayPlan {
   };
   routeSourceNote: string;
   routeSchematic: RouteStopSchematic[];
+  actualStops?: ActualStop[]; // Confirmed visits, in actual order.
   blocks: TimelineBlock[];
   alternativesSection: {
     label: string;

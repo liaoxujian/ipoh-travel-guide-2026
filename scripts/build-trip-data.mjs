@@ -929,6 +929,35 @@ const days = [
         "note": "切勿误去 T1；如去雪邦须带齐全部行李，按朋友/司机实时定位前往确认的公开接车点。"
       }
     ],
+    "actualStops": [
+      {
+        "id": "kl-gastrofest",
+        "name": "独立广场 KL GastroFest",
+        "note": "逛过一圈，没看到想吃的，所以没在那里吃。"
+      },
+      {
+        "id": "yik-see-ho-bkt",
+        "name": "驰名瓦煲肉骨茶（Yik See Ho）",
+        "note": "吃过，味道不错，份量偏小。",
+        "plannedBlockId": "d0-b5"
+      },
+      {
+        "id": "duriyen-garden",
+        "name": "榴心花园（Duriyen Garden · Tengkat Tong Shin 店）",
+        "note": "吃了榴莲。",
+        "plannedBlockId": "d0-b6"
+      },
+      {
+        "id": "pavilion-kuala-lumpur",
+        "name": "柏威年广场（Pavilion Kuala Lumpur）",
+        "note": "逛过。"
+      },
+      {
+        "id": "klcc",
+        "name": "KLCC 双子塔一带",
+        "note": "在双子塔周边逛过，没有登塔。"
+      }
+    ],
     "blocks": [
       {
         "id": "d0-b1",
