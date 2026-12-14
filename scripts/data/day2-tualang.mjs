@@ -51,7 +51,7 @@ const sunMeeFong = {
   pros: ['适合这次想吃本地河虾的目的', '附近数家同类店可比较当天报价'],
   cons: ['大虾按时价，鲜虾库存未确认'],
   photos: [
-    photo('tualang-prawn-01.jpg', '霹雳州安顺市场的罗氏沼虾实拍，供辨认品种和体型；新美芳当天的虾货以到店为准', 'food', 'Puiyean88', 'CC BY-SA 4.0', 'Freshwater_prawns.jpg', '2023-02-01'),
+    photo('tualang-prawn-01.jpg', '马来西亚罗氏沼虾料理实拍，作菜式参考；图片来源未标注为新美芳', 'food', 'Puiyean88', 'CC BY-SA 4.0', 'Freshwater_prawns.jpg', '2023-02-01'),
   ],
   evidence: [{
     fact: 'Waze 公示新美芳地址及周二 11:30–20:30，电话 +60 5-360 9321。',
