@@ -1,6 +1,6 @@
 {
   "schema": "ipoh-travel-ai-handoff/v2",
-  "generatedAt": "2026-12-14T02:45:14.252Z",
+  "generatedAt": "2026-12-14T13:28:40.639Z",
   "version": "2.0.5",
   "timezone": "Asia/Kuala_Lumpur",
   "lastVerifiedAt": "2026-12-09 06:30 MYT",
@@ -28,17 +28,6 @@
       "createdAt": "2026-12-09 06:30 MYT",
       "source": "manual",
       "sourceUrl": "https://www.busonlineticket.com/booking/ipoh-to-klia2-bus-tickets"
-    },
-    {
-      "id": "alert-init-hanchin",
-      "level": "warning",
-      "title": "12/15 闲真别墅晚间复核：11:00 已满、14:00/15:30 关闭",
-      "body": "12/9 晚间再次查看官方预约日历，状态不变。维持何人可博物馆主线 + 闲真外观；若刷到退票再调整。",
-      "dayId": "day2",
-      "placeId": "han-chin-pet-soo",
-      "createdAt": "2026-12-09 22:16 MYT",
-      "source": "manual",
-      "sourceUrl": "https://www.ipohworld.org/booking/"
     },
     {
       "id": "alert-init-reopen",
@@ -82,16 +71,6 @@
       "detail": "当天实查 SkyBus/Aerobus 从 KL Sentral LG 层往 KLIA T2 班次（建议 19:30–20:00 窗口）；另与司机/朋友确认是在 T2 等候还是带齐行李去雪邦赛场公开接车点（两分支均待确认，勿默认存在免费赛事接驳或 Welcome Centre 夜间开放）。",
       "deadline": "12/13 出发前敲定",
       "critical": true
-    },
-    {
-      "id": "book-museum-day2",
-      "category": "booking",
-      "title": "免费预约 12/15 何人可博物馆时段 + 顺手刷闲真别墅官网退票",
-      "detail": "2026-12-09 实查闲真别墅 12/15 11:00 已满、14:00/15:30 关闭。请先在 Picktime 免费约好何人可博物馆 13:30 档，行前顺手刷一眼闲真官网看有无 11:00 退票。",
-      "deadline": "2026-12-12 前完成",
-      "critical": false,
-      "actionUrl": "https://www.picktime.com/hyhm",
-      "actionLabel": "免费预约何人可"
     },
     {
       "id": "airasia-checkin-bag",
@@ -650,161 +629,161 @@
       "date": "2026-12-15",
       "weekday": "周二",
       "city": "怡保（兵如港 → 旧街场 → 打扪）",
-      "title": "手工花生糖、何人可老药房与打扪山谷柚香",
-      "tagline": "早茶避峰、11:15 抢明裕现出炉花生糖、午后免费逛钴蓝何人可博物馆（闲真别墅 12/15 实查闭场/满员已稳妥调线），傍晚赏柚早歇打包！",
+      "title": "广式早茶、三宝洞与督亚冷河虾",
+      "tagline": "在新街场喝早茶，上午补三宝洞，午餐专程吃罗氏沼虾。回程想加一站，就选 TT5 采锡船或凯利古堡。",
       "keyReminders": [
-        "【重大调线】2026-12-09 官网直查：闲真别墅 12/15 全天无位（11:00 FULL，14:00/15:30 CLOSED）；已无缝切换至隔壁 10 米「何人可博物馆（免费+送凉茶）」+ 闲真外观打卡，行前仍可刷退票！",
-        "【花生糖优先】准备马币现金，11:00–11:15 到场；11:30 是常见出炉时间，限购及临时停炉需到店核实。",
-        "【周二陷阱】富山茶楼周二休息 -> 如早茶选明阁香港点心请 08:00 前到，避开溢出人潮！",
-        "【明早准备】今晚务必早归、打包好 ≤7kg 随身行李并定好明早 06:15 闹钟（06:40 出门赶 08:00 机场大巴）！"
+        "早餐首选明阁香港点心（新街场），翠月楼在另一街区，排队太久再开车过去。",
+        "三宝洞周二官方旅游资料列 08:00–14:00，免费；建议 10:00 前后到。",
+        "出发前问新美芳营业及虾货；点单明确每公斤价格、起点重量和加工费。",
+        "午餐后 TT5、凯利古堡择一或直接回怡保；今晚早点整理行李，给 12/16 返程留缓冲。"
       ],
       "redlineBanner": {
         "level": "warning",
-        "title": "闲真别墅 12/15 官网实查已满/关闭 → 主线已切何人可博物馆",
-        "detail": "2026-12-09 实时核查 ipohworld.org/booking/ 显示 12/15（周二）11:00 FULL、14:00 & 15:30 CLOSED。已为你优先安排隔壁免费且精彩的「何人可博物馆（请在 picktime.com/hyhm 免费占位）」+ 闲真外观合影；出发前顺手刷一眼官网看是否有人退票捡漏！",
-        "checklistKey": "book-museum-day2"
+        "title": "三宝洞上午去，河虾称重前先问价",
+        "detail": "三宝洞 14:00 闭门；若早茶排队太久先补洞庙。督亚冷河虾按规格和重量报价，确认总价再点。"
       },
       "blocks": [
         {
           "id": "d2-b1",
-          "timeWindow": "08:00 – 09:45",
-          "title": "周二早餐二选一：喜洋茶铺（近处）或 明阁香港点心（经典）",
+          "timeWindow": "08:15–09:15（建议）",
+          "title": "明阁香港点心｜凤爪、烧卖、虾饺",
           "priority": "core",
           "place": {
             "id": "ming-court-dim-sum",
             "nameZh": "明阁香港点心（经典早茶方案）",
             "nameLocal": "Restoran Ming Court Hong Kong Dim Sum (32-36 Jalan Leong Sin Nam)",
             "address": "32, 34 & 36, Jalan Leong Sin Nam, Kampung Jawa, 30300 Ipoh, Perak",
-            "hours": "周五至周三 06:00–14:00（周四公休；周二 12/15 正常营业！）",
+            "hours": "周二晨间营业见公开目录；常见 06:00 开门，收档时间资料有出入",
             "status": "open",
-            "statusNote": "重要周二情报：街对面巨无霸「富山茶楼」周二公休！分流人潮会集中涌向明阁，选它务必 07:30–08:30 前赶到（或选翠月楼）",
+            "statusNote": "建议 08:15 左右到，若休息或排队太久，可改去翠月楼。",
             "priceRange": "人均 RM 20–40（点心笼约 RM 5–9/份）",
             "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restoran%20Ming%20Court%20Hong%20Kong%20Dim%20Sum%20Ipoh",
             "googleMapsDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Restoran%20Ming%20Court%20Hong%20Kong%20Dim%20Sum%20Ipoh",
-            "mapLinks": []
+            "mapLinks": [],
+            "extraLinks": [
+              {
+                "label": "备选：翠月楼港式点心（另一街区）",
+                "url": "https://www.google.com/maps/search/?api=1&query=Chooi+Yue+Dim+Sum+Ipoh"
+              }
+            ]
           },
-          "planBIds": [
-            "xi-yang-cha-pu"
-          ],
-          "planBNote": "想多睡一会儿不想排队，先确认喜洋茶铺（+60 12-520 1668）营业后就近吃；若要吃点心又怕明阁排队，选周二照常开的「翠月楼」。",
+          "planBIds": [],
+          "planBNote": "翠月楼（Chooi Yue Dim Sum）位于 Taman Ipoh Selatan，地图列周二开门。两店实际到店情况以当天为准。",
           "originalPlanNote": "保留近处喜洋茶铺候选与明阁经典方案；纠偏：《走佬去马拉》实为 ViuTV 探访明裕而非明阁。"
         },
         {
-          "id": "d2-b2",
-          "timeWindow": "11:00 – 12:10",
-          "title": "兵如港 · 明裕食品手工花生糖（头号手信）",
-          "priority": "must",
+          "id": "d2-sam-poh-tong",
+          "timeWindow": "09:45–10:30（建议）",
+          "title": "补游三宝洞 Sam Poh Tong",
+          "priority": "core",
           "place": {
-            "id": "ming-yue-peanut-candy",
-            "nameZh": "明裕食品 · 现做手工花生糖（今日核心手信）",
-            "nameLocal": "Ming Yue Confectionery (50 Jalan Peh Kee Koh, Taman Kampar / 兵如港)",
-            "address": "50, Jalan Peh Kee Koh, Taman Kampar, 31650 Ipoh, Perak（兵如港旁）",
-            "hours": "常规资料列 09:30–18:30，周一休市说法存在冲突；本次放在周二，花生糖通常 11:30 前后出炉。",
+            "id": "sam-poh-tong",
+            "nameZh": "三宝洞 Sam Poh Tong",
+            "nameLocal": "Sam Poh Tong Cave Temple (Gunung Rapat)",
+            "address": "Kampung Gunung Rapat, Ipoh, Perak, Malaysia（距镜湖入口约 500 米）",
+            "hours": "旅游局公示周一至周五 08:00–14:00",
             "status": "open",
-            "statusNote": "关键规则：只收现金！建议 11:00–11:15 到场排队；按每人限购 1 kg（约 2–3 包）打底，备足 2 kg 现金约 RM 80–90",
-            "priceRange": "招牌芝麻花生糖约 RM 4/100g（~RM 11–13/300g，RM 40–44/kg）；萨其马/加央角 RM 8–15",
-            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ming%20Yue%20Confectionery%2050%20Jalan%20Peh%20Kee%20Koh%20Ipoh",
-            "googleMapsDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Ming%20Yue%20Confectionery%2050%20Jalan%20Peh%20Kee%20Koh%20Ipoh",
+            "statusNote": "12/14 下午已遇关闭；12/15 改在上午补游，以当天现场为准。",
+            "priceRange": "免费入场；后院龟池菜叶随喜约 RM 5",
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sam%20Poh%20Tong%20Temple%20Ipoh",
+            "googleMapsDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Sam%20Poh%20Tong%20Temple%20Ipoh",
             "mapLinks": []
           },
           "planBIds": [],
-          "planBNote": "万一当天突发停炉或队排超 90 分钟，立刻转战市区「新荣辉花生糖（69 Jalan Yau Tet Shin）」不耽误下午。",
-          "originalPlanNote": "Gemini 与 Muse 对周一休市有分歧；原版本地图与目录支持周二营业，但不保证当天现货，维持周二方案。"
+          "planBNote": "若赶不上开放时段，直接接下午餐，不为补洞庙折返。",
+          "originalPlanNote": ""
         },
         {
-          "id": "d2-b3",
-          "timeWindow": "12:15 – 13:15",
-          "title": "辉记鱼头米（周二午餐最佳落点）",
+          "id": "d2-tualang-prawns",
+          "timeWindow": "11:45–13:15（建议）",
+          "title": "督亚冷河虾午餐｜新美芳与同街联芳",
           "priority": "core",
           "place": {
-            "id": "fai-kee-fish-head",
-            "nameZh": "辉记鱼头米",
-            "nameLocal": "Fai Kee Fish Head Noodles (Medan Selera Stadium #43 / Restoran Hui Ji)",
-            "address": "体育馆食阁 Stall #43 Medan Selera Stadium / 市区冷气店 Restoran Hui Ji, 28 Jalan Seenivasagam, 30450 Ipoh",
-            "hours": "体育馆 43 号档 07:30–16:00（存在周一/周四休市来源冲突！周二双方均确认营业）；市区辉记店每日 07:00–17:00",
-            "status": "varies",
-            "statusNote": "交叉审计抓出休市冲突！体育馆 43 号档有来源称周一休、另有来源称周四休，因此强烈建议挪到 Day 2 周二午餐吃！",
-            "priceRange": "鱼头米 / 鱼滑米 RM 11–18",
-            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Fai%20Kee%20Fish%20Head%20Noodles%20Medan%20Selera%20Stadium%20Ipoh",
-            "googleMapsDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Fai%20Kee%20Fish%20Head%20Noodles%20Medan%20Selera%20Stadium%20Ipoh",
-            "mapLinks": []
+            "id": "sun-mee-fong-tualang",
+            "nameZh": "督亚冷新美芳海鲜楼",
+            "nameLocal": "Sun Mee Fong Seafood Restaurant",
+            "address": "21 & 23, Jalan Pasar, 31800 Tanjung Tualang, Perak",
+            "hours": "周二地图公示 11:30–20:30",
+            "status": "needs_confirmation",
+            "statusNote": "周二营业时间有公开地图记录，临时休息、当天虾货和报价待向店家确认。",
+            "priceRange": "河虾按重量报价，过秤前问每公斤价、起点重量及加工费",
+            "googleMapsPlaceId": "ChIJsYVP6-XhyjERpKL7wIUWxco",
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sun%20Mee%20Fong%20Seafood%20Restaurant%2C%2021%20%26%2023%20Jalan%20Pasar%2C%20Tanjung%20Tualang&query_place_id=ChIJsYVP6-XhyjERpKL7wIUWxco",
+            "googleMapsDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Sun%20Mee%20Fong%20Seafood%20Restaurant%2C%2021%20%26%2023%20Jalan%20Pasar%2C%20Tanjung%20Tualang&destination_place_id=ChIJsYVP6-XhyjERpKL7wIUWxco",
+            "mapLinks": [],
+            "extraLinks": [
+              {
+                "label": "联芳海鲜楼｜同街比价",
+                "url": "https://www.google.com/maps/search/?api=1&query=Luen+Fong+Restaurant+19+Jalan+Pasar+Tanjung+Tualang"
+              },
+              {
+                "label": "合家欢｜公开电话 WhatsApp",
+                "url": "https://wa.me/60165140076"
+              },
+              {
+                "label": "当地河虾探店实拍",
+                "url": "https://www.youtube.com/watch?v=XcSizdHXBGc"
+              }
+            ]
           },
-          "planBIds": [
-            "onn-kee-chicken"
-          ],
-          "planBNote": "如果兵如港排队超 12:30，直接在兵如港附近忠记大树头炸料粉解决简餐，绝不耽误博物馆与果园。",
-          "originalPlanNote": "原本周一或周二弹性吃辉记；因休市资料有冲突，安排在周二更稳妥。"
+          "planBIds": [],
+          "planBNote": "若店休或缺货，可去联芳或联系合家欢；报价超出预算就改点当日河鲜或回怡保。",
+          "originalPlanNote": ""
         },
         {
-          "id": "d2-b4",
-          "timeWindow": "13:30 – 15:10",
-          "title": "旧街场锡矿历史时光：何人可博物馆（主场）+ 闲真别墅外观",
-          "priority": "must",
+          "id": "d2-tt5-optional",
+          "timeWindow": "13:45 后（可选）",
+          "title": "回程选一站｜TT5 采锡船或凯利古堡",
+          "priority": "flexible",
           "place": {
-            "id": "ho-yan-hor-museum",
-            "nameZh": "何人可博物馆（周二旧街场文化主场）",
-            "nameLocal": "Ho Yan Hor Museum (1 Jalan Bijeh Timah, Old Town)",
-            "address": "1, Jalan Bijeh Timah, 30000 Ipoh, Perak, Malaysia（紧邻闲真别墅 10 米）",
-            "hours": "周二至周日 10:00–16:00（周一公休！周二 12/15 正常开放；稳妥最晚 15:15 入馆）",
-            "status": "open",
-            "statusNote": "免费入场 + 免费喝现泡古早凉茶！因闲真别墅 12/15 无位，本馆升级为周二下午核心历史站；建议提前在 picktime.com/hyhm 免费占时段",
-            "priceRange": "免费入场（附赠免费冷/热何人可草本凉茶试饮）",
-            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ho%20Yan%20Hor%20Museum%201%20Jalan%20Bijeh%20Timah%20Ipoh",
-            "googleMapsDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Ho%20Yan%20Hor%20Museum%201%20Jalan%20Bijeh%20Timah%20Ipoh",
-            "mapLinks": []
-          },
-          "planBIds": [
-            "han-chin-pet-soo",
-            "concubine-lane"
-          ],
-          "planBNote": "",
-          "originalPlanNote": "原计划 14:00 闲真别墅导览并顺搭何人可；因 2026-12-09 实时核查闲真官网 12/15 11:00 满员、14:00/15:30 关闭，升级何人可为主场，保留闲真外观与官网退票追踪。 2026-12-09 晚间再次打开官网，三场状态未变。"
-        },
-        {
-          "id": "d2-b5",
-          "timeWindow": "15:30 – 17:00",
-          "title": "打扪高晶柚子园（提前出发避开 17:30 闭园！）",
-          "priority": "core",
-          "place": {
-            "id": "go-chin-pomelo",
-            "nameZh": "打扪高晶柚子园",
-            "nameLocal": "Go Chin Pomelo Nature Park (Lot 158258A, Jalan Ampang, Tambun)",
-            "address": "Lot 158258A, Jalan Ampang, Tambun, 31400 Ipoh, Perak, Malaysia",
-            "hours": "每日 09:00–17:30（实核 17:30 闭园，非 18:00！务必 16:30 前入园）",
-            "status": "open",
-            "statusNote": "地址已核实更新为 Lot 158258A；12 月正值产季！免费入园、现场试吃现剥柚子。严禁带新鲜水果回中国海关！",
-            "priceRange": "免费入园参观果园；现剥冰柚盒约 RM 10–15｜整颗打扪甜柚/酸甜柚 RM 13.5–33+（按大小）",
-            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Go%20Chin%20Pomelo%20Nature%20Park%20Tambun%20Ipoh",
-            "googleMapsDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Go%20Chin%20Pomelo%20Nature%20Park%20Tambun%20Ipoh",
-            "mapLinks": []
+            "id": "tt5-tin-dredge",
+            "nameZh": "TT5 五号采锡船",
+            "nameLocal": "Tanjung Tualang Tin Dredge No. 5",
+            "address": "9th KM, Jalan Tanjung Tualang, 31000 Batu Gajah, Perak",
+            "hours": "官网公示 09:00–18:00；以当天预约和天气为准",
+            "status": "conditional",
+            "statusNote": "有兴趣且当日有票再去；官网说明仅线上售票。",
+            "priceRange": "官网票价 RM38（4 岁及以上）；项目与时段以选票页面为准",
+            "googleMapsPlaceId": "ChIJJ41JT0vhyjER6TeoCVWsi6Y",
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tanjung%20Tualang%20Tin%20Dredge%20No.%205%2C%20Batu%20Gajah%2C%20Perak&query_place_id=ChIJJ41JT0vhyjER6TeoCVWsi6Y",
+            "googleMapsDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Tanjung%20Tualang%20Tin%20Dredge%20No.%205%2C%20Batu%20Gajah%2C%20Perak&destination_place_id=ChIJJ41JT0vhyjER6TeoCVWsi6Y",
+            "mapLinks": [],
+            "extraLinks": [
+              {
+                "label": "TT5 官网与线上买票",
+                "url": "https://www.tt5perak.com/"
+              },
+              {
+                "label": "金宝锡矿馆（仅在确认下午开放后替换）",
+                "url": "https://www.google.com/maps/search/?api=1&query=Kinta+Tin+Mining+Gravel+Pump+Museum+Kampar"
+              }
+            ]
           },
           "planBIds": [
             "kellies-castle"
           ],
-          "planBNote": "如上午就决定放弃东北果园且全天晴朗，可改去正南方向的独立备选「凯利古堡（RM 19）」，绝不两边硬拼！",
-          "originalPlanNote": "原计划 15:45 出发；省出闲真别墅室内时间后提前至 15:30 出发，从容赶在 17:30 关园（非 18:00）前逛完！"
+          "planBNote": "TT5 官网 RM38，先查在线票；古堡可查看官网当日外籍票价。雷雨、没票都可直接回怡保。",
+          "originalPlanNote": ""
         },
         {
-          "id": "d2-b6",
-          "timeWindow": "17:45 – 19:45",
-          "title": "周二告别晚餐：巴占新嘉盛（顺路！）或 安记/高文街芽菜鸡",
-          "priority": "core",
+          "id": "d2-tong-sui-optional",
+          "timeWindow": "17:30 后（可选）",
+          "title": "回怡保吃碗糖水｜糖水街",
+          "priority": "flexible",
           "place": {
-            "id": "sin-kar-seng",
-            "nameZh": "新嘉盛茶餐室（朋友推荐 · 建议调至周二晚）",
-            "nameLocal": "Restoran New Kah Seng (223 Jalan Bercham, Taman Desa Kenchana)",
-            "address": "223, Jalan Bercham, Taman Desa Kenchana, 31400 Ipoh（行前请朋友确认地图定位！）",
-            "hours": "每日约 13:00–22:00（旧目录标 16:30–23:00；18:00–20:30 晚餐时段两方均确认营业）",
-            "status": "needs_confirmation",
-            "statusNote": "跨源定位为巴占「新嘉盛茶餐室」（主打芽菜鸡与手打鱼丸），建议行前请怡保朋友确认是否此店；因紧邻打扪柚子园，安排周二晚最顺路！",
-            "priceRange": "人均 RM 20–35（注意：单点凤爪/鸡脚等加菜先问清价，曾有 RM 25 偏贵反馈）",
-            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restoran%20New%20Kah%20Seng%20223%20Jalan%20Bercham%20Ipoh",
-            "googleMapsDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Restoran%20New%20Kah%20Seng%20223%20Jalan%20Bercham%20Ipoh",
+            "id": "tong-sui-kai",
+            "nameZh": "怡保糖水街",
+            "nameLocal": "Tong Sui Kai (Jalan Sultan Ekram)",
+            "address": "Jalan Sultan Ekram, Taman Jubilee, 30300 Ipoh, Perak, Malaysia",
+            "hours": "约 17:00–00:30（周一街区开放，但个别家族糖水摊会在周一/周二轮休）",
+            "status": "open",
+            "statusNote": "周一晚开市，但部分老摊位轮休，挑灯亮人多的档口坐即可；紧邻 PALO 101 与 CU Mart",
+            "priceRange": "各式传统热糖水/杂果冰 RM 4–9｜杂雪/炒粉/沙爹 RM 8–15",
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tong%20Sui%20Kai%20Ipoh",
+            "googleMapsDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Tong%20Sui%20Kai%20Ipoh",
             "mapLinks": []
           },
-          "planBIds": [
-            "onn-kee-chicken"
-          ],
+          "planBIds": [],
           "planBNote": "",
           "originalPlanNote": ""
         }
@@ -993,13 +972,6 @@
       "howToConfirm": "出发前把 `Restoran New Kah Seng, 223 Jalan Bercham` 谷歌地图截图发给怡保朋友确认即可。"
     },
     {
-      "id": "unv-xi-yang",
-      "placeId": "xi-yang-cha-pu",
-      "title": "喜洋茶铺（Taman Ipoh Jaya）近 90 天实时营业状态",
-      "reason": "最新公开地图快照为 2026-02 且评论数较少，难以仅凭网页担保 12/15 当早必然营业。",
-      "howToConfirm": "12/15 早上 08:30 查 Google Maps 或电询 +60 12-520 1668，不开直接去明阁/翠月楼。"
-    },
-    {
       "id": "unv-fai-kee-mon",
       "placeId": "fai-kee-fish-head",
       "title": "辉记鱼头米（体育馆 43 号档）周一 vs 周四休市冲突",
@@ -1019,13 +991,6 @@
       "title": "明裕食品 12/15 当日花生糖准确出炉时间与限购份数（1kg vs 2kg）",
       "reason": "每日手炒批次与限购会随人流微调，高峰期电话较少接听，无法远程保证必有现货。",
       "howToConfirm": "11:00–11:15 带足现金到场站队，若遇停炉无缝切换市区新荣辉花生糖。"
-    },
-    {
-      "id": "unv-han-chin-cancel",
-      "placeId": "han-chin-pet-soo",
-      "title": "闲真别墅 12/15 11:00 场是否临时出现退票",
-      "reason": "2026-12-09 实时核查 11:00 已满、14:00/15:30 关闭；仅存在极低概率有人退票。",
-      "howToConfirm": "出发前每日顺手刷新一次 ipohworld.org/booking/，同时提前锁定隔壁何人可博物馆免费位。"
     }
   ]
 }

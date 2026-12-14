@@ -3,6 +3,7 @@ import path from 'node:path';
 import { DAY0_EDITORIAL } from './data/editorial-day0.mjs';
 import { DAY1_EDITORIAL } from './data/editorial-day1.mjs';
 import { DAY2_DAY3_EDITORIAL } from './data/editorial-day2-day3.mjs';
+import { applyDay2Tualang } from './data/day2-tualang.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
@@ -1730,6 +1731,8 @@ const liveUpdates = {
   },
 };
 
+applyDay2Tualang(tripData, liveUpdates);
+
 // Build consolidated evidence index for research/evidence-index.json
 const evidenceIndex = [];
 for (const p of Object.values(places)) {
@@ -1743,7 +1746,7 @@ for (const p of Object.values(places)) {
       publishedDate: e.publishedDate,
       queriedDate: e.queriedDate,
       confidence: e.confidence,
-      hasConflict: p.conflicts.length > 0,
+      hasConflict: (p.conflicts?.length ?? 0) > 0,
     });
   }
 }

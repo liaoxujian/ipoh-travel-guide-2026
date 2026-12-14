@@ -42,16 +42,6 @@
       "critical": true
     },
     {
-      "id": "book-museum-day2",
-      "category": "booking",
-      "title": "免费预约 12/15 何人可博物馆时段 + 顺手刷闲真别墅官网退票",
-      "detail": "2026-12-09 实查闲真别墅 12/15 11:00 已满、14:00/15:30 关闭。请先在 Picktime 免费约好何人可博物馆 13:30 档，行前顺手刷一眼闲真官网看有无 11:00 退票。",
-      "deadline": "2026-12-12 前完成",
-      "critical": false,
-      "actionUrl": "https://www.picktime.com/hyhm",
-      "actionLabel": "免费预约何人可"
-    },
-    {
       "id": "airasia-checkin-bag",
       "category": "transport",
       "title": "在 AirAsia MOVE App 免费办线上值机 + 核对 7kg 随身行李",
@@ -508,164 +498,120 @@
       "date": "2026-12-15",
       "weekdayZh": "周二",
       "city": "怡保（兵如港 → 旧街场 → 打扪）",
-      "title": "手工花生糖、何人可老药房与打扪山谷柚香",
-      "tagline": "早茶避峰、11:15 抢明裕现出炉花生糖、午后免费逛钴蓝何人可博物馆（闲真别墅 12/15 实查闭场/满员已稳妥调线），傍晚赏柚早歇打包！",
-      "heroImage": "./images/ho-yan-hor-museum-01.jpg",
-      "heroCaption": "旧街场锡米街 1 号钴蓝百年洋楼——何人可博物馆（紧邻闲真别墅）",
+      "title": "广式早茶、三宝洞与督亚冷河虾",
+      "tagline": "在新街场喝早茶，上午补三宝洞，午餐专程吃罗氏沼虾。回程想加一站，就选 TT5 采锡船或凯利古堡。",
+      "heroImage": "./images/sam-poh-tong-03.jpg",
+      "heroCaption": "三宝洞实拍：凉亭、锦鲤池与石灰岩山壁",
       "moodColor": "#224C6B",
-      "weatherSummary": "上午适宜排队与老城游览；15:00–17:30 若遇雷阵雨，果园行程随时缩短为门市买剥好冰柚或转市内晚餐。",
-      "paceNote": "因为官网实查 12/15 闲真别墅 14:00 场关闭、11:00 满员，今天下午反而卸下卡点压力！从容排队买花生糖 → 吃鱼头米 → 逛何人可博物馆 → 早一点抵打扪柚子园，晚上早归打包备战明早 06:40 出发！",
+      "weatherSummary": "近打谷雷雨以当天 METMalaysia 预警为准。上午先补洞庙，午餐后根据天气决定是否加站。",
+      "paceNote": "补上早茶与三宝洞，剩下时间交给一顿河鲜。糖水街留在回怡保后有精神的时候。",
       "keyReminders": [
-        "【重大调线】2026-12-09 官网直查：闲真别墅 12/15 全天无位（11:00 FULL，14:00/15:30 CLOSED）；已无缝切换至隔壁 10 米「何人可博物馆（免费+送凉茶）」+ 闲真外观打卡，行前仍可刷退票！",
-        "【花生糖优先】准备马币现金，11:00–11:15 到场；11:30 是常见出炉时间，限购及临时停炉需到店核实。",
-        "【周二陷阱】富山茶楼周二休息 -> 如早茶选明阁香港点心请 08:00 前到，避开溢出人潮！",
-        "【明早准备】今晚务必早归、打包好 ≤7kg 随身行李并定好明早 06:15 闹钟（06:40 出门赶 08:00 机场大巴）！"
+        "早餐首选明阁香港点心（新街场），翠月楼在另一街区，排队太久再开车过去。",
+        "三宝洞周二官方旅游资料列 08:00–14:00，免费；建议 10:00 前后到。",
+        "出发前问新美芳营业及虾货；点单明确每公斤价格、起点重量和加工费。",
+        "午餐后 TT5、凯利古堡择一或直接回怡保；今晚早点整理行李，给 12/16 返程留缓冲。"
       ],
       "redlineBanner": {
         "level": "warning",
-        "title": "闲真别墅 12/15 官网实查已满/关闭 → 主线已切何人可博物馆",
-        "detail": "2026-12-09 实时核查 ipohworld.org/booking/ 显示 12/15（周二）11:00 FULL、14:00 & 15:30 CLOSED。已为你优先安排隔壁免费且精彩的「何人可博物馆（请在 picktime.com/hyhm 免费占位）」+ 闲真外观合影；出发前顺手刷一眼官网看是否有人退票捡漏！",
-        "checklistKey": "book-museum-day2"
+        "title": "三宝洞上午去，河虾称重前先问价",
+        "detail": "三宝洞 14:00 闭门；若早茶排队太久先补洞庙。督亚冷河虾按规格和重量报价，确认总价再点。"
       },
-      "routeSourceNote": "车程参考：南郊→兵如港约 12 分钟，兵如港→旧街场约 10 分钟，旧街场→打扪柚子园约 22 分钟，柚子园→巴占新嘉盛约 10 分钟（Google Maps 常规估算，非实时路况）。",
+      "routeSourceNote": "时间为自驾行程建议。三宝洞参考马来西亚旅游局；新美芳参考地图公示，虾价即时确认；采锡船以运营方票务为准。",
       "routeSchematic": [
         {
-          "label": "早餐二选一：喜洋茶铺（近）或 明阁点心（早）",
-          "area": "08:00–09:30 从容吃饱",
-          "modeToNext": "Grab 10 分钟",
-          "estMinutesToNext": "10 分钟"
+          "label": "明阁香港点心｜08:15–09:15",
+          "area": "Jalan Leong Sin Nam · 凤爪、烧卖、虾饺",
+          "modeToNext": "自驾去 Gunung Rapat"
         },
         {
-          "label": "兵如港 · 明裕食品花生糖",
-          "area": "11:00 排队 · 11:30 前后常见出炉 · 备现金",
-          "modeToNext": "Grab 10 分钟",
-          "estMinutesToNext": "10 分钟"
+          "label": "三宝洞｜09:45–10:30",
+          "area": "上午补洞庙，免费入场",
+          "modeToNext": "自驾南下督亚冷"
         },
         {
-          "label": "辉记鱼头米（周二较稳妥）",
-          "area": "12:15–13:15 避开周一休市争议",
-          "modeToNext": "Grab 10 分钟",
-          "estMinutesToNext": "10 分钟"
+          "label": "督亚冷新美芳｜11:45–13:15",
+          "area": "Jalan Pasar 吃河虾，联芳同街备选",
+          "modeToNext": "沿 Batu Gajah 方向回怡保"
         },
         {
-          "label": "旧街场：何人可博物馆 + 闲真别墅外观",
-          "area": "13:30–15:00 免费品凉茶 · 锡矿百年老街",
-          "modeToNext": "Grab 22 分钟",
-          "estMinutesToNext": "22 分钟"
+          "label": "午餐后看体力选一站",
+          "area": "TT5 采锡船或凯利古堡；也可直接回怡保",
+          "modeToNext": "返回怡保"
         },
         {
-          "label": "打扪高晶柚子园（17:30 闭园）",
-          "area": "15:30 出发充裕赏柚 · 勿带水果回国",
-          "modeToNext": "Grab 10 分钟",
-          "estMinutesToNext": "10 分钟"
-        },
-        {
-          "label": "巴占新嘉盛 / 安记晚餐 → 早归打包",
-          "area": "睡前称重行李 ≤7kg · 确认明早 Grab"
+          "label": "怡保糖水街｜傍晚可选",
+          "area": "吃碗糖水，早点回去整理行李"
         }
       ],
       "blocks": [
         {
           "id": "d2-b1",
-          "timeWindow": "08:00 – 09:45",
-          "title": "周二早餐二选一：喜洋茶铺（近处）或 明阁香港点心（经典）",
-          "subtitle": "喜洋茶铺离住处 8 分钟（出发前先电询确认）；选明阁须留意对面富山周二公休，08:00 前到最稳",
+          "timeWindow": "08:15–09:15（建议）",
+          "title": "明阁香港点心｜凤爪、烧卖、虾饺",
+          "subtitle": "Jalan Leong Sin Nam 的广式早茶。留点胃口给午餐河虾；若排很久，改去翠月楼或先去三宝洞。",
           "placeId": "ming-court-dim-sum",
           "priority": "core",
           "originalPlanNote": "保留近处喜洋茶铺候选与明阁经典方案；纠偏：《走佬去马拉》实为 ViuTV 探访明裕而非明阁。",
-          "planBIds": [
-            "xi-yang-cha-pu"
-          ],
-          "planBNote": "想多睡一会儿不想排队，先确认喜洋茶铺（+60 12-520 1668）营业后就近吃；若要吃点心又怕明阁排队，选周二照常开的「翠月楼」。"
-        },
-        {
-          "id": "d2-b2",
-          "timeWindow": "11:00 – 12:10",
-          "title": "兵如港 · 明裕食品手工花生糖（头号手信）",
-          "subtitle": "周二按常规营业安排；11:30 前后通常出炉，建议 11:00–11:15 到，现金与限购以当天为准。",
-          "placeId": "ming-yue-peanut-candy",
-          "priority": "must",
-          "originalPlanNote": "Gemini 与 Muse 对周一休市有分歧；原版本地图与目录支持周二营业，但不保证当天现货，维持周二方案。",
           "planBIds": [],
-          "planBNote": "万一当天突发停炉或队排超 90 分钟，立刻转战市区「新荣辉花生糖（69 Jalan Yau Tet Shin）」不耽误下午。"
+          "planBNote": "翠月楼（Chooi Yue Dim Sum）位于 Taman Ipoh Selatan，地图列周二开门。两店实际到店情况以当天为准。",
+          "transferNote": "翠月楼在另一个街区，需开车过去；导航见明阁地点卡的参考链接。"
         },
         {
-          "id": "d2-b3",
-          "timeWindow": "12:15 – 13:15",
-          "title": "辉记鱼头米（周二午餐最佳落点）",
-          "subtitle": "避开周一休市争议；已有来源均支持周二营业（07:30–16:00），当日如有变化请电询。",
-          "placeId": "fai-kee-fish-head",
+          "id": "d2-sam-poh-tong",
+          "timeWindow": "09:45–10:30（建议）",
+          "title": "补游三宝洞 Sam Poh Tong",
+          "subtitle": "12/14 下午遇到关闭，改在上午补上。看洞庙、岩壁与前院园林；马来西亚旅游局列周二 08:00–14:00、免费。",
+          "placeId": "sam-poh-tong",
           "priority": "core",
-          "originalPlanNote": "原本周一或周二弹性吃辉记；因休市资料有冲突，安排在周二更稳妥。",
-          "adjustmentReason": "周二是两类营业记录重叠的日期，但临时休息或售罄仍有可能。",
-          "planBIds": [
-            "onn-kee-chicken"
-          ],
-          "planBNote": "如果兵如港排队超 12:30，直接在兵如港附近忠记大树头炸料粉解决简餐，绝不耽误博物馆与果园。"
+          "weatherNote": "雷雨或现场临时关闭就跳过；下雨时留意台阶湿滑。",
+          "planBNote": "若赶不上开放时段，直接接下午餐，不为补洞庙折返。"
         },
         {
-          "id": "d2-b4",
-          "timeWindow": "13:30 – 15:10",
-          "title": "旧街场锡矿历史时光：何人可博物馆（主场）+ 闲真别墅外观",
-          "subtitle": "免费入场送凉茶（建议先在 picktime.com/hyhm 占位）；出门 10 米拍闲真别墅百年巴洛克立面",
-          "placeId": "ho-yan-hor-museum",
-          "priority": "must",
-          "originalPlanNote": "原计划 14:00 闲真别墅导览并顺搭何人可；因 2026-12-09 实时核查闲真官网 12/15 11:00 满员、14:00/15:30 关闭，升级何人可为主场，保留闲真外观与官网退票追踪。 2026-12-09 晚间再次打开官网，三场状态未变。",
-          "adjustmentReason": "基于 2026-12-09 官网实时日历证据进行必要路线修正，避免白跑吃闭门羹。",
-          "requiresConfirmation": true,
-          "confirmationPrompt": "请在出发前顺手免费预约何人可博物馆 13:30 时段（picktime.com/hyhm），并顺手刷一次闲真别墅官网看 12/15 11:00 有无退票。",
-          "planBIds": [
-            "han-chin-pet-soo",
-            "concubine-lane"
-          ]
-        },
-        {
-          "id": "d2-b5",
-          "timeWindow": "15:30 – 17:00",
-          "title": "打扪高晶柚子园（提前出发避开 17:30 闭园！）",
-          "subtitle": "免费入园赏山谷果树、现吃冰镇甜柚/酸甜红柚；切记鲜柚不可带回中国海关！",
-          "placeId": "go-chin-pomelo",
+          "id": "d2-tualang-prawns",
+          "timeWindow": "11:45–13:15（建议）",
+          "title": "督亚冷河虾午餐｜新美芳与同街联芳",
+          "subtitle": "点一盘称重的清蒸中大号罗氏沼虾。先问新美芳和隔壁联芳同规格单价，再决定吃哪家。",
+          "placeId": "sun-mee-fong-tualang",
           "priority": "core",
-          "originalPlanNote": "原计划 15:45 出发；省出闲真别墅室内时间后提前至 15:30 出发，从容赶在 17:30 关园（非 18:00）前逛完！",
-          "weatherNote": "12 月午后雷阵雨高发：出发前看天，若下大雨直接取消进果园，改在市区喝咖啡或早吃晚餐。",
+          "transferNote": "午餐导航到督亚冷镇 Jalan Pasar；TT5 采锡船是回程的另一个定位。",
+          "planBNote": "若店休或缺货，可去联芳或联系合家欢；报价超出预算就改点当日河鲜或回怡保。"
+        },
+        {
+          "id": "d2-tt5-optional",
+          "timeWindow": "13:45 后（可选）",
+          "title": "回程选一站｜TT5 采锡船或凯利古堡",
+          "subtitle": "优先 TT5，实物采锡船比较少见；想拍建筑可换凯利古堡。吃完累了就直接回城。",
+          "placeId": "tt5-tin-dredge",
+          "priority": "flexible",
           "planBIds": [
             "kellies-castle"
           ],
-          "planBNote": "如上午就决定放弃东北果园且全天晴朗，可改去正南方向的独立备选「凯利古堡（RM 19）」，绝不两边硬拼！"
+          "planBNote": "TT5 官网 RM38，先查在线票；古堡可查看官网当日外籍票价。雷雨、没票都可直接回怡保。"
         },
         {
-          "id": "d2-b6",
-          "timeWindow": "17:45 – 19:45",
-          "title": "周二告别晚餐：巴占新嘉盛（顺路！）或 安记/高文街芽菜鸡",
-          "subtitle": "新嘉盛若经朋友确认且顺路可选；朋友原来推荐的安记仍是回市区较合适的备选。只选一顿，饭后早归打包。",
-          "placeId": "sin-kar-seng",
-          "priority": "core",
-          "requiresConfirmation": true,
-          "confirmationPrompt": "向怡保朋友确认「新嘉盛」是否为巴占 223 Jalan Bercham 店；若取消果园留在市区，直接吃安记（21:00 关）或高文街芽菜鸡！",
-          "planBIds": [
-            "onn-kee-chicken"
-          ],
-          "transferNote": "20:30 前回住处打包行李、称重 ≤7kg、给充电宝满电、确认明早 06:40 Grab/送站安排！"
+          "id": "d2-tong-sui-optional",
+          "timeWindow": "17:30 后（可选）",
+          "title": "回怡保吃碗糖水｜糖水街",
+          "subtitle": "如果还没去、晚上也有胃口，就挑一个摊喝糖水。没精神便休息。",
+          "placeId": "tong-sui-kai",
+          "priority": "flexible",
+          "transferNote": "周二个别摊位可能轮休；保留晚上整理行李的时间。"
         }
       ],
       "alternativesSection": [
         {
-          "label": "独立南向备选：凯利古堡（绝不塞进打扪东线）",
-          "triggerCondition": "天气大晴、想看百年欧式古堡废墟，且愿意替代打扪柚子园",
+          "label": "想省时间和预算",
+          "triggerCondition": "雷雨、没有兴致，或午餐已经吃够",
           "placeIds": [
-            "kellies-castle"
+            "tong-sui-kai"
           ],
-          "explanation": "外籍成人票 2026 已调至 RM 19；仅建议白天单独走南向线，不要轻信周二有常规夜游鬼屋团，且郊外天黑极难打车回城。"
+          "explanation": "早点回怡保，糖水街按体力决定。如果还有手信没买，也可先问明裕花生糖有没有货再过去。"
         },
         {
-          "label": "花生糖排队太久 / 下午疲劳的轻量路线",
-          "triggerCondition": "花生糖排队过久、午后雷雨或想提早回住处",
-          "placeIds": [
-            "fai-kee-fish-head",
-            "ho-yan-hor-museum",
-            "onn-kee-chicken"
-          ],
-          "explanation": "优先保留花生糖与一顿本地美食；博物馆若未预约或迟到，改逛旧街场室内店。果园可取消，回城吃朋友原推荐的安记，不硬刷两家芽菜鸡；早点打包休息。"
+          "label": "金宝锡矿馆｜仅在确认下午开放后替换",
+          "triggerCondition": "想看砂泵采矿展，且馆方确认周二下午开门",
+          "placeIds": [],
+          "explanation": "公开目录对周二下午开放时段有出入。督亚冷过去约 20 分钟；问到开放再去，并用它替换 TT5 或古堡。"
         }
       ]
     },
@@ -2536,19 +2482,20 @@
     },
     "sam-poh-tong": {
       "id": "sam-poh-tong",
-      "nameZh": "三宝洞（南郊备选洞庙）",
+      "nameZh": "三宝洞 Sam Poh Tong",
       "nameLocal": "Sam Poh Tong Cave Temple (Gunung Rapat)",
       "category": "heritage",
       "dayIds": [
-        "day1"
+        "day1",
+        "day2"
       ],
       "area": "怡保南郊 · 昆仑喇叭（距镜湖 500 米）",
       "address": "Kampung Gunung Rapat, Ipoh, Perak, Malaysia（距镜湖入口约 500 米）",
       "googleMapsQuery": "Sam Poh Tong Temple Ipoh",
-      "hours": "每日 08:00–14:00（严正提醒：下午 2 点即关门，非旧攻略 16:00！）",
-      "targetDayLabel": "12/14（周一）",
+      "hours": "旅游局公示周一至周五 08:00–14:00",
+      "targetDayLabel": "12/14（周一）、12/15（周二）",
       "targetDayStatus": "open",
-      "statusNote": "周一上午开放；仅作为备选/顺路加点，与镜湖+极乐洞四处不强刷",
+      "statusNote": "12/14 下午已遇关闭；12/15 改在上午补游，以当天现场为准。",
       "priceRange": "免费入场；后院龟池菜叶随喜约 RM 5",
       "durationHint": "25–35 分钟",
       "verdict": "1890 年代开山的怡保最老洞穴古刹，岭南古亭配锦鲤龟池很雅致，但 14:00 就关门，仅当极乐洞遇修或时间充裕时备选。",
@@ -2638,6 +2585,14 @@
           "publishedDate": "",
           "queriedDate": "2026-12-09",
           "confidence": "verified_30d"
+        },
+        {
+          "fact": "马来西亚旅游局列周一至周五 08:00–14:00、免费入场。",
+          "url": "https://www.malaysia.travel/explore/5-stunning-cave-temples-to-visit-in-ipoh",
+          "sourceType": "official",
+          "publishedDate": "",
+          "queriedDate": "2026-12-14",
+          "confidence": "official_active"
         }
       ],
       "verificationStatus": "verified_30d",
@@ -3985,7 +3940,8 @@
       "nameLocal": "Tong Sui Kai (Jalan Sultan Ekram)",
       "category": "snack",
       "dayIds": [
-        "day1"
+        "day1",
+        "day2"
       ],
       "area": "怡保新街场（紧邻 PALO 101，步行 3 分钟）",
       "address": "Jalan Sultan Ekram, Taman Jubilee, 30300 Ipoh, Perak, Malaysia",
@@ -4326,10 +4282,10 @@
       "area": "怡保新街场 · 点心街（距兵如港明裕约 10 分钟车程）",
       "address": "32, 34 & 36, Jalan Leong Sin Nam, Kampung Jawa, 30300 Ipoh, Perak",
       "googleMapsQuery": "Restoran Ming Court Hong Kong Dim Sum Ipoh",
-      "hours": "周五至周三 06:00–14:00（周四公休；周二 12/15 正常营业！）",
+      "hours": "周二晨间营业见公开目录；常见 06:00 开门，收档时间资料有出入",
       "targetDayLabel": "12/15（周二）",
       "targetDayStatus": "open",
-      "statusNote": "重要周二情报：街对面巨无霸「富山茶楼」周二公休！分流人潮会集中涌向明阁，选它务必 07:30–08:30 前赶到（或选翠月楼）",
+      "statusNote": "建议 08:15 左右到，若休息或排队太久，可改去翠月楼。",
       "priceRange": "人均 RM 20–40（点心笼约 RM 5–9/份）",
       "durationHint": "含周二排队 + 用餐约 60–90 分钟",
       "verdict": "怡保口碑最稳的传统手推车港式点心老店！注意周二因对面富山休市会更挤，早起去吃一顿热气腾腾的虾饺糯米鸡超满足。",
@@ -4445,7 +4401,13 @@
       ],
       "verificationStatus": "verified_30d",
       "lastVerified": "2026-12-09",
-      "isMainline": true
+      "isMainline": true,
+      "extraLinks": [
+        {
+          "label": "备选：翠月楼港式点心（另一街区）",
+          "url": "https://www.google.com/maps/search/?api=1&query=Chooi+Yue+Dim+Sum+Ipoh"
+        }
+      ]
     },
     "ming-yue-peanut-candy": {
       "id": "ming-yue-peanut-candy",
@@ -6002,6 +5964,178 @@
       "verdict": "如果司机确认在 KLIA T2 接你就直接在 T2 等；如果朋友确认要在赛场会合，回到 T2 取齐行李后再打 Grab 去他发给你的确认公开接车点。",
       "summary": "保留场馆整体定位作为朋友会合备用点。Welcome Centre 夜间开放、免费赛事接驳、上车门及末班车目前一概未确认；T1/T2 航站楼接驳也不可误当作赛事接驳。",
       "story": "晚间会合有两条待确认分支，取决于你出发前或回 T2 路上收到的确认信息：分支 A（待确认）若司机确认在 KLIA T2 接你，直接待在 T2 公共到达接客区等候；分支 B（待确认）若朋友确认需在雪邦赛车场会合，务必先在 T2 取齐全部行李，再让朋友发来确切允许公众车辆进出的公开接车点或实时定位前往。\n\n切记：不要把 Welcome Centre 当作夜间必然开放的接待点，也不要预先假设存在免费赛事接驳或把机场 T1/T2 航站楼接驳当成赛场班车。"
+    },
+    "sun-mee-fong-tualang": {
+      "id": "sun-mee-fong-tualang",
+      "nameZh": "督亚冷新美芳海鲜楼",
+      "nameLocal": "Sun Mee Fong Seafood Restaurant",
+      "category": "food",
+      "dayIds": [
+        "day2"
+      ],
+      "area": "督亚冷 · Jalan Pasar",
+      "address": "21 & 23, Jalan Pasar, 31800 Tanjung Tualang, Perak",
+      "googleMapsQuery": "Sun Mee Fong Seafood Restaurant, 21 & 23 Jalan Pasar, Tanjung Tualang",
+      "googleMapsPlaceId": "ChIJsYVP6-XhyjERpKL7wIUWxco",
+      "coords": {
+        "lat": 4.32568,
+        "lng": 101.05555
+      },
+      "phone": "+60 5-360 9321",
+      "hours": "周二地图公示 11:30–20:30",
+      "targetDayLabel": "12/15（周二）",
+      "targetDayStatus": "needs_confirmation",
+      "statusNote": "周二营业时间有公开地图记录，临时休息、当天虾货和报价待向店家确认。",
+      "priceRange": "河虾按重量报价，过秤前问每公斤价、起点重量及加工费",
+      "durationHint": "约 60–90 分钟",
+      "verdict": "把行程预算留给一盘清蒸中大号罗氏沼虾。",
+      "summary": "从三宝洞开往督亚冷镇上的 Jalan Pasar。新美芳和相邻门牌的联芳可以现场比同规格报价。",
+      "story": "督亚冷的招牌是罗氏沼虾，马来语叫 udang galah。个头大、头部肥，不同规格和货源的报价会有差别。第一次吃可以选清蒸或姜葱，先吃清楚虾的本味。",
+      "highlights": [
+        "清蒸罗氏沼虾",
+        "中大规格先称重",
+        "隔壁一带可比价"
+      ],
+      "orderingTips": [
+        "两人可先问能否只点约 500 克，再配一盘青菜；按食量增点。",
+        "预算示例：RM140/kg × 0.5kg = RM70，只是算账示例；店内当日报价另问。",
+        "可问清蒸是否另收费；若河虾太贵，只点一道河鲜或问当天有没有白须公、鱼丸等。"
+      ],
+      "practicalTips": [
+        "出发前打给新美芳确认营业和虾货；地点在督亚冷镇上，和 TT5 的入口不同。",
+        "同街备选联芳在 Jalan Pasar 19 号。合家欢在 Jalan Homan 37 号，出发或预订前可用店家公开号码 +60 16-514 0076。"
+      ],
+      "extraLinks": [
+        {
+          "label": "联芳海鲜楼｜同街比价",
+          "url": "https://www.google.com/maps/search/?api=1&query=Luen+Fong+Restaurant+19+Jalan+Pasar+Tanjung+Tualang"
+        },
+        {
+          "label": "合家欢｜公开电话 WhatsApp",
+          "url": "https://wa.me/60165140076"
+        },
+        {
+          "label": "当地河虾探店实拍",
+          "url": "https://www.youtube.com/watch?v=XcSizdHXBGc"
+        }
+      ],
+      "pros": [
+        "适合这次想吃本地河虾的目的",
+        "附近数家同类店可比较当天报价"
+      ],
+      "cons": [
+        "大虾按时价，鲜虾库存未确认"
+      ],
+      "photos": [
+        {
+          "src": "./images/tualang-prawn-01.jpg",
+          "caption": "霹雳州安顺市场的罗氏沼虾实拍，供辨认品种和体型；新美芳当天的虾货以到店为准（缩小后发布）",
+          "role": "food",
+          "author": "Puiyean88",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freshwater_prawns.jpg",
+          "sourceDate": "2023-02-01"
+        }
+      ],
+      "evidence": [
+        {
+          "fact": "Waze 公示新美芳地址及周二 11:30–20:30，电话 +60 5-360 9321。",
+          "url": "https://www.waze.com/live-map/directions?to=place.ChIJsYVP6-XhyjERpKL7wIUWxco",
+          "sourceType": "maps_review",
+          "publishedDate": "",
+          "queriedDate": "2026-12-14",
+          "confidence": "needs_confirmation"
+        }
+      ],
+      "verificationStatus": "needs_confirmation",
+      "lastVerified": "2026-12-14",
+      "isMainline": true
+    },
+    "tt5-tin-dredge": {
+      "id": "tt5-tin-dredge",
+      "nameZh": "TT5 五号采锡船",
+      "nameLocal": "Tanjung Tualang Tin Dredge No. 5",
+      "category": "heritage",
+      "dayIds": [
+        "day2"
+      ],
+      "area": "华都牙也 Batu Gajah · 回怡保方向",
+      "address": "9th KM, Jalan Tanjung Tualang, 31000 Batu Gajah, Perak",
+      "googleMapsQuery": "Tanjung Tualang Tin Dredge No. 5, Batu Gajah, Perak",
+      "googleMapsPlaceId": "ChIJJ41JT0vhyjER6TeoCVWsi6Y",
+      "coords": {
+        "lat": 4.396833,
+        "lng": 101.053111
+      },
+      "officialUrl": "https://www.tt5perak.com/",
+      "hours": "官网公示 09:00–18:00；以当天预约和天气为准",
+      "targetDayLabel": "12/15（周二）",
+      "targetDayStatus": "conditional",
+      "statusNote": "有兴趣且当日有票再去；官网说明仅线上售票。",
+      "priceRange": "官网票价 RM38（4 岁及以上）；项目与时段以选票页面为准",
+      "durationHint": "预留约 45–60 分钟",
+      "verdict": "想看一件怡保老街看不到的东西，就去看真正的采锡船。",
+      "summary": "采锡船在督亚冷镇往怡保的 Batu Gajah 一侧。午餐后看一次工业遗产，随后回怡保。",
+      "story": "这艘浮在矿湖上的铁船相当于一座浮动工厂，能一边挖起泥沙，一边筛选锡矿。以前走过街市、洞庙，来这里看到的是近打谷另一面。",
+      "highlights": [
+        "矿湖上的实物采锡船",
+        "从巨型挖斗和钢架了解采锡工序"
+      ],
+      "practicalTips": [
+        "官网先选当天场次，确认票包含的项目。想上船穿包脚鞋。",
+        "如果雷雨、无票或已经累了，直接回怡保；愿意拍建筑再考虑凯利古堡，两站择一。"
+      ],
+      "extraLinks": [
+        {
+          "label": "TT5 官网与线上买票",
+          "url": "https://www.tt5perak.com/"
+        },
+        {
+          "label": "金宝锡矿馆（仅在确认下午开放后替换）",
+          "url": "https://www.google.com/maps/search/?api=1&query=Kinta+Tin+Mining+Gravel+Pump+Museum+Kampar"
+        }
+      ],
+      "pros": [
+        "沿回程选停",
+        "实物工业遗产和市区小景点体验不同"
+      ],
+      "cons": [
+        "门票比古堡高",
+        "户外体验受天气和当日票况影响"
+      ],
+      "photos": [
+        {
+          "src": "./images/tt5-dredge-01.jpg",
+          "caption": "TT5 采锡船历史实拍（缩小后发布）",
+          "role": "scene",
+          "author": "Tony Ng",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TT5_Tin_Dredge_-_panoramio_(1).jpg",
+          "sourceDate": "2011-11-05"
+        },
+        {
+          "src": "./images/tt5-dredge-02.jpg",
+          "caption": "TT5 采锡船另一角度的历史实拍（缩小后发布）",
+          "role": "detail",
+          "author": "Tony Ng",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:TT5_Tin_Dredge_-_panoramio_(3).jpg",
+          "sourceDate": "2011-11-05"
+        }
+      ],
+      "evidence": [
+        {
+          "fact": "运营方官网公布 09:00–18:00、4 岁及以上 RM38、仅线上售票。",
+          "url": "https://www.tt5perak.com/",
+          "sourceType": "official",
+          "publishedDate": "",
+          "queriedDate": "2026-12-14",
+          "confidence": "official_active"
+        }
+      ],
+      "verificationStatus": "official_active",
+      "lastVerified": "2026-12-14",
+      "isMainline": false
     }
   },
   "changelog": [
@@ -6096,13 +6230,6 @@
       "howToConfirm": "出发前把 `Restoran New Kah Seng, 223 Jalan Bercham` 谷歌地图截图发给怡保朋友确认即可。"
     },
     {
-      "id": "unv-xi-yang",
-      "placeId": "xi-yang-cha-pu",
-      "title": "喜洋茶铺（Taman Ipoh Jaya）近 90 天实时营业状态",
-      "reason": "最新公开地图快照为 2026-02 且评论数较少，难以仅凭网页担保 12/15 当早必然营业。",
-      "howToConfirm": "12/15 早上 08:30 查 Google Maps 或电询 +60 12-520 1668，不开直接去明阁/翠月楼。"
-    },
-    {
       "id": "unv-fai-kee-mon",
       "placeId": "fai-kee-fish-head",
       "title": "辉记鱼头米（体育馆 43 号档）周一 vs 周四休市冲突",
@@ -6122,13 +6249,6 @@
       "title": "明裕食品 12/15 当日花生糖准确出炉时间与限购份数（1kg vs 2kg）",
       "reason": "每日手炒批次与限购会随人流微调，高峰期电话较少接听，无法远程保证必有现货。",
       "howToConfirm": "11:00–11:15 带足现金到场站队，若遇停炉无缝切换市区新荣辉花生糖。"
-    },
-    {
-      "id": "unv-han-chin-cancel",
-      "placeId": "han-chin-pet-soo",
-      "title": "闲真别墅 12/15 11:00 场是否临时出现退票",
-      "reason": "2026-12-09 实时核查 11:00 已满、14:00/15:30 关闭；仅存在极低概率有人退票。",
-      "howToConfirm": "出发前每日顺手刷新一次 ipohworld.org/booking/，同时提前锁定隔壁何人可博物馆免费位。"
     }
   ],
   "emergencyContacts": [

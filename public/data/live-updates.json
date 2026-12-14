@@ -26,17 +26,6 @@
       "sourceUrl": "https://www.busonlineticket.com/booking/ipoh-to-klia2-bus-tickets"
     },
     {
-      "id": "alert-init-hanchin",
-      "level": "warning",
-      "title": "12/15 闲真别墅晚间复核：11:00 已满、14:00/15:30 关闭",
-      "body": "12/9 晚间再次查看官方预约日历，状态不变。维持何人可博物馆主线 + 闲真外观；若刷到退票再调整。",
-      "dayId": "day2",
-      "placeId": "han-chin-pet-soo",
-      "createdAt": "2026-12-09 22:16 MYT",
-      "source": "manual",
-      "sourceUrl": "https://www.ipohworld.org/booking/"
-    },
-    {
       "id": "alert-init-reopen",
       "level": "info",
       "title": "好消息：极乐洞与清心岭均已于 2026 年 10 月安全升级重开",

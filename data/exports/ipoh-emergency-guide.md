@@ -7,14 +7,12 @@
 ## 实时置顶提醒
 - **[CRITICAL] 首晚统一动线：市区 → KL Sentral LG → KLIA T2 → 会合后北上**：19:30–20:00 建议窗口至 KL Sentral LG 层（朝露天停车场 & Tun Sambanthan 一侧）乘大巴回 KLIA T2 取齐行李。之后待确认两分支：司机定在 T2 接则留 T2 等；朋友定在雪邦赛场会合则带齐行李按其所发公开接车定位前往（勿信未确认的免费赛事接驳或 Welcome Centre 夜间开放）。（2026-12-12 18:00 MYT）
 - **[CRITICAL] 12/16 返程 08:00 YoYo 直达 KLIA2：尚待购票确认**：12/9 上午曾查询到 RM55 / 8 座，不代表当前库存。请重新查询 08:00 或更早直达班次并确认终点 KLIA2；未出票不要视为已落实。（2026-12-09 06:30 MYT）
-- **[WARNING] 12/15 闲真别墅晚间复核：11:00 已满、14:00/15:30 关闭**：12/9 晚间再次查看官方预约日历，状态不变。维持何人可博物馆主线 + 闲真外观；若刷到退票再调整。（2026-12-09 22:16 MYT）
 - **[INFO] 好消息：极乐洞与清心岭均已于 2026 年 10 月安全升级重开**：周一（12/14）均可开放（暴雨天执行临时闭园机制）；清心岭旧翡翠园入口已封闭，须走 Jalan Usaha/Tenaga 新路。（2026-12-09 06:30 MYT）
 
 ## 行前关键核对清单
 - [ ] **【红线】** 【最紧急】立即锁定 12/16 早班直达 KLIA T2 车票（或 ETS EP9123）（今天立即办理（越早越稳））：此前 12/9 上午查询 YoYo Express 08:00 直达 KLIA2 票价 RM55、曾显示 8 座；库存不再视为实时，请重新查询并实际出票，核对终点 KLIA2（非 KL Sentral）。
 - [ ] **【红线】** 提交马来西亚免费电子入境卡（MDAC）并截图保存 PIN 码（2026-12-11（周五）开放后尽快提交）：12/13 落地对应合法窗口为 12/11–12/13（抵达前 3 天内，100% 免费）。住宿选 RESIDENCE OF FRIENDS/RELATIVES，地址仅填英文数字；填妥后中国电子护照可走 Autogate！
 - [ ] **【红线】** 12/13 首晚确认回 T2 上车班次与 T2/雪邦会合分支（12/13 出发前敲定）：当天实查 SkyBus/Aerobus 从 KL Sentral LG 层往 KLIA T2 班次（建议 19:30–20:00 窗口）；另与司机/朋友确认是在 T2 等候还是带齐行李去雪邦赛场公开接车点（两分支均待确认，勿默认存在免费赛事接驳或 Welcome Centre 夜间开放）。
-- [ ] 免费预约 12/15 何人可博物馆时段 + 顺手刷闲真别墅官网退票（2026-12-12 前完成）：2026-12-09 实查闲真别墅 12/15 11:00 已满、14:00/15:30 关闭。请先在 Picktime 免费约好何人可博物馆 13:30 档，行前顺手刷一眼闲真官网看有无 11:00 退票。
 - [ ] **【红线】** 在 AirAsia MOVE App 免费办线上值机 + 核对 7kg 随身行李（起飞前 24 小时内确认完毕）：两程订单显示无免费托运（随身限 2 件合计 ≤7kg）。2026-04-13 起柜台禁买 Xtra Carry-On，如需买较多手信须最迟起飞前 2 小时在线加购；人工值机收 RM 30。
 - [ ] 请怡保朋友一眼核对「新嘉盛」定位 + 确认周二早茶意愿（2026-12-13 抵怡保前）：核对朋友说的「新嘉盛」是否就是巴占 223 Jalan Bercham 芽菜鸡店；若周二上午想吃「喜洋茶铺」，当天 08:30 先确认营业中。
 - [ ] 下载本助手离线包 + 单独下载 Google Maps（吉隆坡 + 怡保）离线地图（2026-12-12 晚打包时完成）：在「应急工具」页点击一键下载并校验离线缓存；另在手机 Google Maps App 内框选下载吉隆坡至怡保区域离线图，配齐护照、漫游流量、充电宝、防滑鞋、折叠伞、防蚊液与少量马币现金（明裕/安记/茶室只收现金）。
@@ -192,66 +190,57 @@
 - **导游一句话**：百年殖民洋行改造的怡保新晋夜逛地标，刚好把「糖水街 + 霸罗 101 + CU Mart」串成一条零折返的轻松夜游线！
 - **Plan B / 弹性方案**：想体验雪花啤酒可另选旧街场元华饮食阁（只喝啤酒不点贵价热炒）；困了吃完晚饭直接回住处休息，绝不凑打卡！
 
-## Day 2｜2026-12-15（周二）· 怡保（兵如港 → 旧街场 → 打扪） · 手工花生糖、何人可老药房与打扪山谷柚香
-> 早茶避峰、11:15 抢明裕现出炉花生糖、午后免费逛钴蓝何人可博物馆（闲真别墅 12/15 实查闭场/满员已稳妥调线），傍晚赏柚早歇打包！
-> ⚠️ **闲真别墅 12/15 官网实查已满/关闭 → 主线已切何人可博物馆**：2026-12-09 实时核查 ipohworld.org/booking/ 显示 12/15（周二）11:00 FULL、14:00 & 15:30 CLOSED。已为你优先安排隔壁免费且精彩的「何人可博物馆（请在 picktime.com/hyhm 免费占位）」+ 闲真外观合影；出发前顺手刷一眼官网看是否有人退票捡漏！
+## Day 2｜2026-12-15（周二）· 怡保（兵如港 → 旧街场 → 打扪） · 广式早茶、三宝洞与督亚冷河虾
+> 在新街场喝早茶，上午补三宝洞，午餐专程吃罗氏沼虾。回程想加一站，就选 TT5 采锡船或凯利古堡。
+> ⚠️ **三宝洞上午去，河虾称重前先问价**：三宝洞 14:00 闭门；若早茶排队太久先补洞庙。督亚冷河虾按规格和重量报价，确认总价再点。
 
-### 08:00 – 09:45｜周二早餐二选一：喜洋茶铺（近处）或 明阁香港点心（经典）
+### 08:15–09:15（建议）｜明阁香港点心｜凤爪、烧卖、虾饺
 - **地点**：明阁香港点心（经典早茶方案）（`Restoran Ming Court Hong Kong Dim Sum (32-36 Jalan Leong Sin Nam)`）
 - **地址**：32, 34 & 36, Jalan Leong Sin Nam, Kampung Jawa, 30300 Ipoh, Perak
-- **营业与状态**：周五至周三 06:00–14:00（周四公休；周二 12/15 正常营业！）｜当日状态：`open`（重要周二情报：街对面巨无霸「富山茶楼」周二公休！分流人潮会集中涌向明阁，选它务必 07:30–08:30 前赶到（或选翠月楼））
+- **营业与状态**：周二晨间营业见公开目录；常见 06:00 开门，收档时间资料有出入｜当日状态：`open`（建议 08:15 左右到，若休息或排队太久，可改去翠月楼。）
 - **参考价**：人均 RM 20–40（点心笼约 RM 5–9/份）
 - **Google Maps**：[查看定位](https://www.google.com/maps/search/?api=1&query=Restoran%20Ming%20Court%20Hong%20Kong%20Dim%20Sum%20Ipoh)｜[从当前位置导航](https://www.google.com/maps/dir/?api=1&destination=Restoran%20Ming%20Court%20Hong%20Kong%20Dim%20Sum%20Ipoh)
+  - 查班/参考入口：[备选：翠月楼港式点心（另一街区）](https://www.google.com/maps/search/?api=1&query=Chooi+Yue+Dim+Sum+Ipoh)
 - **导游一句话**：怡保口碑最稳的传统手推车港式点心老店！注意周二因对面富山休市会更挤，早起去吃一顿热气腾腾的虾饺糯米鸡超满足。
-- **Plan B / 弹性方案**：想多睡一会儿不想排队，先确认喜洋茶铺（+60 12-520 1668）营业后就近吃；若要吃点心又怕明阁排队，选周二照常开的「翠月楼」。
+- **Plan B / 弹性方案**：翠月楼（Chooi Yue Dim Sum）位于 Taman Ipoh Selatan，地图列周二开门。两店实际到店情况以当天为准。
 - **原计划留档**：保留近处喜洋茶铺候选与明阁经典方案；纠偏：《走佬去马拉》实为 ViuTV 探访明裕而非明阁。
 
-### 11:00 – 12:10｜兵如港 · 明裕食品手工花生糖（头号手信）
-- **地点**：明裕食品 · 现做手工花生糖（今日核心手信）（`Ming Yue Confectionery (50 Jalan Peh Kee Koh, Taman Kampar / 兵如港)`）
-- **地址**：50, Jalan Peh Kee Koh, Taman Kampar, 31650 Ipoh, Perak（兵如港旁）
-- **营业与状态**：常规资料列 09:30–18:30，周一休市说法存在冲突；本次放在周二，花生糖通常 11:30 前后出炉。｜当日状态：`open`（关键规则：只收现金！建议 11:00–11:15 到场排队；按每人限购 1 kg（约 2–3 包）打底，备足 2 kg 现金约 RM 80–90）
-- **参考价**：招牌芝麻花生糖约 RM 4/100g（~RM 11–13/300g，RM 40–44/kg）；萨其马/加央角 RM 8–15
-- **Google Maps**：[查看定位](https://www.google.com/maps/search/?api=1&query=Ming%20Yue%20Confectionery%2050%20Jalan%20Peh%20Kee%20Koh%20Ipoh)｜[从当前位置导航](https://www.google.com/maps/dir/?api=1&destination=Ming%20Yue%20Confectionery%2050%20Jalan%20Peh%20Kee%20Koh%20Ipoh)
-- **导游一句话**：一咬即化、芝麻与炒花生香气在嘴里炸开的怡保天花板手信！也是 ViuTV《走佬去马拉》真正在怡保探访的神店——只收现金，千万别空手走！
-- **Plan B / 弹性方案**：万一当天突发停炉或队排超 90 分钟，立刻转战市区「新荣辉花生糖（69 Jalan Yau Tet Shin）」不耽误下午。
-- **原计划留档**：Gemini 与 Muse 对周一休市有分歧；原版本地图与目录支持周二营业，但不保证当天现货，维持周二方案。
+### 09:45–10:30（建议）｜补游三宝洞 Sam Poh Tong
+- **地点**：三宝洞 Sam Poh Tong（`Sam Poh Tong Cave Temple (Gunung Rapat)`）
+- **地址**：Kampung Gunung Rapat, Ipoh, Perak, Malaysia（距镜湖入口约 500 米）
+- **营业与状态**：旅游局公示周一至周五 08:00–14:00｜当日状态：`open`（12/14 下午已遇关闭；12/15 改在上午补游，以当天现场为准。）
+- **参考价**：免费入场；后院龟池菜叶随喜约 RM 5
+- **Google Maps**：[查看定位](https://www.google.com/maps/search/?api=1&query=Sam%20Poh%20Tong%20Temple%20Ipoh)｜[从当前位置导航](https://www.google.com/maps/dir/?api=1&destination=Sam%20Poh%20Tong%20Temple%20Ipoh)
+- **导游一句话**：1890 年代开山的怡保最老洞穴古刹，岭南古亭配锦鲤龟池很雅致，但 14:00 就关门，仅当极乐洞遇修或时间充裕时备选。
+- **Plan B / 弹性方案**：若赶不上开放时段，直接接下午餐，不为补洞庙折返。
 
-### 12:15 – 13:15｜辉记鱼头米（周二午餐最佳落点）
-- **地点**：辉记鱼头米（`Fai Kee Fish Head Noodles (Medan Selera Stadium #43 / Restoran Hui Ji)`）
-- **地址**：体育馆食阁 Stall #43 Medan Selera Stadium / 市区冷气店 Restoran Hui Ji, 28 Jalan Seenivasagam, 30450 Ipoh
-- **营业与状态**：体育馆 43 号档 07:30–16:00（存在周一/周四休市来源冲突！周二双方均确认营业）；市区辉记店每日 07:00–17:00｜当日状态：`varies`（交叉审计抓出休市冲突！体育馆 43 号档有来源称周一休、另有来源称周四休，因此强烈建议挪到 Day 2 周二午餐吃！）
-- **参考价**：鱼头米 / 鱼滑米 RM 11–18
-- **Google Maps**：[查看定位](https://www.google.com/maps/search/?api=1&query=Fai%20Kee%20Fish%20Head%20Noodles%20Medan%20Selera%20Stadium%20Ipoh)｜[从当前位置导航](https://www.google.com/maps/dir/?api=1&destination=Fai%20Kee%20Fish%20Head%20Noodles%20Medan%20Selera%20Stadium%20Ipoh)
-- **导游一句话**：乳白浓郁、加花雕酒与淡奶提鲜的暖胃鱼头米——因周一休市信息存在冲突，最稳妥是周二买完花生糖顺路去吃！
-- **Plan B / 弹性方案**：如果兵如港排队超 12:30，直接在兵如港附近忠记大树头炸料粉解决简餐，绝不耽误博物馆与果园。
-- **原计划留档**：原本周一或周二弹性吃辉记；因休市资料有冲突，安排在周二更稳妥。
+### 11:45–13:15（建议）｜督亚冷河虾午餐｜新美芳与同街联芳
+- **地点**：督亚冷新美芳海鲜楼（`Sun Mee Fong Seafood Restaurant`）
+- **地址**：21 & 23, Jalan Pasar, 31800 Tanjung Tualang, Perak
+- **营业与状态**：周二地图公示 11:30–20:30｜当日状态：`needs_confirmation`（周二营业时间有公开地图记录，临时休息、当天虾货和报价待向店家确认。）
+- **参考价**：河虾按重量报价，过秤前问每公斤价、起点重量及加工费
+- **Google Maps**：[查看定位](https://www.google.com/maps/search/?api=1&query=Sun%20Mee%20Fong%20Seafood%20Restaurant%2C%2021%20%26%2023%20Jalan%20Pasar%2C%20Tanjung%20Tualang&query_place_id=ChIJsYVP6-XhyjERpKL7wIUWxco)｜[从当前位置导航](https://www.google.com/maps/dir/?api=1&destination=Sun%20Mee%20Fong%20Seafood%20Restaurant%2C%2021%20%26%2023%20Jalan%20Pasar%2C%20Tanjung%20Tualang&destination_place_id=ChIJsYVP6-XhyjERpKL7wIUWxco)
+  - 查班/参考入口：[联芳海鲜楼｜同街比价](https://www.google.com/maps/search/?api=1&query=Luen+Fong+Restaurant+19+Jalan+Pasar+Tanjung+Tualang)｜[合家欢｜公开电话 WhatsApp](https://wa.me/60165140076)｜[当地河虾探店实拍](https://www.youtube.com/watch?v=XcSizdHXBGc)
+- **导游一句话**：把行程预算留给一盘清蒸中大号罗氏沼虾。
+- **Plan B / 弹性方案**：若店休或缺货，可去联芳或联系合家欢；报价超出预算就改点当日河鲜或回怡保。
 
-### 13:30 – 15:10｜旧街场锡矿历史时光：何人可博物馆（主场）+ 闲真别墅外观
-- **地点**：何人可博物馆（周二旧街场文化主场）（`Ho Yan Hor Museum (1 Jalan Bijeh Timah, Old Town)`）
-- **地址**：1, Jalan Bijeh Timah, 30000 Ipoh, Perak, Malaysia（紧邻闲真别墅 10 米）
-- **营业与状态**：周二至周日 10:00–16:00（周一公休！周二 12/15 正常开放；稳妥最晚 15:15 入馆）｜当日状态：`open`（免费入场 + 免费喝现泡古早凉茶！因闲真别墅 12/15 无位，本馆升级为周二下午核心历史站；建议提前在 picktime.com/hyhm 免费占时段）
-- **参考价**：免费入场（附赠免费冷/热何人可草本凉茶试饮）
-- **Google Maps**：[查看定位](https://www.google.com/maps/search/?api=1&query=Ho%20Yan%20Hor%20Museum%201%20Jalan%20Bijeh%20Timah%20Ipoh)｜[从当前位置导航](https://www.google.com/maps/dir/?api=1&destination=Ho%20Yan%20Hor%20Museum%201%20Jalan%20Bijeh%20Timah%20Ipoh)
-- **导游一句话**：一座刷成亮眼钴蓝与白百叶窗的百年转角洋楼：免费、凉快、布展极用心，最后还能免费喝上一杯地道古早味凉茶，性价比爆表！
-- **原计划留档**：原计划 14:00 闲真别墅导览并顺搭何人可；因 2026-12-09 实时核查闲真官网 12/15 11:00 满员、14:00/15:30 关闭，升级何人可为主场，保留闲真外观与官网退票追踪。 2026-12-09 晚间再次打开官网，三场状态未变。
+### 13:45 后（可选）｜回程选一站｜TT5 采锡船或凯利古堡
+- **地点**：TT5 五号采锡船（`Tanjung Tualang Tin Dredge No. 5`）
+- **地址**：9th KM, Jalan Tanjung Tualang, 31000 Batu Gajah, Perak
+- **营业与状态**：官网公示 09:00–18:00；以当天预约和天气为准｜当日状态：`conditional`（有兴趣且当日有票再去；官网说明仅线上售票。）
+- **参考价**：官网票价 RM38（4 岁及以上）；项目与时段以选票页面为准
+- **Google Maps**：[查看定位](https://www.google.com/maps/search/?api=1&query=Tanjung%20Tualang%20Tin%20Dredge%20No.%205%2C%20Batu%20Gajah%2C%20Perak&query_place_id=ChIJJ41JT0vhyjER6TeoCVWsi6Y)｜[从当前位置导航](https://www.google.com/maps/dir/?api=1&destination=Tanjung%20Tualang%20Tin%20Dredge%20No.%205%2C%20Batu%20Gajah%2C%20Perak&destination_place_id=ChIJJ41JT0vhyjER6TeoCVWsi6Y)
+  - 查班/参考入口：[TT5 官网与线上买票](https://www.tt5perak.com/)｜[金宝锡矿馆（仅在确认下午开放后替换）](https://www.google.com/maps/search/?api=1&query=Kinta+Tin+Mining+Gravel+Pump+Museum+Kampar)
+- **导游一句话**：想看一件怡保老街看不到的东西，就去看真正的采锡船。
+- **Plan B / 弹性方案**：TT5 官网 RM38，先查在线票；古堡可查看官网当日外籍票价。雷雨、没票都可直接回怡保。
 
-### 15:30 – 17:00｜打扪高晶柚子园（提前出发避开 17:30 闭园！）
-- **地点**：打扪高晶柚子园（`Go Chin Pomelo Nature Park (Lot 158258A, Jalan Ampang, Tambun)`）
-- **地址**：Lot 158258A, Jalan Ampang, Tambun, 31400 Ipoh, Perak, Malaysia
-- **营业与状态**：每日 09:00–17:30（实核 17:30 闭园，非 18:00！务必 16:30 前入园）｜当日状态：`open`（地址已核实更新为 Lot 158258A；12 月正值产季！免费入园、现场试吃现剥柚子。严禁带新鲜水果回中国海关！）
-- **参考价**：免费入园参观果园；现剥冰柚盒约 RM 10–15｜整颗打扪甜柚/酸甜柚 RM 13.5–33+（按大小）
-- **Google Maps**：[查看定位](https://www.google.com/maps/search/?api=1&query=Go%20Chin%20Pomelo%20Nature%20Park%20Tambun%20Ipoh)｜[从当前位置导航](https://www.google.com/maps/dir/?api=1&destination=Go%20Chin%20Pomelo%20Nature%20Park%20Tambun%20Ipoh)
-- **导游一句话**：背靠喀斯特石峰的百年红土地柚子园：12 月正值果季，现摘冰镇打扪甜柚汁水爆甜，顺手还能直奔 10 分钟外的巴占吃晚饭！
-- **Plan B / 弹性方案**：如上午就决定放弃东北果园且全天晴朗，可改去正南方向的独立备选「凯利古堡（RM 19）」，绝不两边硬拼！
-- **原计划留档**：原计划 15:45 出发；省出闲真别墅室内时间后提前至 15:30 出发，从容赶在 17:30 关园（非 18:00）前逛完！
-
-### 17:45 – 19:45｜周二告别晚餐：巴占新嘉盛（顺路！）或 安记/高文街芽菜鸡
-- **地点**：新嘉盛茶餐室（朋友推荐 · 建议调至周二晚）（`Restoran New Kah Seng (223 Jalan Bercham, Taman Desa Kenchana)`）
-- **地址**：223, Jalan Bercham, Taman Desa Kenchana, 31400 Ipoh（行前请朋友确认地图定位！）
-- **营业与状态**：每日约 13:00–22:00（旧目录标 16:30–23:00；18:00–20:30 晚餐时段两方均确认营业）｜当日状态：`needs_confirmation`（跨源定位为巴占「新嘉盛茶餐室」（主打芽菜鸡与手打鱼丸），建议行前请怡保朋友确认是否此店；因紧邻打扪柚子园，安排周二晚最顺路！）
-- **参考价**：人均 RM 20–35（注意：单点凤爪/鸡脚等加菜先问清价，曾有 RM 25 偏贵反馈）
-- **Google Maps**：[查看定位](https://www.google.com/maps/search/?api=1&query=Restoran%20New%20Kah%20Seng%20223%20Jalan%20Bercham%20Ipoh)｜[从当前位置导航](https://www.google.com/maps/dir/?api=1&destination=Restoran%20New%20Kah%20Seng%20223%20Jalan%20Bercham%20Ipoh)
-- **导游一句话**：非游客区的本地街坊芽菜鸡老店，距打扪柚子园仅 10 分钟车程——行前先跟朋友对一下地图定位，排在周二晚零绕路！
+### 17:30 后（可选）｜回怡保吃碗糖水｜糖水街
+- **地点**：怡保糖水街（`Tong Sui Kai (Jalan Sultan Ekram)`）
+- **地址**：Jalan Sultan Ekram, Taman Jubilee, 30300 Ipoh, Perak, Malaysia
+- **营业与状态**：约 17:00–00:30（周一街区开放，但个别家族糖水摊会在周一/周二轮休）｜当日状态：`open`（周一晚开市，但部分老摊位轮休，挑灯亮人多的档口坐即可；紧邻 PALO 101 与 CU Mart）
+- **参考价**：各式传统热糖水/杂果冰 RM 4–9｜杂雪/炒粉/沙爹 RM 8–15
+- **Google Maps**：[查看定位](https://www.google.com/maps/search/?api=1&query=Tong%20Sui%20Kai%20Ipoh)｜[从当前位置导航](https://www.google.com/maps/dir/?api=1&destination=Tong%20Sui%20Kai%20Ipoh)
+- **导游一句话**：南洋夜宵的温柔句号：坐在晚风里来一碗腐竹薏米白果或杂果雪花冰，人均十马币就能吃出老港片市井味。
 
 ## Day 3｜2026-12-16（周三）· 怡保 → KLIA T2 → 返程 · 红线守护 · 稳妥抵港返程
 > 返程不安排观光；06:35–06:50 出门赶首选 08:00 YoYo 直达 KLIA T2（尚待购票确认），目标 13:20 前抵达。
@@ -289,11 +278,9 @@
 - **12/13 赛事免费机场接驳、方向、站位、末班及乘车资格**：未找到本场耐力赛明确的免费机场接驳公告，不套用其他赛事或机场航站楼间接驳资料。 → 确认方式：抵达 T2 L1 交通枢纽询问赛事工作人员；如无确认，使用 Grab 或双方确认的机场接车备选。
 - **12/13 晚 KL Sentral LG → KLIA T2 当日真实发车时刻与末班时间**：19:30–20:00 仅为建议上车窗口，不同运营商发车密度与末班时刻不同，不可按固定 23:30 末班假设。 → 确认方式：12/13 白天打开本卡片 SkyBus / Aerobus 官方查班入口核实当日从 KL Sentral LG 出发往 KLIA T2 的具体班次。
 - **朋友推荐的「新嘉盛」具体分店定位待朋友一眼核对**：全网匹配怡保「新嘉盛茶餐室（223 Jalan Bercham，芽菜鸡）」，但需确认是否与朋友口中指的为同一家而非同音海鲜大炒。 → 确认方式：出发前把 `Restoran New Kah Seng, 223 Jalan Bercham` 谷歌地图截图发给怡保朋友确认即可。
-- **喜洋茶铺（Taman Ipoh Jaya）近 90 天实时营业状态**：最新公开地图快照为 2026-02 且评论数较少，难以仅凭网页担保 12/15 当早必然营业。 → 确认方式：12/15 早上 08:30 查 Google Maps 或电询 +60 12-520 1668，不开直接去明阁/翠月楼。
 - **辉记鱼头米（体育馆 43 号档）周一 vs 周四休市冲突**：Google 地图标周四休、部分华文美食实拍称周一休，未电话实拨证实前不强行判定。 → 确认方式：已安全调至周二午餐（双方均认开）；如需周一吃请先电询 +60 16-838 9558 或去市区冷气店。
 - **极乐洞与清心岭 12/14 当日降雨临时闭园状态（及清心岭重开后最新外籍票价）**：两处 2026 年 10 月重开后均启用严格暴雨预警闭园制度；清心岭重开后外籍票价新闻未公示。 → 确认方式：12/14 早上起床先看实时天气雷达，若选清心岭先致电 +60 5-312 4140 或刷其 FB 专页。
 - **明裕食品 12/15 当日花生糖准确出炉时间与限购份数（1kg vs 2kg）**：每日手炒批次与限购会随人流微调，高峰期电话较少接听，无法远程保证必有现货。 → 确认方式：11:00–11:15 带足现金到场站队，若遇停炉无缝切换市区新荣辉花生糖。
-- **闲真别墅 12/15 11:00 场是否临时出现退票**：2026-12-09 实时核查 11:00 已满、14:00/15:30 关闭；仅存在极低概率有人退票。 → 确认方式：出发前每日顺手刷新一次 ipohworld.org/booking/，同时提前锁定隔壁何人可博物馆免费位。
 
 ## 紧急联络电话
 - **马来西亚统一紧急报警 / 急救 / 消防**：`999`（全国通用 24 小时紧急热线）
